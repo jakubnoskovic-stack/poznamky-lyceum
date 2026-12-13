@@ -1,0 +1,17 @@
+{
+  "aktualizovane": "2026-12-13",
+  "predmety": [
+    {"kod": "dbs", "nazov": "Databázy", "farba": "#562082"},
+    {"kod": "prog1", "nazov": "Programovanie 1", "farba": "#123884"},
+    {"kod": "bps", "nazov": "Business planning", "farba": "#E5A000"},
+    {"kod": "pm", "nazov": "Project management", "farba": "#EE4056"},
+    {"kod": "ela", "nazov": "ELA", "farba": "#45B6E6"},
+    {"kod": "beng", "nazov": "BEng", "farba": "#62BA46"},
+    {"kod": "kuj", "nazov": "KuJ", "farba": "#8a4fc0"},
+    {"kod": "glost", "nazov": "Glost", "farba": "#c27c00"}
+  ],
+  "sprinty": [
+    {"cislo": 1, "zaciatok": "2026-09-07"},
+    {"cislo": 2, "zaciatok": "2026-11-02"}
+  ]
+}
