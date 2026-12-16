@@ -1,0 +1,304 @@
+{
+  "datum": "2026-10-09",
+  "id": "bps-suvaha-balance-sheet",
+  "otazky": [
+    {
+      "a": "Čo firma vlastní, čo dlží a hodnotu pre majiteľov k určitému dátumu.",
+      "q": "Čo ukazuje súvaha?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Aktíva = Záväzky + Vlastné imanie.",
+      "q": "Napíš rovnicu súvahy.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Každý majetok je financovaný buď cudzími, alebo vlastnými zdrojmi.",
+      "q": "Prečo sa súvaha vždy rovná?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Aktíva.",
+      "q": "Sú pohľadávky aktíva alebo pasíva?",
+      "typ": "použi"
+    },
+    {
+      "a": "Dlhodobý.",
+      "q": "Je hypotéka krátkodobý alebo dlhodobý záväzok?",
+      "typ": "použi"
+    },
+    {
+      "a": "5 000 €.",
+      "q": "Aktíva 50 000, záväzky 20 000, základné imanie 25 000. Nerozdelený zisk?",
+      "typ": "použi"
+    },
+    {
+      "a": "Základné = vklad pri založení; vlastné = základné + rezervy + nerozdelený zisk.",
+      "q": "Aký je rozdiel medzi základným a vlastným imaním?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Súčet aktív sa nezmení, hotovosť sa premení na stroj.",
+      "q": "Ako sa zmení súvaha, keď firma kúpi stroj za hotovosť?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Aktíva (banka) aj záväzky klesnú o 1 000 €.",
+      "q": "Ako sa zmení súvaha pri splátke úveru 1 000 €?",
+      "typ": "použi"
+    },
+    {
+      "a": "Záväzky sú vyššie ako celý majetok firmy.",
+      "q": "Čo znamená záporné vlastné imanie (Dedoles)?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Priradenie príjmov a výdavkov do obdobia, kam naozaj patria.",
+      "q": "Čo je časové rozlíšenie?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "bps",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Aktíva (majetok)",
+            "Pasíva (zdroje majetku)"
+          ],
+          "riadky": [
+            [
+              "Otázka",
+              "Čo firma má?",
+              "Odkiaľ firma vzala peniaze na majetok?"
+            ],
+            [
+              "Dlhodobé",
+              "nehnuteľnosti, stroje, nehmotný majetok, finančné investície",
+              "dlhodobé záväzky (úvery, hypotéky)"
+            ],
+            [
+              "Krátkodobé",
+              "zásoby, pohľadávky, peniaze",
+              "krátkodobé záväzky (faktúry dodávateľom, nevyplatené mzdy)"
+            ],
+            [
+              "Vlastné",
+              "–",
+              "vlastné imanie: základné imanie, rezervy, nerozdelený zisk"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Aktíva = Záväzky + Vlastné imanie",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Každé euro majetku muselo odniekiaľ prísť. Budova 100 000 + stroj 50 000 + hotovosť 10 000 = 160 000 € aktív. Financované úverom 60 000 a vkladom majiteľov 100 000 = 160 000 € pasív. Preto sa obe strany vždy rovnajú.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Dve strany súvahy"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pojem",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "Aktíva",
+              "všetok majetok s ekonomickou hodnotou"
+            ],
+            [
+              "Krátkodobé aktíva",
+              "premenia sa na hotovosť do 1 roka (hotovosť, pohľadávky, zásoby)"
+            ],
+            [
+              "Dlhodobé aktíva",
+              "firma ich drží dlhšie ako rok (nehnuteľnosti, stroje)"
+            ],
+            [
+              "Pohľadávky",
+              "peniaze, ktoré firme dlžia zákazníci"
+            ],
+            [
+              "Zásoby",
+              "tovar a materiál na predaj alebo spracovanie"
+            ],
+            [
+              "Pasíva (záväzky)",
+              "dlhy, ktoré firma musí splatiť"
+            ],
+            [
+              "Krátkodobé pasíva",
+              "splatné do 1 roka"
+            ],
+            [
+              "Dlhodobé pasíva",
+              "splatné po viac ako roku"
+            ],
+            [
+              "Vlastný kapitál",
+              "aktíva − záväzky, patrí majiteľom"
+            ],
+            [
+              "Súvaha",
+              "výkaz aktív, pasív a VK k určitému dátumu"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Pohľadávky (zákazník dlží nám) sú **aktíva**. Faktúry dodávateľom (my dlžíme) sú **pasíva**.",
+            "**Základné imanie** je len vklad pri založení. **Vlastné imanie** = základné imanie + rezervy + nerozdelený zisk."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "10 pojmov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Mesiac",
+            "Aktíva",
+            "Záväzky",
+            "Vlastné imanie"
+          ],
+          "riadky": [
+            [
+              "Marec (vklad 5 000 €)",
+              "banka 5 000",
+              "0",
+              "5 000"
+            ],
+            [
+              "Apríl (PC 1 200, nábytok 800)",
+              "banka 3 000 + PC 1 200 + nábytok 800 = 5 000",
+              "0",
+              "5 000"
+            ],
+            [
+              "Jún (úver 4 000, 3 PC po 1 200)",
+              "banka 3 400 + 4×PC 4 800 + nábytok 800 = 9 000",
+              "úver 4 000",
+              "5 000"
+            ],
+            [
+              "September (tržby 9 000, náklady 6 000, splátka 2 000)",
+              "banka 4 400 + PC 4 800 + nábytok 800 = 10 000",
+              "úver 2 000",
+              "8 000 (5 000 + zisk 3 000)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Nákup PC z účtu nezmení súčet aktív, len peniaze sa premenia na počítač. Zisk zvýši vlastné imanie, splátka úveru zníži aktíva aj záväzky naraz.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Súvaha v čase: s.r.o. od marca po september"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Položka",
+            "€"
+          ],
+          "riadky": [
+            [
+              "Nehnuteľnosti, stroje, zariadenia",
+              "20 000"
+            ],
+            [
+              "Nábytok a vybavenie",
+              "5 000"
+            ],
+            [
+              "Zásoby",
+              "3 000"
+            ],
+            [
+              "Pohľadávky",
+              "2 000"
+            ],
+            [
+              "Peniaze na účte",
+              "7 000"
+            ],
+            [
+              "**Spolu aktíva (A)**",
+              "**37 000**"
+            ],
+            [
+              "Bankový úver (dlhodobý)",
+              "10 000"
+            ],
+            [
+              "Faktúry dodávateľom (krátkodobé)",
+              "4 000"
+            ],
+            [
+              "**Spolu záväzky (B)**",
+              "**14 000**"
+            ],
+            [
+              "Základné imanie",
+              "15 000"
+            ],
+            [
+              "Nerozdelený zisk = A − B − základné imanie",
+              "8 000"
+            ],
+            [
+              "**Spolu pasíva + VI**",
+              "**37 000**"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Príklad: Urban Brew k 31. 12. 2023"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Spôsob, ako zaistiť, aby sa príjmy a výdavky ukázali v roku, do ktorého naozaj patria, aj keď peniaze už prišli alebo odišli.",
+          "jednoducho": "V decembri zaplatíš 12 € za januárové predplatné → náklad patrí do januára.",
+          "nazov": "Časové rozlíšenie",
+          "typ": "pojem"
+        },
+        {
+          "text": "Dedoles 2023: dlhodobý majetok 2,58 mil., krátkodobý 22,06 mil., záväzky 28,48 mil. € a vlastné imanie **záporné** (−3,8 mil. €). Záväzky sú vyššie ako celý majetok. Súvaha sa presne zrovnala až s časovým rozlíšením.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Časové rozlíšenie"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Súvaha (balance sheet): aktíva, pasíva a vlastné imanie",
+  "tyzden": "Week 5",
+  "tyzdenNum": 5,
+  "vytvorene": "2026-12-13T18:11:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "03_Súvaha_MS (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1kkOugMoyTyKFIAnCSMaG1SWx47OPEsYJIGf28ptQG-8/edit"
+    }
+  ],
+  "zhrnutie": "**Súvaha** ukazuje k jednému dňu, čo firma **vlastní** (aktíva) a odkiaľ na to vzala peniaze: z cudzích zdrojov (záväzky) alebo od majiteľov (vlastné imanie). Platí rovnica **Aktíva = Pasíva**, teda Aktíva = Záväzky + Vlastné imanie, preto sa súvaha vždy „rovná“. Aktíva aj záväzky delime na krátkodobé (do 1 roka) a dlhodobé."
+}

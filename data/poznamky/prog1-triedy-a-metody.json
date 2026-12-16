@@ -1,0 +1,204 @@
+{
+  "datum": "2026-10-20",
+  "id": "prog1-triedy-a-metody",
+  "otazky": [
+    {
+      "a": "Trieda je šablóna, objekt je konkrétna inštancia v pamäti.",
+      "q": "Aký je rozdiel medzi triedou a objektom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Metóda, ktorá sa spustí ako prvá – vstupný bod programu.",
+      "q": "Čo je Main?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Produkt p = new Produkt();",
+      "q": "Ako vytvoríš nový objekt triedy Produkt?",
+      "typ": "fakt"
+    },
+    {
+      "a": "false, ostane 10.",
+      "q": "Mlieko má 10 kusov. Čo vráti PredajTovar(12) a koľko kusov ostane?",
+      "typ": "použi"
+    },
+    {
+      "a": "2.4",
+      "q": "Cena 2 €, čo vráti DajCenuSDanou(20)?",
+      "typ": "použi"
+    },
+    {
+      "a": "Pravidlo je pri údajoch a platí pre každé použitie objektu.",
+      "q": "Prečo je kontrola skladu v metóde triedy, nie v Main?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Metóda typu bool musí vrátiť hodnotu v každej možnej vetve.",
+      "q": "Prečo musí byť return v if aj v else?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Cena patrí konkrétnemu objektu, treba najprv vytvoriť objekt.",
+      "q": "Prečo nejde Produkt.Cena = 5;?",
+      "typ": "prečo"
+    },
+    {
+      "a": "public class Ziak { public string Meno; public int Vek; }",
+      "q": "Napíš triedu Ziak s menom a vekom.",
+      "typ": "použi"
+    },
+    {
+      "a": "public bool JePlnolety() { return Vek >= 18; }",
+      "q": "Pridaj do triedy Ziak metódu, ktorá vráti true, ak má aspoň 18 rokov.",
+      "typ": "použi"
+    },
+    {
+      "a": "for (int i = 0; i < kosik.Count; i++) { Produkt p = kosik[i]; ... }",
+      "q": "Prepíš foreach (Produkt p in kosik) na for.",
+      "typ": "použi"
+    },
+    {
+      "a": "Premenné v triede, ktoré uchovávajú stav objektu.",
+      "q": "Čo sú polia (vlastnosti) triedy?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "class Program\n{\n    static void Main(string[] args)\n    {\n        Console.WriteLine(\"Program sa začal...\");\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "V C# musí byť všetok kód v nejakej triede. `Main` sa spustí automaticky ako prvý. Príkazy (vytvorenie objektov, výpisy) píšeme do jej `{ }`.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Main je vstupná brána programu"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Trieda",
+            "Objekt (inštancia)"
+          ],
+          "riadky": [
+            [
+              "Čo to je",
+              "šablóna, nákres",
+              "konkrétna vec v pamäti"
+            ],
+            [
+              "Koľkokrát",
+              "v kóde raz",
+              "koľko chceš (Mlieko, Chlieb…)"
+            ],
+            [
+              "Príklad",
+              "`Produkt`",
+              "`mlieko`, `maslo`"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "jazyk": "csharp",
+          "kod": "public class Produkt\n{\n    public string Nazov;\n    public double Cena;\n    public int PocetKusov;\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "Premenné v triede (polia, vlastnosti) uchovávajú **stav** objektu: každý produkt má svoj názov, cenu a počet kusov.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Trieda = šablóna, objekt = konkrétny výrobok"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "public double DajCenuSDanou(double percentoDane)\n{\n    double dan = Cena * (percentoDane / 100);\n    return Cena + dan;\n}\n\npublic bool PredajTovar(int mnozstvo)\n{\n    if (PocetKusov >= mnozstvo)\n    {\n        PocetKusov = PocetKusov - mnozstvo;\n        return true;\n    }\n    else\n    {\n        return false;\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "Metóda `PredajTovar` sama skontroluje sklad a zmení stav. Nikto zvonku nemôže „predať“ viac, než je na sklade, lebo pravidlo je v triede pri údajoch.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Metódy: čo objekt vie urobiť"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "Produkt mlieko = new Produkt();\nmlieko.Nazov = \"Trvanlivé mlieko\";\nmlieko.Cena = 1.50;\nmlieko.PocetKusov = 10;\n\nbool podariloSa = mlieko.PredajTovar(3);\nif (podariloSa == true)\n{\n    Console.WriteLine(\"Ostáva kusov: \" + mlieko.PocetKusov);   // 7\n}\n\ndouble konecnaCena = mlieko.DajCenuSDanou(20);   // 1.8",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "`new Produkt()` vytvorí objekt.",
+            "Cez bodku nastavíš jeho údaje (`mlieko.Cena`).",
+            "Cez bodku voláš metódy (`mlieko.PredajTovar(3)`).",
+            "Výsledok metódy uložíš do premennej alebo použiješ v podmienke."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Použitie v Main"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "List<Produkt> kosik = new List<Produkt>();\nkosik.Add(mlieko);\nkosik.Add(new Produkt() { Nazov = \"Maslo\", Cena = 2.50, PocetKusov = 5 });\n\nforeach (Produkt p in kosik)\n{\n    if (p.PredajTovar(1))\n    {\n        Console.WriteLine($\"Predal sa: {p.Nazov}\");\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "definicia": "Cyklus, ktorý prejde všetky prvky zoznamu jeden po druhom.",
+          "jednoducho": "„Pre každý produkt p v košíku urob…“, bez indexu i.",
+          "nazov": "🆕 foreach",
+          "typ": "pojem"
+        }
+      ],
+      "nadpis": "Viac objektov v Liste a foreach"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Príkazy nemôžeš písať „do vzduchu“ v triede, musia byť v metóde (zvyčajne Main).",
+            "Ak metóda sľubuje `bool` alebo `int`, musí mať `return` v každej vetve (v if aj v else).",
+            "`Produkt.Cena = 5;` nejde. Najprv vytvor objekt: `mojProdukt.Cena = 5;`.",
+            "`mlieko.DajCenuSDanou(20);` bez priradenia výsledok zahodí."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Časté chyby"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Triedy, objekty a metódy (Main, new, return, foreach)",
+  "tyzden": "Week 7",
+  "tyzdenNum": 7,
+  "vytvorene": "2026-12-13T17:42:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 2.2 - Classes (Google Docs)",
+      "url": "https://docs.google.com/document/d/1gy48U_moUSThdgN9Yo6p8zNu-yuUFwPFk3YZPAzc9Fo/edit"
+    },
+    {
+      "nazov": "GitHub: ClassesIntroduction",
+      "url": "https://github.com/ivanjanovicdigi/ClassesIntroduction"
+    }
+  ],
+  "zhrnutie": "**Trieda** je šablóna (nákres): určí, aké údaje si bude pamätať a čo bude vedieť. **Objekt** je konkrétny kús vytvorený podľa šablóny cez `new`. **Metódy** sú funkcie vo vnútri triedy, ktoré pracujú s údajmi objektu. Program začína v metóde **Main**."
+}

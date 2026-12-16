@@ -1,0 +1,150 @@
+{
+  "datum": "2026-12-07",
+  "id": "ela-accuracy-lab-commas",
+  "otazky": [
+    {
+      "a": "Nutná informácia bez čiarky, doplnková medzi čiarky.",
+      "q": "Na akom princípe stojí väčšina pravidiel?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Bez čiarky pri oslovení to znamená, že babku zjeme.",
+      "q": "Prečo sa „Let’s eat Grandma“ smeje bez čiarky?",
+      "typ": "prečo"
+    },
+    {
+      "a": "The bus was late, so we walked. (alebo bodkočiarka)",
+      "q": "Oprav: The bus was late, we walked.",
+      "typ": "použi"
+    },
+    {
+      "a": "Nie, pred that sa v angličtine čiarka nedáva.",
+      "q": "Treba čiarku v „I think that he is right“?",
+      "typ": "fakt"
+    },
+    {
+      "a": "S čiarkami sa učili všetci, bez nich prešli len tí, čo sa učili.",
+      "q": "Aký rozdiel robia čiarky v „The students, who had revised, passed“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "The results, however, were unclear.",
+      "q": "Doplň čiarky: The results however were unclear.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "ela",
+  "rozsah": "stredné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pravidlo",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "dve vety + and/but/so/or (každá má podmet)",
+              "She wanted to leave**,** but the bus had gone."
+            ],
+            [
+              "po úvodnej vete alebo fráze (Because, If, When…)",
+              "Because the alarm did not ring**,** he was late."
+            ],
+            [
+              "linker na začiatku / vsuvka v strede (z oboch strán)",
+              "The results**,** however**,** were unclear."
+            ],
+            [
+              "doplnková informácia (non-defining, appositive)",
+              "Bratislava**,** the capital of Slovakia**,** lies on the Danube."
+            ],
+            [
+              "oslovenie",
+              "Let’s eat**,** Grandma."
+            ],
+            [
+              "zoznam a prídavné mená, medzi ktoré sa dá dať and",
+              "a long**,** exhausting day"
+            ],
+            [
+              "priama reč",
+              "“I can help**,**” she said."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Keď je vedľajšia veta **druhá**, čiarka väčšinou nie je: He was late because the alarm did not ring. Jeden podmet, dve slovesá = bez čiarky: George looked at Lennie and shook his head.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Sedem miest, kde čiarka patrí",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Veta alebo fráza s informáciou navyše; veta funguje aj bez nej a vieme, o koho ide.",
+          "jednoducho": "My brother, who lives in Prague, is a doctor. → mám len jedného brata.",
+          "nazov": "Non-defining clause",
+          "typ": "pojem"
+        },
+        {
+          "text": "Čiarky menia význam. The students, who had revised, passed. = učili sa všetci. The students who had revised passed. = prešli len tí, čo sa učili. A „I’m not leaving, Lennie.“ je niečo iné ako „I’m not leaving Lennie.“",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Doplnková informácia ide medzi čiarky, nutná nie",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Medzi podmetom a slovesom: ✗ The man who lives next door, is a mechanic.",
+            "Comma splice (dve vety len čiarkou): ✗ The bus was late, we walked. → …late, so we walked. / …late; we walked.",
+            "Pred that a pri defining vete: ✗ He said, that he was tired. ✗ This is the girl, who sits next to me.",
+            "However nie je spojka: ✗ It was late, however, we continued. → It was late; however, we continued."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Kde je čiarka chyba",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Myslím, že má pravdu. → I think that he is right.",
+            "Neviem, kde býva. → I don’t know where she lives.",
+            "Prišiel, aby pomohol. → He came to help."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Slovenské čiarky nepreberaj",
+      "zWebu": false
+    }
+  ],
+  "sprint": "Sprint 2",
+  "sprintNum": 2,
+  "tema": "Accuracy Lab: Commas (čiarky v angličtine)",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T17:55:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Of Mice and Men · Lesson 2.4 Let’s Eat, Grandma – Theory: Commas",
+      "url": "https://ela-omam.netlify.app/#theory-2-4"
+    },
+    {
+      "nazov": "Classroom: Chapter 2 Vocabulary + Chapter 3 + Accuracy Lab: Commas (Tab 2.4)",
+      "url": "https://classroom.google.com/c/ODc1MzU1Mzg3NDY2/a/OTAxNTI0NzIwODg2/details"
+    }
+  ],
+  "zhrnutie": "Väčšina pravidiel stojí na jednej myšlienke: ==nutná informácia je bez čiarky, doplnková ide medzi čiarky==. Čiarku dávame pred spojku medzi dvoma vetami, po úvodnej vedľajšej vete, okolo vsuviek, pri oslovení, v zoznamoch a v priamej reči. **Nikdy** nie medzi podmet a sloveso a nie pred that, ako sme zvyknutí zo slovenčiny."
+}

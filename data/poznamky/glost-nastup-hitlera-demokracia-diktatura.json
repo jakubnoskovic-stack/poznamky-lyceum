@@ -1,0 +1,188 @@
+{
+  "datum": "2026-10-12",
+  "id": "glost-nastup-hitlera-demokracia-diktatura",
+  "otazky": [
+    {
+      "a": "V januári 1933.",
+      "q": "Kedy sa Hitler stal kancelárom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Núdzový dekrét, ktorý pozastavil základné práva.",
+      "q": "Čo nasledovalo po požiari Reichstagu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Vláde vydávať zákony bez parlamentu.",
+      "q": "Čo umožnil splnomocňovací zákon?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Dachau, marec 1933.",
+      "q": "Kde vznikol prvý koncentračný tábor?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Menovanie, požiar Reichstagu, splnomocňovací zákon, zákaz strán.",
+      "q": "Zoraď: zákaz strán, menovanie kancelárom, splnomocňovací zákon, požiar Reichstagu.",
+      "typ": "použi"
+    },
+    {
+      "a": "Parlament sám odovzdal moc a ďalšie kroky boli formálne legálne.",
+      "q": "Prečo je splnomocňovací zákon „kľúčový kameň“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Legálny nástup cez voľby a postupné oslabovanie kontroly moci legálnymi nástrojmi.",
+      "q": "Čo je autokratický legalizmus?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Navonok sa dodržiavajú zákony a inštitúcie existujú.",
+      "q": "Prečo je autokratický legalizmus ťažšie rozpoznateľný ako puč?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Bráňte inštitúcie, pozor na nebezpečný slovník, verte v pravdu.",
+      "q": "Vymenuj 3 rady T. Snydera.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Napr. núdzový dekrét – parlament a súdy mohli trvať na časovom obmedzení a kontrole.",
+      "q": "Napíš jeden varovný signál z príbehu Nemecka a čo sa dalo urobiť.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Mesiac",
+            "Udalosť",
+            "Čo sa zmenilo"
+          ],
+          "riadky": [
+            [
+              "január",
+              "Hitler menovaný za kancelára",
+              "nacisti sú vo vláde legálne"
+            ],
+            [
+              "február",
+              "požiar Reichstagu → núdzový dekrét",
+              "pozastavené základné práva, zatkývanie oponentov"
+            ],
+            [
+              "marec",
+              "voľby",
+              "NSDAP víťazí, ale bez absolútnej väčšiny"
+            ],
+            [
+              "marec",
+              "prvý koncentračný tábor Dachau",
+              "politickí odporcovia za môžou bez súdu"
+            ],
+            [
+              "marec",
+              "splnomocňovací zákon",
+              "vláda môže vydávať zákony bez parlamentu"
+            ],
+            [
+              "júl",
+              "zákaz všetkých strán okrem NSDAP",
+              "jednostranový štát"
+            ],
+            [
+              "november",
+              "voľby s jednotnou kandidátkou",
+              "voľby už nie sú slobodné"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Otázka z hodiny: ktorý krok bol „kľúčový kameň“? Často sa uvádza **splnomocňovací zákon**: parlament sám odovzdal moc a ostatné kroky už boli formálne legálne. Argumentovať sa dá aj núdzovým dekrétom, ktorý zrušil práva.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Rok 1933 krok za krokom"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "1923 Pivný puč: pokus silou, fiasko (extrémna pravica).",
+            "1928 voľby: radikálna pravica, len 2,6 %.",
+            "1933: legálny nástup a rozbitie demokracie zvnútra."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Cesta NSDAP k moci"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Politik alebo strana sa dostanú k moci legálne cez voľby a použijú legálne nástroje na postupné oslabenie kontrolných mechanizmov demokracie.",
+          "jednoducho": "Navonok všetko podľa zákona, ale inštitúcie postupne prestanú kontrolovať moc (napr. zmena volebných pravidiel).",
+          "nazov": "Autokratický legalizmus",
+          "typ": "pojem"
+        },
+        {
+          "text": "Dnes je to častejší spôsob úpadku demokracie ako puč. „Demokracie dnes neumierajú s treskom, ale s povzdychom.“ Navonok inštitúcie fungujú, no strácajú svoju funkciu.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Na hodine sme porovnávali Hitlerovu cestu s cestou Vladimira Putina a s Maďarskom za Orbána (texty v Classroom). Typické kroky z materiálu: kontrola médií, dohoda s bohatými, odstránenie oponentov, využitie strachu a kríz, obviňovanie vonkajších nepriateľov, manipulácia volieb."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Nie každá vláda, ktorá mení zákony, je autokratická. Signálom je, že zmeny oslabujú kontrolu moci (súdy, médiá, slobodné voľby)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Autokratický legalizmus"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nezabudnite na profesionálnu etiku.",
+            "Bráňte inštitúcie.",
+            "Zoberte na seba zodpovednosť za okolitý svet.",
+            "Pozor na nebezpečný slovník.",
+            "Zachovajte pokoj, aj keď sa blíži niečo nepredstaviteľné.",
+            "Verte v pravdu."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Snyder: O tyranii (rady na ochranu demokracie)"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Ako Hitler premenil demokraciu na diktatúru (1933) a autokratický legalizmus",
+  "tyzden": "Week 6",
+  "tyzdenNum": 6,
+  "vytvorene": "2026-12-13T18:45:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "2.5 Ako sa z demokracie stávajú diktatúry (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1tLRoxaZKcEff7w3--bCAx_DPux8zxPyqanjWliWNbR4/edit"
+    },
+    {
+      "nazov": "Snyder: O tyranii, skrátené (Google Docs)",
+      "url": "https://docs.google.com/document/d/1Zdm9lkGxEYlxm6cW4m4QS__xlnQDrQc-nqjgBm05xqQ/edit"
+    }
+  ],
+  "zhrnutie": "Hitler sa stal kancelárom **legálne** v januári 1933 a za necelý rok rozbil demokraciu: požiar Reichstagu, núdzový dekrét, splnomocňovací zákon, prvý koncentračný tábor, zákaz strán a voľby s jednou kandidátkou. Dnes sa demokracie častejšie rozpadajú **autokratickým legalizmom**: politik vyhrá voľby a legálne oslabuje kontrolu moci. Historik **Timothy Snyder** radí, ako demokraciu chrániť."
+}

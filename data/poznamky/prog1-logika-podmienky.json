@@ -1,0 +1,220 @@
+{
+  "datum": "2026-09-15",
+  "id": "prog1-logika-podmienky",
+  "otazky": [
+    {
+      "a": "bool.",
+      "q": "Aký typ musí mať podmienka v if?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Výsledok je int, nie bool; treba porovnanie, napr. == 0.",
+      "q": "Prečo nejde if (cislo % 3)?",
+      "typ": "prečo"
+    },
+    {
+      "a": "= priradí hodnotu, == porovná.",
+      "q": "Aký je rozdiel medzi = a ==?",
+      "typ": "fakt"
+    },
+    {
+      "a": "9",
+      "q": "Čo je Math.Pow(3, 2)?",
+      "typ": "fakt"
+    },
+    {
+      "a": "cislo >= 1 && cislo <= 100",
+      "q": "Napíš podmienku: číslo je od 1 do 100 vrátane.",
+      "typ": "použi"
+    },
+    {
+      "a": "znak == 'a' || znak == 'A'",
+      "q": "Napíš podmienku: znak je veľké alebo malé a.",
+      "typ": "použi"
+    },
+    {
+      "a": "&&.",
+      "q": "Má prednosť && alebo ||?",
+      "typ": "fakt"
+    },
+    {
+      "a": "! sa vzťahuje na 5, ktoré nie je bool.",
+      "q": "Prečo je !5 + 6 == 10 chyba?",
+      "typ": "prečo"
+    },
+    {
+      "a": "text.Contains('.') || text.Contains('-')",
+      "q": "Oprav: text.Contains('.' || '-')",
+      "typ": "použi"
+    },
+    {
+      "a": "a < 4 || (b > 12 && c > 6)",
+      "q": "Ako sa vyhodnotí a < 4 || b > 12 && c > 6?",
+      "typ": "použi"
+    },
+    {
+      "a": "Len keď sú pravdivé obe.",
+      "q": "Kedy je x && y pravda?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Či text neobsahuje veľké písmená.",
+      "q": "Čo testuje text.ToLower() == text?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Objekt",
+            "Príklady"
+          ],
+          "riadky": [
+            [
+              "`Console`",
+              "`ReadLine()`, `Write(...)`, `WriteLine(...)`"
+            ],
+            [
+              "`Convert`",
+              "`ToString(...)`, `ToInt32(...)`"
+            ],
+            [
+              "`Math`",
+              "`Math.PI`, `Math.Sqrt(16)`, `Math.Pow(3, 2)` = 9"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Bežné objekty, ktoré už poznáme"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "int cislo = 4;\nif (cislo % 3)        // CHYBA: výsledok je int (1), nie bool\n{\n    Console.WriteLine(\"ok\");\n}\n\nif (cislo % 3 == 0)   // správne: porovnanie vráti bool\n{\n    Console.WriteLine(\"delitelne 3\");\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "V niektorých jazykoch (C, Python) sa číslo dá použiť ako podmienka. C# je prísnejší: chce jasnú odpoveď áno/nie, preto `if (1)` neskompiluje.",
+          "typ": "preco"
+        },
+        {
+          "body": [
+            "`=` priradí hodnotu, `==` porovná. `if (veta[0] = '#')` je chyba, správne `==`.",
+            "`Console.ReadLine()` vracia string, nie int: `int vstup = Console.ReadLine();` je chyba.",
+            "Pozor na zátvorky `{ }`: `else` musí byť až za uzavretou `}` od `if`."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "if potrebuje bool, nie číslo"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Operátor",
+            "Význam",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "`==` / `!=`",
+              "rovná sa / nerovná sa",
+              "`x != 0`"
+            ],
+            [
+              "`<` `>` `<=` `>=`",
+              "porovnania",
+              "`a >= 0`"
+            ],
+            [
+              "`&&`",
+              "a zároveň (obe pravdivé)",
+              "`a >= 0 && a < 10`"
+            ],
+            [
+              "`||`",
+              "alebo (aspoň jedna)",
+              "`znak == 'a' || znak == 'A'`"
+            ],
+            [
+              "`!`",
+              "neguje",
+              "`!(x == 5)`"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Logické operátory"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "`!x` negácia",
+            "`*` `/` `%`",
+            "`+` `-`",
+            "`<` `>` `<=` `>=`",
+            "`==` `!=`",
+            "`&&`",
+            "`||`",
+            "`=` priradenie"
+          ],
+          "typ": "kroky"
+        },
+        {
+          "jazyk": "csharp",
+          "kod": "if ((a >= 0) && (a < 10)) { ... }\nif (a >= 0 && a < 10) { ... }   // to isté, porovnania majú prednosť pred &&",
+          "typ": "kod"
+        },
+        {
+          "text": "`5 + 6 != 10` je pravda. `!(5 + 6 == 10)` je tiež pravda. Ale `!5 + 6 == 10` je chyba, lebo `!` sa naviazať na číslo 5 a to nie je bool.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Priorita: od najvyššej"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "// && má prednosť pred ||, takže toto:\nif (meno.Length < 4 || meno.Length > 12 && heslo.Length > 6)\n// sa číta ako:\nif (meno.Length < 4 || (meno.Length > 12 && heslo.Length > 6))",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Keď kombinuješ && a ||, vždy daj zátvorky tam, kde ich myslíš.",
+            "`text.Contains('.' || '_')` nefunguje. Správne: `text.Contains('.') || text.Contains('_')`."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Zátvorky menia význam"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Logika: bool, porovnania, &&, ||, ! a priorita operátorov",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T17:21:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.3 - Logic (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1ta-5QGsFC3Y4U2sp_5Te7bGIe2_oNmMROEHdrLDHclU/edit"
+    },
+    {
+      "nazov": "P1 ws 1.3 - Logic v2 (Google Docs)",
+      "url": "https://docs.google.com/document/d/1jUhbE65XIv1B27Dlw3JxvVokdMNLCSp0wp8NxN_b2-c/edit"
+    }
+  ],
+  "zhrnutie": "Podmienka v `if` musí byť typu **bool** (`true`/`false`), nie číslo. Porovnania (`==`, `!=`, `<`, `>=`) vracajú bool a spájame ich cez **&&** (a zároveň), **||** (alebo) a **!** (nie). Operátory majú **prioritu**: najprv aritmetika, potom porovnania, potom &&, potom ||. Pri pochybnosti pomôžu zátvorky."
+}

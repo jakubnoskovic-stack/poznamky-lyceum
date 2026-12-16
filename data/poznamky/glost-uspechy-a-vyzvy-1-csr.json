@@ -1,0 +1,237 @@
+{
+  "datum": "2026-09-24",
+  "id": "glost-uspechy-a-vyzvy-1-csr",
+  "otazky": [
+    {
+      "a": "90–92 %.",
+      "q": "Aký podiel priemyslu malo Česko v roku 1918?",
+      "typ": "fakt"
+    },
+    {
+      "a": "UK 1919, SND 1920, rozhlas 1926 (alebo nárast novín, Matica).",
+      "q": "Uveď 3 dôkazy rozvoja školstva a kultúry na Slovensku.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Baťa Svit, obuvnícke závody v Partizánskom (Magnezitka Jelšava, ŽOS Trnava).",
+      "q": "Uveď 2 nové priemyselné podniky na Slovensku.",
+      "typ": "fakt"
+    },
+    {
+      "a": "42,1 % vs. 19,4 %.",
+      "q": "Aký bol podiel zamestnaných v priemysle 1930 v Česku a na Slovensku?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Začínalo z horšej pozície (agrárne, bez elektriny a odborníkov).",
+      "q": "Prečo Slovensko zaostávalo aj po rokoch?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Pomoc: chýbali učitelia. Obmedzenie: pocit českej dominancie.",
+      "q": "Bol príchod 1 400 českých učiteľov pomoc alebo obmedzenie? Daj obe interpretácie.",
+      "typ": "použi"
+    },
+    {
+      "a": "Nemci (23 %).",
+      "q": "Aká bola najpočetnejšia menšina v ČSR?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Voliť, zakladať školy a strany, náboženskú slobodu, občianske práva.",
+      "q": "Aké práva získali menšiny?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Bol to politický konštrukt; Slováci sa cítili nedocenení a menšiny (Nemci) vylúčené.",
+      "q": "Prečo bol „československý národ“ problémom?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Tvrdenie + vysvetlenie (šírenie industrializácie) + dôkaz (Baťa Svit, Magnezitka, ŽOS).",
+      "q": "Napíš argument, že ČSR bola pre Slovensko ekonomickým prínosom.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Česko malo **90–92 % priemyslu** celého štátu.",
+            "Do 1914 elektrinu na Slovensku využívalo len 14 % obyvateľstva, v českých krajinách 5× viac.",
+            "Chýbali slovenskí učitelia, sudcovia, lekári, úradníci a odborníci (dedičstvo maďarizácie v Uhorsku)."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Štartovacia čiara 1918"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Dôkaz",
+            "Rok"
+          ],
+          "riadky": [
+            [
+              "Univerzita Komenského",
+              "1919"
+            ],
+            [
+              "Slovenské národné divadlo",
+              "1920"
+            ],
+            [
+              "obnovená činnosť Matice slovenskej",
+              "1919"
+            ],
+            [
+              "rozhlasové vysielanie",
+              "1926"
+            ],
+            [
+              "novinové tituly: z 23 na 186",
+              "1918 → 1928"
+            ],
+            [
+              "svetová literatúra v slovenčine",
+              "medzivojnové obdobie"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Na Slovensko prišlo **1 400 českých učiteľov**. Jeden fakt, dve interpretácie: **záchrana a pomoc** (chýbali slovenskí učitelia) alebo **česká dominancia** (Slováci sa cítili odsunutí).",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Kultúra a školstvo: veľký úspech"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nové podniky: Baťa vo Svite (syntetické vlákna), obuvnícke závody v Partizánskom, Magnezitka v Jelšave, ŽOS Trnava (železničné vozne)."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "hlavicka": [
+            "Ukazovateľ (okolo 1930)",
+            "České krajiny",
+            "Slovensko"
+          ],
+          "riadky": [
+            [
+              "zamestnaní v priemysle",
+              "42,1 %",
+              "19,4 %"
+            ],
+            [
+              "počet tovární (príklad z textu)",
+              "117",
+              "7"
+            ],
+            [
+              "obce s elektrinou",
+              "–",
+              "len 31 %"
+            ],
+            [
+              "mzdy",
+              "vyššie",
+              "nižšie"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Slovensko štartovalo z oveľa horšej pozície, a hoci sa rozvíjalo, český priemysel bol už hotový a konkurencieschopnejší. Rozdiel sa preto zmenšoval len pomaly.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Ekonomika: rast, ale stále zaostanie"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Národnosť",
+            "Podiel"
+          ],
+          "riadky": [
+            [
+              "Češi",
+              "48 %"
+            ],
+            [
+              "Nemci",
+              "23 %"
+            ],
+            [
+              "Slováci",
+              "16 %"
+            ],
+            [
+              "Maďari",
+              "5,47 %"
+            ],
+            [
+              "Rusíni",
+              "3,39 %"
+            ],
+            [
+              "Židia / Poliaci",
+              "1,33 % / 0,56 %"
+            ],
+            [
+              "Rómovia",
+              "neuvedení samostatne"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Ústava 1920 začína „My, národ Československý“. Menšiny získali **volebné právo, právo zakladať školy, inštitúcie a strany, náboženskú slobodu a občianske práva**.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Fikcia jedného „československého národa“: Češi a Slováci spolu tvorili väčšinu, Slovákov sa to dotklo (autonomisti, deklarácia SĽS 1923).",
+            "Nemci boli početnejší ako Slováci, no nemali postavenie štátotvorného národa.",
+            "Židia a Rómovia čelili predsudkom (napr. zákon o kočovných Cigánoch 1927)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Demokracia a národnosti"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Tvrdenie: Vznik ČSR bol pre Slovákov prínosom, lebo viedol k rozvoju školstva a kultúry. Vysvetlenie: štát podporoval vznik nových inštitúcií a vydavateľskú činnosť. Dôkaz: UK 1919, SND 1920, novín z 23 na 186.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Esej: 2 argumenty"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Úspechy a výzvy 1. ČSR: ekonomika, kultúra, demokracia, národnosti",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T18:30:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "LP_1.6_ČSR ekonomika, kultúra, demokracia, národnosti (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1GJT72ZsLD1JHbFZYDL6HpBp38UBM8XRSLFCKtsiZmco/edit"
+    }
+  ],
+  "zhrnutie": "1. ČSR spojila veľmi rozdielne regióny: priemyselné Česko a agrárne Slovensko s Podkarpatskou Rusou. Slovensku priniesla veľký **rozvoj školstva a kultúry** a čiastočne aj priemyslu, no **hospodársky zaostávalo** až do konca. ČSR bola **demokraciou** s právami pre menšiny, ale mnohonárodný štát (Nemci 23 %, Slováci 16 %) mal aj svoje **limity**: centralizmus, nespokojnosť menšín a autonomistov."
+}

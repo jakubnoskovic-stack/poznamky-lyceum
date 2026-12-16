@@ -1,0 +1,136 @@
+{
+  "datum": "2026-12-16",
+  "id": "prog1-disneyho-metoda",
+  "otazky": [
+    {
+      "a": "Snílek, Realista a Kritik.",
+      "q": "Aké tri roly má Disneyho metóda?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Snílek → Realista → Kritik → Realista.",
+      "q": "V akom poradí sa roly striedajú?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Lebo by zahynuli aj dobré nápady skôr, než ich Realista posúdi.",
+      "q": "Prečo Snílek nesmie škrtať nápady?",
+      "typ": "preco"
+    },
+    {
+      "a": "Lebo z kritiky treba spraviť opravený plán, ktorý sa dá naozaj urobiť.",
+      "q": "Prečo metóda končí Realistom, a nie Kritikom?",
+      "typ": "preco"
+    },
+    {
+      "a": "Kritik hodnotí plán, nie ľudí – má povedať, čo v pláne nefunguje a ako to zlepšiť.",
+      "q": "Kritik povie: „Tvoj nápad je hlúpy.“ Čo je zle?",
+      "typ": "pouzi"
+    },
+    {
+      "a": "Necháte najviac 4 a zvyšok presuniete do „Bolo by pekné“ alebo „Neskôr“.",
+      "q": "Máte 9 vecí v koši „Musí byť“. Čo spravíte?",
+      "typ": "pouzi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "stredné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Rola",
+            "Otázka",
+            "Pravidlo"
+          ],
+          "riadky": [
+            [
+              "Snílek",
+              "Čo by bolo skvelé?",
+              "Nikdy nepovie „to sa nedá“."
+            ],
+            [
+              "Realista",
+              "Ako to spravíme? Kto, čo, v akom poradí?",
+              "Nesmeje sa nápadom."
+            ],
+            [
+              "Kritik",
+              "Čo môže zlyhať? Čo je nejasné?",
+              "Hodnotí plán, nie ľudí."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Keď sníváš a kritizuješ naraz, dobré nápady zahynú skôr, než sa vôbec povedia. Oddelené roly dajú priestor každému spôsobu myslenia.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Tri roly = tri spôsoby myslenia",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Snílek** – zbiera nápady (cieľ aspoň 10), nič sa nekráti.",
+            "**Realista** – roztriedi nápady do košov: Musí byť (najviac 4), Bolo by pekné, Neskôr. Pri každom „Musí byť“: kto to spraví a aký je prvý malý krok.",
+            "**Kritik** – hľadá, čo je príliš veľké, nejasné, čo zdrží, kde sa hráč nudí. Ku každej slabine jedno zlepšenie.",
+            "**Späť k Realistovi** – upraví plán podľa Kritika a napíše jednu vetu o hre: kto je hráč, čo robí a čím je zvláštna."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Poradie končí Realistom, nie Kritikom",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Jedna rola naraz, ďalej sa ide až na signál „zmena“.",
+            "Nič sa nevymazáva, ani zavrhnuté nápady.",
+            "Snílek zoznam nekráti, kráti až Realista a Kritik.",
+            "Každý povie aspoň jeden nápad v každej role."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Rola sa **nemení po každom nápade**, ale až keď je celé kolo hotové.",
+            "Metóda **nekončí Kritikom** – posledné slovo má Realista, ktorý plán opraví."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Pravidlá, ktoré metódu držia pokope",
+      "zWebu": false
+    },
+    {
+      "bloky": [
+        {
+          "text": "**Snílek:** víla, hovoriace myši, bál, tekvica sa mení na kočiar. **Realista:** myši ako vedľajšie postavy, jeden bál, kočiar ako zlomový moment. **Kritik:** Pochopia diváci, prečo musí odísť o polnoci? **Späť k Realistovi:** polnoc ako limit, topánočka ako dôkaz, jedna hlavná cesta príbehu.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Príklad: Popoluška",
+      "zWebu": false
+    }
+  ],
+  "sprint": "Sprint 2",
+  "sprintNum": 2,
+  "tema": "Disneyho metóda: návrh našej hry",
+  "tyzden": "Week 8",
+  "tyzdenNum": 8,
+  "vytvorene": "2026-12-16T17:45:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Disneyho_metoda.pdf (Classroom, Prog1)",
+      "url": "https://drive.google.com/file/d/1A7RB1PN85OVWSg1lizhNhpMVRTaGrlKn/view"
+    }
+  ],
+  "zhrnutie": "Disneyho metóda je spôsob, ako nápad **vymyslieť, zrealizovať a vylepšiť**. Tím prechádza tromi rolami – Snílek, Realista, Kritik – a v každej rozmýšľa ==iba jedným spôsobom naraz==. Na konci ostane plán hry, ktorý sa dá naozaj urobiť."
+}

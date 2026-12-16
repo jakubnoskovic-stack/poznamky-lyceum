@@ -1,0 +1,261 @@
+{
+  "datum": "2026-09-22",
+  "id": "pm-iniciacia-business-case-smart-swot",
+  "otazky": [
+    {
+      "a": "Jasné prečo, ostrý cieľ a rozhodnutie GO / NO-GO.",
+      "q": "Aký je výstup fázy iniciácie?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Prečo, pre koho, aký prínos.",
+      "q": "Na aké 3 otázky odpovedá business case?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nájsť skutočný účel/príčinu.",
+      "q": "Na čo slúži technika 5× prečo?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Zlý cieľ alebo dôvod pokazí všetko, čo na ňom stavíme.",
+      "q": "Prečo sa najdrahšie chyby robia na začiatku?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Tí s veľkým vplyvom aj záujmom.",
+      "q": "Kto sú kľúčoví stakeholderi?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Napr.: Do konca júna spravím test B2 s aspoň 70 %, 3× týždenne sa učím 30 minút.",
+      "q": "Prepíš na SMART: „Chcem sa zlepšiť v angličtine.“",
+      "typ": "použi"
+    },
+    {
+      "a": "T – hrozba zvonka.",
+      "q": "Je „skúškové obdobie“ pri festivale W alebo T?",
+      "typ": "použi"
+    },
+    {
+      "a": "W – vnútorná slabá stránka.",
+      "q": "Je „malý tím“ S, W, O alebo T?",
+      "typ": "použi"
+    },
+    {
+      "a": "Merateľný.",
+      "q": "Čo znamená M v SMART?",
+      "typ": "fakt"
+    },
+    {
+      "a": "S/W sú vnútorné, O/T vonkajšie.",
+      "q": "Aký je rozdiel medzi S/W a O/T?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Aby sme vedeli, s kým ako komunikovať a kto môže projekt ovplyvniť.",
+      "q": "Prečo treba poznať stakeholderov?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Business case, 5× prečo, stakeholderi, SMART, SWOT.",
+      "q": "Vymenuj 5 techník iniciácie.",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "pm",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Zistíme problém alebo príležitosť a jasný cieľ.",
+            "Overíme, či to vôbec má zmysel robiť.",
+            "Zmapujeme, koho sa to týka.",
+            "Rozhodneme GO / NO-GO."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Celú hodinu ide jeden projekt: **Školský festival**. Deadline 2 mesiace, rozpočet 1 500 €, tímy program, marketing, logistika, financie.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Čo sa deje v iniciácii"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Otázka",
+            "Festival"
+          ],
+          "riadky": [
+            [
+              "PREČO – aký problém riešime?",
+              "nuda po škole, slabá komunita medzi triedami"
+            ],
+            [
+              "PRE KOHO – komu to prinesie hodnotu?",
+              "žiaci, učitelia, možno rodičia"
+            ],
+            [
+              "AKÝ PRÍNOS – čo získame?",
+              "zážitok, spolupatričnosť, prezentácia školy"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Business case: prečo to robíme"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Pýtaj sa „prečo?“ päťkrát za sebou, kým sa nedostaneš od prvej povrchnej odpovede k skutočnému dôvodu.",
+          "typ": "text"
+        },
+        {
+          "text": "Chceme koncert. Prečo? Aby prišli ľudia. Prečo? Aby sa stretli triedy. Prečo? Lebo sa nepoznajú. Prečo? Nemáme spoločné akcie. Prečo? → Skutočný účel: **prepojiť triedy** (koncert je len prostriedok).",
+          "typ": "priklad"
+        },
+        {
+          "text": "Keď poznáš skutočný účel, vieš vybrať najlepší spôsob a nerobíš veci, ktoré k cieľu nevedu.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "5× prečo: k skutočnému účelu"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Všetci, koho projekt ovplyvní alebo majú naň vplyv.",
+          "jednoducho": "Pri festivale: vedenie školy, učitelia, žiaci, školník, rodičia, sponzori.",
+          "nazov": "Stakeholderi (zainteresované strany)",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Malý záujem",
+            "Veľký záujem"
+          ],
+          "riadky": [
+            [
+              "Veľký vplyv",
+              "udržuj spokojných",
+              "**kľúčoví** – komunikuj najviac (riaditeľ, hlavný tím)"
+            ],
+            [
+              "Malý vplyv",
+              "sleduj",
+              "informuj"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Stakeholderi: koho sa to týka"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Písmeno",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "S",
+              "špecifický – konkrétny, jasný"
+            ],
+            [
+              "M",
+              "merateľný – vieme overiť"
+            ],
+            [
+              "A",
+              "dosiahnuteľný – reálny"
+            ],
+            [
+              "R",
+              "relevantný – dáva zmysel k účelu"
+            ],
+            [
+              "T",
+              "časový – má termín"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Zlý cieľ: „Spravme super festival.“ SMART: „Zorganizujeme festival pre 200 žiakov do 15. júna s rozpočtom 1 500 €.“",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "SMART: z účelu ostrý cieľ"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Pozitívne",
+            "Negatívne"
+          ],
+          "riadky": [
+            [
+              "Vnútri (my)",
+              "**S** silné stránky: šikovný tím, podpora vedenia",
+              "**W** slabé stránky: málo času, žiadny rozpočet navyše"
+            ],
+            [
+              "Zvonka",
+              "**O** príležitosti: sponzor, pekné počasie, médiá",
+              "**T** hrozby: skúškové, dážď, nezáujem"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "S a W sú **vnútorné** (závisia od nás), O a T **vonkajšie** (prichádzajú zvonka).",
+            "Dážď nie je slabá stránka, ale hrozba."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "SWOT analýza"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Business case: prečo a pre koho.",
+            "5× prečo: skutočný účel.",
+            "Stakeholderi: koho sa to týka.",
+            "SMART: ostrý cieľ.",
+            "SWOT: silné/slabé, šance/hrozby → GO / NO-GO."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Zhrnutie iniciácie"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Iniciácia 1: business case, 5× prečo, stakeholderi, SMART a SWOT",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T17:50:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "S1W3_iniciácia1 (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1yAiWxfuiImqFxqfgbvX_2zY_94C1H3b--WGK0jTrPyY/edit"
+    }
+  ],
+  "zhrnutie": "**Iniciácia** je prvá fáza projektu: zistíme problém alebo príležitosť, overíme, či má projekt zmysel, a zmapujeme, koho sa týka. Používame päť techník: **business case**, **5× prečo**, **stakeholderi**, **SMART** a **SWOT**. Výstupom je rozhodnutie **GO / NO-GO**. Najdrahšie chyby vznikajú práve na začiatku."
+}

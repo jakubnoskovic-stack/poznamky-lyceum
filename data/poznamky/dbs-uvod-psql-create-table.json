@@ -1,0 +1,314 @@
+{
+  "datum": "2026-09-08",
+  "id": "dbs-uvod-psql-create-table",
+  "otazky": [
+    {
+      "a": "PostgreSQL je server (drží údaje, vykonáva SQL), psql je klient, cez ktorý mu posielame príkazy.",
+      "q": "Aký je rozdiel medzi PostgreSQL a psql?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Riadok = jeden záznam, stĺpec = jedna vlastnosť všetkých záznamov.",
+      "q": "Čo predstavuje riadok a čo stĺpec?",
+      "typ": "fakt"
+    },
+    {
+      "a": "\\dt",
+      "q": "Ktorým príkazom v psql zobrazíš zoznam tabuliek?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Je to pomocný príkaz klienta psql, nie SQL.",
+      "q": "Prečo `\\dt` nefunguje v DataGripe?",
+      "typ": "prečo"
+    },
+    {
+      "a": "V databáze, ku ktorej si pripojený, nie v skola. Najprv `\\c skola`.",
+      "q": "Po `CREATE DATABASE skola;` vytváraš tabuľky. Kde vzniknú?",
+      "typ": "použi"
+    },
+    {
+      "a": "NUMERIC(8,2), INTEGER, BOOLEAN.",
+      "q": "Aký typ zvolíš pre cenu, počet kusov a dostupnosť?",
+      "typ": "použi"
+    },
+    {
+      "a": "999999.99",
+      "q": "Najväčšie číslo, ktoré sa zmestí do NUMERIC(8,2)?",
+      "typ": "použi"
+    },
+    {
+      "a": "NUMERIC počíta presne, bez zaokrúhľovacích chýb.",
+      "q": "Prečo pre peniaze nepoužiť bežné desatinné číslo, ale NUMERIC?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Čiarka za posledným stĺpcom.",
+      "q": "Nájdi chybu: CREATE TABLE a (x TEXT, y INTEGER,);",
+      "typ": "použi"
+    },
+    {
+      "a": "Zabráni chybe, ak tabuľka neexistuje; ak existuje, zmaže ju.",
+      "q": "Čo robí IF EXISTS pri DROP TABLE?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Je práve používaná; najprv sa prepni do inej (\\c postgres).",
+      "q": "Prečo nejde zmazať databázu, ku ktorej si pripojený?",
+      "typ": "prečo"
+    },
+    {
+      "a": "CREATE TABLE knihy (nazov TEXT, pocet_stran INTEGER);",
+      "q": "Napíš CREATE TABLE knihy so stĺpcami nazov (text), pocet_stran (celé číslo).",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "dbs",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "definicia": "Usporiadané údaje v riadkoch a stĺpcoch.",
+          "jednoducho": "Ako Excel hárok: tabuľka `produkty` má produkty.",
+          "nazov": "Tabuľka",
+          "typ": "pojem"
+        },
+        {
+          "body": [
+            "**Riadok** = jeden záznam (jeden produkt).",
+            "**Stĺpec** = jedna vlastnosť všetkých záznamov (cena). Má názov a dátový typ.",
+            "**PostgreSQL** = databázový server, uchováva údaje a vykonáva SQL.",
+            "**psql** = textový klient v termináli. **DataGrip** = grafický klient (Week 2)."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Server a klient sú oddelené: údaje sú na jednom mieste (server) a pripojiť sa k nim môže viac klientov naraz.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Databáza, tabuľka, riadok, stĺpec"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Príkaz",
+            "Čo robí"
+          ],
+          "riadky": [
+            [
+              "`ls`",
+              "vypíše obsah priečinka (Windows cmd: `dir`)"
+            ],
+            [
+              "`cd Downloads`",
+              "prejde do priečinka"
+            ],
+            [
+              "`cd ..`",
+              "o úroveň vyššie"
+            ],
+            [
+              "`cd \"01 Sprint 1\"`",
+              "cesta s medzerami do úvodzoviek"
+            ],
+            [
+              "`pwd`",
+              "ukáže celú cestu"
+            ],
+            [
+              "`psql postgres`",
+              "otvorí psql a pripojí sa k databáze postgres"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Terminál: kde som a kam idem"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Príkaz",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "`\\conninfo`",
+              "info o aktuálnom spojení"
+            ],
+            [
+              "`\\l`",
+              "zoznam databáz"
+            ],
+            [
+              "`\\c nazov`",
+              "prepnúť sa do databázy"
+            ],
+            [
+              "`\\dt`",
+              "zoznam tabuliek"
+            ],
+            [
+              "`\\d produkty`",
+              "štruktúra tabuľky"
+            ],
+            [
+              "`\\du`",
+              "zoznam rolí"
+            ],
+            [
+              "`\\q`",
+              "ukončiť psql"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Pomocné príkazy nepotrebujú bodkočiarku a fungujú **len v psql**, nie v DataGripe.",
+            "`cd` a `ls` patria do terminálu, nie do SQL konzoly.",
+            "SQL príkaz bez `;` ešte nie je ukončený."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Pomocné príkazy psql začínajú spätnou lomkou"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "CREATE DATABASE cvicna_databaza;\n\\l\n\\c cvicna_databaza\n\\conninfo",
+          "typ": "kod"
+        },
+        {
+          "text": "Najprv overíš, že databáza existuje (`\\l`), potom sa pripojíš (`\\c`) a skontroluješ spojenie. Nové tabuľky vznikajú v databáze, ku ktorej si práve pripojený.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Vytvorenie databázy ťa do nej neprepne"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Typ",
+            "Na čo",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "`TEXT`",
+              "text bez limitu",
+              "'Zošit'"
+            ],
+            [
+              "`VARCHAR(50)`",
+              "text najviac 50 znakov",
+              "'Modré pero'"
+            ],
+            [
+              "`INT` / `INTEGER`",
+              "celé číslo (to isté)",
+              "15"
+            ],
+            [
+              "`NUMERIC(8,2)`",
+              "presné desatinné číslo: 8 číslic, z toho 2 za bodkou",
+              "1250.50"
+            ],
+            [
+              "`BOOLEAN`",
+              "pravda/nepravda",
+              "true, false"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Počet kusov → `INTEGER`, cena → `NUMERIC`, dostupnosť → `BOOLEAN`. Pri `NUMERIC(8,2)` ostáva najviac 6 číslic pred bodkou (max. 999999.99). Hodnota s viac desatinnými miestami sa zaokrúhli na dve.",
+          "typ": "priklad"
+        },
+        {
+          "text": "Pri peniazoch chceme `NUMERIC`, lebo počíta presne. Typ tiež stráži, aby sa do stĺpca nedostal nezmysel (text do čísla).",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Dátový typ určuje, čo sa do stĺpca zmestí"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "CREATE TABLE produkty (\n    nazov TEXT,\n    cena NUMERIC(8,2),\n    skladom INTEGER,\n    aktivny BOOLEAN\n);",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Za názvom tabuľky sú v zátvorkách stĺpce: **názov typ**.",
+            "Stĺpce oddeľuješ čiarkou, za posledným čiarka **nie je**.",
+            "Bodkočiarka ukončí celý príkaz.",
+            "Skontroluješ cez `\\dt` a `\\d produkty`."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "DROP TABLE produkty;\nDROP TABLE IF EXISTS produkty;",
+          "typ": "kod"
+        },
+        {
+          "text": "`IF EXISTS` zabráni chybe, keď tabuľka neexistuje. Ak existuje, aj tak ju zmaže.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Názvy píš malými písmenami, bez medzier a diakritiky: `pocet_stran`.",
+            "`CREATE TABLE` nevloží žiadne údaje, len štruktúru.",
+            "`DROP TABLE` nie je „zavrieť náhľad“, nevratne zmaže tabuľku aj dáta."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "CREATE TABLE vytvorí prázdnu tabuľku, DROP TABLE ju zmaže aj s údajmi"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "CREATE ROLE cvicny_student LOGIN;\n-- alebo: CREATE USER cvicny_student;\n\\du\nDROP ROLE cvicny_student;\n\\c postgres\nDROP DATABASE cvicna_databaza;",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Databázu, ku ktorej si práve pripojený, nezmažeš. Najprv sa prepni inam (`\\c postgres`)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Rola = databázová identita"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Úvod do databáz: psql, dátové typy, CREATE a DROP TABLE",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T16:55:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Poznámky Week 1 – Intro (repozitár predmetu)",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Week%201%20-%20Intro/poznamky.md"
+    },
+    {
+      "nazov": "Prezentácia S01-W01-L01 Úvod do databáz a SQL",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Presentations/S01-W01-L01-uvod-do-databaz-a-sql.pdf"
+    }
+  ],
+  "zhrnutie": "Databáza uchováva údaje v **tabuľkách**: riadok je jeden záznam, stĺpec jedna vlastnosť. **PostgreSQL** je server, ktorý údaje drží a vykonáva SQL, **psql** je textový klient, cez ktorý mu posielame príkazy (neskôr DataGrip). Každý stĺpec má **dátový typ**. Tabuľku vytvoríme cez `CREATE TABLE` a zmažeme cez `DROP TABLE`."
+}

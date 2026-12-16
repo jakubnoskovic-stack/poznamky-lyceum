@@ -1,0 +1,241 @@
+{
+  "datum": "2026-10-09",
+  "id": "ela-passive-voice",
+  "otazky": [
+    {
+      "a": "be + past participle.",
+      "q": "Aký je základný vzorec pasívu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Keď je dôležitejšia akcia než páchateľ, alebo páchateľ nie je známy.",
+      "q": "Kedy použijeme pasív?",
+      "typ": "prečo"
+    },
+    {
+      "a": "The library is being renovated this month.",
+      "q": "Passive: They are renovating the library this month.",
+      "typ": "použi"
+    },
+    {
+      "a": "The winner will be announced next week.",
+      "q": "Passive: They will announce the winner next week.",
+      "typ": "použi"
+    },
+    {
+      "a": "They have checked the documents.",
+      "q": "Active: The documents have been checked.",
+      "typ": "použi"
+    },
+    {
+      "a": "Past continuous.",
+      "q": "Urči čas: The cake was being decorated when we arrived.",
+      "typ": "fakt"
+    },
+    {
+      "a": "has not been made",
+      "q": "Doplň: The final decision ___ (not make) yet.",
+      "typ": "použi"
+    },
+    {
+      "a": "My phone was stolen on the bus.",
+      "q": "Oprav: My phone was stole on the bus.",
+      "typ": "použi"
+    },
+    {
+      "a": "Nenesie žiadnu informáciu.",
+      "q": "Prečo vynechávame „by someone“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "The problem must be solved.",
+      "q": "Passive s modálnym slovesom: They must solve the problem.",
+      "typ": "použi"
+    },
+    {
+      "a": "being (is being repaired).",
+      "q": "Čo majú v pasíve priebehové časy navyše?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "ela",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "text": "object + be (v správnom čase) + past participle (+ by agent)",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Active: They built the bridge in 1998. → Passive: **The bridge was built** in 1998. Predmet aktívnej vety (the bridge) sa stáva podmetom.",
+          "typ": "priklad"
+        },
+        {
+          "text": "Pasív sa hodí, keď páchateľ nie je známy (My wallet was stolen), nie je dôležitý (The rooms are cleaned every day), alebo je jasný (The suspect was arrested – jasne políciou).",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Vzorec: be + past participle"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Tense",
+            "Active",
+            "Passive"
+          ],
+          "riadky": [
+            [
+              "Present simple",
+              "They clean the rooms every day.",
+              "The rooms **are cleaned** every day."
+            ],
+            [
+              "Past simple",
+              "They built the bridge in 1998.",
+              "The bridge **was built** in 1998."
+            ],
+            [
+              "Present continuous",
+              "They are repairing the road.",
+              "The road **is being repaired**."
+            ],
+            [
+              "Past continuous",
+              "They were questioning the suspect.",
+              "The suspect **was being questioned**."
+            ],
+            [
+              "Present perfect",
+              "They have stolen the painting.",
+              "The painting **has been stolen**."
+            ],
+            [
+              "Past perfect",
+              "They had finished the project.",
+              "The project **had been finished**."
+            ],
+            [
+              "Future (will)",
+              "They will cancel the flight.",
+              "The flight **will be cancelled**."
+            ],
+            [
+              "Going to",
+              "They are going to open a new shop.",
+              "A new shop **is going to be opened**."
+            ],
+            [
+              "Modal",
+              "They must solve the problem.",
+              "The problem **must be solved**."
+            ],
+            [
+              "Modal perfect",
+              "They should have informed the students.",
+              "The students **should have been informed**."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Priebehové časy majú v pasíve **being**: is being repaired, was being questioned.",
+            "Perfektové časy majú **been**: has been stolen, had been finished."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Pasív vo všetkých časoch"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nájdi predmet aktívnej vety a sprav z neho podmet.",
+            "Urči čas aktívnej vety a daj do rovnakého času sloveso **be**.",
+            "Pridaj past participle hlavného slovesa.",
+            "Pôvodný podmet pridaj cez **by** len vtedy, keď je dôležitý. Someone / they / people vynechávame."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Someone broke the classroom window yesterday. → The classroom window was broken yesterday. / The company has released a new app. → A new app has been released by the company. / Opačne: The suspect was seen near the bank. → Someone saw the suspect near the bank.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Active ↔ passive"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "❌ Wrong",
+            "✅ Correct",
+            "Why"
+          ],
+          "riadky": [
+            [
+              "This book was wrote…",
+              "was **written**",
+              "past participle, nie past simple"
+            ],
+            [
+              "The house will be never sold.",
+              "will **never** be sold",
+              "príslovka za prvé pomocné sloveso"
+            ],
+            [
+              "The windows are cleaning every Monday.",
+              "are **cleaned**",
+              "okná sa čistia, nečistia"
+            ],
+            [
+              "The thief has been arrest yesterday.",
+              "**was arrested** yesterday",
+              "yesterday = past simple + participle"
+            ],
+            [
+              "The project should finished by now.",
+              "should **have been finished**",
+              "modal perfect passive"
+            ],
+            [
+              "The emails were send…",
+              "were **sent**",
+              "nepravidelné sloveso"
+            ],
+            [
+              "The school is being build…",
+              "is being **built**",
+              "nepravidelné sloveso"
+            ],
+            [
+              "My phone was stole…",
+              "was **stolen**",
+              "nepravidelné sloveso"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Typické chyby"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Passive voice (trpný rod) vo všetkých časoch",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T18:58:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Passive_voice_worksheet_ANSWER_KEY.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/1jM9bdCy3qcQBfgu8j2tSj2yUEwW_P5EN/view"
+    }
+  ],
+  "zhrnutie": "**Trpný rod** používame, keď je dôležitejšie, **čo sa stalo**, než kto to urobil. Vzorec je vždy **be + past participle (3. tvar slovesa)**; čas ukazuje len tvar slovesa *be*. Kto to urobil, pridáme cez **by**, ak je to dôležité. Najviac chýb je v nepravidelných tvaroch (written, sent, built, stolen) a v poradí slov."
+}

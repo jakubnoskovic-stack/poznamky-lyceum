@@ -1,0 +1,245 @@
+{
+  "datum": "2026-09-23",
+  "id": "bps-vykaz-ziskov-a-strat",
+  "otazky": [
+    {
+      "a": "Priame náklady na predaný tovar.",
+      "q": "Čo je COGS?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Tržby − COGS.",
+      "q": "Ako vypočítaš hrubý zisk?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Odpisy pre hmotný majetok, amortizácia pre nehmotný.",
+      "q": "Aký je rozdiel medzi odpismi a amortizáciou?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Tržby, hrubý zisk, EBITDA, EBIT, čistý zisk.",
+      "q": "Zoraď: čistý zisk, tržby, EBIT, hrubý zisk, EBITDA.",
+      "typ": "fakt"
+    },
+    {
+      "a": "4 €, 40 %.",
+      "q": "Kúpiš za 6 €, predáš za 10 €. Aká je marža v € a %?",
+      "typ": "použi"
+    },
+    {
+      "a": "Prevádzkové náklady 40 000 € sú vyššie ako hrubý zisk 30 000 €.",
+      "q": "Prečo je Urban Brew v strate napriek hrubej marži 66,7 %?",
+      "typ": "prečo"
+    },
+    {
+      "a": "20 000 (každá šálka prinesie 2 €, 40 000 / 2).",
+      "q": "Koľko šálok musí Urban Brew predať, aby EBIT bol 0?",
+      "typ": "použi"
+    },
+    {
+      "a": "Schopnosť rýchlo zaplatiť krátkodobé záväzky.",
+      "q": "Čo je likvidita?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nemá hotovosť na platby (zlá likvidita).",
+      "q": "Prečo môže zisková firma skrachovať?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Náklad sa rozloží na obdobie, keď ho firma používa.",
+      "q": "Prečo sa počítač odpisuje niekoľko rokov?",
+      "typ": "prečo"
+    },
+    {
+      "a": "10 %.",
+      "q": "Čistý zisk 5 000 €, tržby 50 000 €. Čistá marža?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "bps",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pojem",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "Tržby (príjmy)",
+              "celková suma z predaja tovaru a služieb za obdobie"
+            ],
+            [
+              "COGS (náklady na predaný tovar)",
+              "priame náklady na výrobu predaného tovaru"
+            ],
+            [
+              "Hrubý zisk",
+              "tržby − COGS"
+            ],
+            [
+              "Prevádzkové náklady",
+              "bežná činnosť: nájom, mzdy, marketing, administratíva"
+            ],
+            [
+              "EBITDA",
+              "zisk pred úrokmi, daňami, odpismi a amortizáciou"
+            ],
+            [
+              "EBIT (prevádzkový zisk)",
+              "zisk z hlavnej činnosti po odpisoch"
+            ],
+            [
+              "Čistý zisk",
+              "konečný výsledok po všetkých nákladoch a daniach"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Odpisy",
+            "Amortizácia"
+          ],
+          "riadky": [
+            [
+              "Čo",
+              "rozdelenie hodnoty majetku do nákladov počas životnosti",
+              "to isté"
+            ],
+            [
+              "Aký majetok",
+              "hmotný: budovy, autá, stroje, počítače",
+              "nehmotný: softvér, patenty, licencie, ochranné známky"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Počítač za 1 500 € slúži 3 roky. Keby si ho celý započítal do jedného roka, ten rok by vyzeral zle a ďalšie dva príliš dobre. Odpisy rozložia náklad na celé obdobie používania (napr. 500 € ročne).",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Pojmy v P&L"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Tržby",
+            "− COGS = **Hrubý zisk**",
+            "− prevádzkové náklady = **EBITDA**",
+            "− odpisy a amortizácia = **EBIT** (prevádzkový zisk)",
+            "− úroky a dane = **Čistý zisk**"
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Štruktúra P&L zhora nadol"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Položka",
+            "€"
+          ],
+          "riadky": [
+            [
+              "Tržby (15 000 šálok × 3 €)",
+              "45 000"
+            ],
+            [
+              "COGS (15 000 × 1 €)",
+              "−15 000"
+            ],
+            [
+              "**Hrubý zisk**",
+              "**30 000**"
+            ],
+            [
+              "Nájomné",
+              "−12 000"
+            ],
+            [
+              "Mzdy",
+              "−25 000"
+            ],
+            [
+              "Marketing",
+              "−3 000"
+            ],
+            [
+              "**Prevádzkový zisk (EBIT)**",
+              "**−10 000**"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Hrubá marža = 30 000 / 45 000 = **66,7 %**: káva sama sa opláca. Ale prevádzkové náklady (40 000 €) sú vyššie ako hrubý zisk, preto je kaviareň v strate.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Príklad: kaviareň Urban Brew 2023"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Hrubá marža (%) = hrubý zisk ÷ tržby × 100\nČistá marža (%) = čistý zisk ÷ tržby × 100",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Tričko kúpiš za 8 €, predáš za 20 € → obchodná marža 12 €, teda 12 / 20 = **60 %**. Tenisky 30 → 50 €: 20 € = 40 %. Limonáda 0,80 → 2 €: 1,20 € = 60 %.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "Maržu v % počítame z **predajnej ceny** (tržieb), nie z nákupnej.",
+            "Hrubá marža sa volá aj obchodná marža."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Marže"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Ako rýchlo vie firma alebo človek splatiť svoje krátkodobé záväzky.",
+          "jednoducho": "Máš teraz peniaze na to, čo musíš čoskoro zaplatiť?",
+          "nazov": "Likvidita",
+          "typ": "pojem"
+        },
+        {
+          "text": "5 € v peňaženke + 15 € na účte, dlh 10 € → likvidita OK. Bicykel za 200 €, hotovosť 2 €, faktúra 50 € → zlá likvidita, bicykel nie je hotovosť. Firma: 3 000 € na účte, tovar 7 000 €, záväzky 5 000 € → okamžite zaplatiť nevie, kým nepredá tovar.",
+          "typ": "priklad"
+        },
+        {
+          "text": "Firma môže byť zisková a aj tak skrachovať, keď nemá hotovosť na platby. Presne to sa stalo Dedoles: peniaze viazli v skladoch.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Likvidita"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Výkaz ziskov a strát (P&L), marže a likvidita",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T18:07:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "02_Výkaz ziskov a strát MS 23_9_2026 (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1bnnnWy9okzJZjJ8O_kUyirURvZXeQnblGt0PKerbjkg/edit"
+    }
+  ],
+  "zhrnutie": "**Výkaz ziskov a strát** (P&L) ukazuje, ako firma hospodárila za obdobie: od **tržieb** postupne odpočítava náklady až po **čistý zisk**. Medzikroky sú hrubý zisk, EBITDA a EBIT. **Hrubá marža** ukazuje zisk po výrobných nákladoch, **čistá marža** po všetkých. **Likvidita** je niečo iné: či vieš rýchlo zaplatiť krátkodobé záväzky."
+}

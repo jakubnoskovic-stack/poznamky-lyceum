@@ -1,0 +1,161 @@
+{
+  "datum": "2026-12-15",
+  "id": "prog1-uvod-game-dev-roly-programatorov",
+  "otazky": [
+    {
+      "a": "Načítanie vstupu, aktualizácia stavu hry a vykreslenie výsledku.",
+      "q": "Aké 3 kroky sa opakujú v game loope?",
+      "typ": "fakt"
+    },
+    {
+      "a": "AI programátor.",
+      "q": "Ktorý programátor rieši, aby nepriateľ prenasledoval hráča?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Lebo spája cykly, podmienky, triedy a Git a výsledok hneď vidíš.",
+      "q": "Prečo je game dev dobrý spôsob, ako precvičiť Prog1?",
+      "typ": "preco"
+    },
+    {
+      "a": "Lebo je tam málo ľudí a práca na hre je široká, tak každý pokrýva viac oblastí.",
+      "q": "Prečo v malom tíme nemá každý len jednu rolu?",
+      "typ": "preco"
+    },
+    {
+      "a": "Network (multiplayer) a Physics (gravitácia).",
+      "q": "Robíš hru, kde sa hráči hrajú spolu cez internet a postava padá na zem. Ktoré dve roly potrebuješ?",
+      "typ": "pouzi"
+    },
+    {
+      "a": "UI programátor.",
+      "q": "Chceš v hre zobraziť počet životov v rohu obrazovky. Kto to robí?",
+      "typ": "pouzi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "stredné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "definicia": "Hlavný cyklus hry: načítaj vstup hráča → aktualizuj stav hry → vykresli výsledok, a znova.",
+          "jednoducho": "Hra je jeden veľký `while` cyklus, ktorý beží, kým hráč neskončí.",
+          "nazov": "Game loop 🆕",
+          "typ": "pojem"
+        },
+        {
+          "jazyk": "csharp",
+          "kod": "bool hraBezi = true;\nint skore = 0;\nwhile (hraBezi)\n{\n    string vstup = Console.ReadLine();   // 1. vstup\n    if (vstup == \"q\") hraBezi = false;   // 2. aktualizácia\n    else skore++;\n    Console.WriteLine(\"Skóre: \" + skore); // 3. výstup\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "Prečo práve hry? Spájajú všetko, čo už vieš: **cykly, podmienky, triedy, listy** aj **Git** pri práci v tíme. Výsledok hneď vidíš a otestuješ.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Hra je program, ktorý sa stále opakuje v cykle",
+      "zWebu": true
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Rola",
+            "Čo rieši",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "Gameplay",
+              "pravidlá a mechaniky hry, „pocit“ z hrania",
+              "skok, streľba, zbieranie bodov"
+            ],
+            [
+              "AI",
+              "správanie postáv, ktoré ovláda počítač",
+              "nepriateľ ťa prenasleduje"
+            ],
+            [
+              "Graphics",
+              "vykresľovanie obrazu, svetlo, efekty",
+              "tiene, výbuch"
+            ],
+            [
+              "Physics",
+              "fyzikálne zákony v hre",
+              "gravitácia, náraz"
+            ],
+            [
+              "Network",
+              "multiplayer, spojenie hráčov",
+              "všetci vidia tú istú pozíciu"
+            ],
+            [
+              "Scripting",
+              "udalosti a príbeh cez skripty",
+              "dialóg po vstupe do miestnosti"
+            ],
+            [
+              "Tools",
+              "nástroje pre zvyšok tímu",
+              "editor levelov"
+            ],
+            [
+              "Audio",
+              "prehrávanie zvukov a hudby",
+              "krok znie inak na tráve"
+            ],
+            [
+              "UI",
+              "menu, HUD, ovládacie prvky",
+              "ukazovateľ životov, skóre"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Každú časť hry rieši iný typ programátora"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Vo veľkých štúdiách sa ľudia špecializujú na jednu rolu. V malom (indie) tíme alebo v škole robí jeden programátor naraz napr. **gameplay + UI + audio**.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "**Gameplay programátor ≠ game dizajnér**: dizajnér vymyslí pravidlá, gameplay programátor ich naprogramuje.",
+            "**Tools programátor** nerobí samotnú hru, ale nástroje, ktoré šetria čas ostatným.",
+            "AI v hre neznamená ChatGPT: väčšinou sú to obyčajné podmienky a pravidlá."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "V malom tíme má jeden človek viac rolí",
+      "zWebu": true
+    }
+  ],
+  "sprint": "Sprint 2",
+  "sprintNum": 2,
+  "tema": "Úvod do game developmentu: roly programátorov v hre",
+  "tyzden": "Week 8",
+  "tyzdenNum": 8,
+  "vytvorene": "2026-12-15T20:55:00Z",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Prog1 – Šprint 3 · Game Development (prezentácia, Sprint 2 Week 8)",
+      "url": "https://hebortinko.gitlab.io/lyceum-machine-learning/predmety/programovanie-y3-lambda/Sprint2/Week8/index.html"
+    },
+    {
+      "nazov": "Wikipedia – Video game programmer",
+      "url": "https://en.wikipedia.org/wiki/Video_game_programmer"
+    },
+    {
+      "nazov": "Into Games – Programming roles",
+      "url": "https://intogames.org/careers/programming"
+    }
+  ],
+  "zhrnutie": "Hodina predstavila **Šprint 3 – Game Development**. Hra je obyčajný program, len veľký, a preto ju programuje tím ľudí, kde každý má svoju **rolu**. Učiteľ ukázal 9 typov programátorov, ktorí sa v hre stretávajú."
+}

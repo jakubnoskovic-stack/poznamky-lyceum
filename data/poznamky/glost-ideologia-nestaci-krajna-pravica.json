@@ -1,0 +1,200 @@
+{
+  "datum": "2026-10-08",
+  "id": "glost-ideologia-nestaci-krajna-pravica",
+  "otazky": [
+    {
+      "a": "Pokus Hitlera o prevzatie moci silou v Mníchove 1923; fiasko, väzenie, zákaz NSDAP.",
+      "q": "Čo bol Pivný puč a ako skončil?",
+      "typ": "fakt"
+    },
+    {
+      "a": "2,6 %.",
+      "q": "Koľko % získala NSDAP vo voľbách 1928?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Hospodárstvo bolo relatívne stabilné, radikálne sľluby nelákali.",
+      "q": "Prečo mala NSDAP v roku 1928 tak málo hlasov?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Hospodárska kríza a masívna nezamestnanosť.",
+      "q": "Čo zmenilo situáciu po 1929?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Moc chcel získať legálne cez voľby.",
+      "q": "Ako zmenil Hitler taktiku po puče?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Presvedčenie, že štát má patriť len „pôvodnej“ skupine, ostatní sú hrozba.",
+      "q": "Vysvetli nativizmus.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Čistý ľud vs. skazená elita; politika má vyjadrovať vôľu ľudu.",
+      "q": "Vysvetli populizmus podľa definície z hodiny.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Rasovo, podľa „nemeckej krvi“.",
+      "q": "Ako definuje program NSDAP národ?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Autoritárstvo.",
+      "q": "Ktorý znak krajnej pravice je vo vete „Tvrdo potrestať každého, kto naruší poriadok“?",
+      "typ": "použi"
+    },
+    {
+      "a": "Netreba vysvetľovať zložité riešenie, stačí emócia a „my vs. oni“.",
+      "q": "Prečo sa jednoduchý slogan založený na strachu vymyslí ľahšie?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Mníchov 1923: Hitler sa pokúsi zvrhnúť vládu silou.",
+            "Puč skončí fiaskom, Hitler ide do väzenia, NSDAP je zakázaná.",
+            "Zmena taktiky: chopiť sa moci **legálne, cez voľby**."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Vo väzení Hitler napísal Mein Kampf, kde opisuje rasovú ideológiu.",
+          "typ": "text",
+          "zWebu": true
+        }
+      ],
+      "nadpis": "Pokus o moc silou: Pivný puč 1923"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Rok",
+            "NSDAP",
+            "Situácia"
+          ],
+          "riadky": [
+            [
+              "1928",
+              "2,6 %",
+              "relatívne stabilné „zlaté dvadsiate roky“"
+            ],
+            [
+              "1930",
+              "18,3 %",
+              "hospodárska kríza po krachu burzy 1929, rast nezamestnanosti"
+            ],
+            [
+              "júl 1932",
+              "37,3 %",
+              "najsilnejšia strana, okolo 6 miliónov nezamestnaných"
+            ]
+          ],
+          "typ": "tabulka",
+          "zWebu": true
+        },
+        {
+          "text": "Keď sa ľuďom darí dobre, radikálne sľluby nelákajú. Keď stratia prácu a istotu, začnú hľadať jednoduché riešenia a vinníkov. Preto nacisti „potrebovali“ krízu.",
+          "typ": "preco"
+        },
+        {
+          "body": [
+            "Hitler sa k moci nedostal pučom, ale **legálne cez voľby a menovanie** (1933)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Voľby: od 2,6 % k najsilnejšej strane"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Hospodárstvo a hrdosť: práca, zrušenie Versailles, obnova veľkosti Nemecka.",
+            "Národ definovaný rasovo: členom národa môže byť len ten, kto má „nemeckú krv“ (Židia vylúčení).",
+            "Nedemokratickosť: silný centrálny štát, potlačenie „nepriateľov“."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Program NSDAP"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Znak",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "**Nativizmus**",
+              "štát má patriť výlučne „pôvodnej“ skupine, ostatní sú hrozba"
+            ],
+            [
+              "**Autoritárstvo**",
+              "viera v prísne usporiadanú spoločnosť, porušenie poriadku sa tvrdo trestá"
+            ],
+            [
+              "**Populizmus**",
+              "spoločnosť rozdelená na „čistý ľud“ vs. „skazenú elitu“, politika má vyjadrovať vôľu ľudu"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Na hodine sme v skupinách hľadali tieto znaky v textoch o NSDAP a o dnešných stranách, ktoré materiály z hodiny zaraďujú ku krajnej pravici (AfD v Nemecku, Sverigedemokraterna vo Švédsku, Rassemblement National vo Francúzsku). Porovnávali sme, na aké krízy reagujú (migrácia, vojna na Ukrajine) a aké riešenia ponúkajú.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Porovnanie neznamená, že dnešné strany sú to isté ako NSDAP. Ide o hľadanie podobností aj rozdielov.",
+            "Toto je rámec z hodiny. Zaradenie konkrétnych strán je predmetom verejnej debaty; tieto strany samy seba tak nemusia označovať."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Tri znaky krajnej pravice"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Pri cvičení so sloganom na billboard (max. 5 slov) sa ukázalo, že jednoduchý odkaz založený na strachu a „my vs. oni“ sa vymyslí ľahšie ako zložité riešenie, ktoré treba vysvetliť. To je jedna z výhod populizmu v kampani.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Prečo je jednoduchý slogan ľahší"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Prečo ideológia nestačila: Pivný puč, voľby, kríza a znaky krajnej pravice",
+  "tyzden": "Week 5",
+  "tyzdenNum": 5,
+  "vytvorene": "2026-12-13T18:40:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "2.3 Len ideológia nestačí (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1mu0KD2vccCVxY3NP1Z6ZluBtIJacHecdW2W7q_RFwOk/edit"
+    },
+    {
+      "nazov": "2.4 Krajná pravica (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1H-cW1JVbzOKB7c3okfH2A3RRQINimZwvyGsVd4Hfl6I/edit"
+    },
+    {
+      "nazov": "Britannica: Nazi Party – rise to power",
+      "url": "https://www.britannica.com/topic/Nazi-Party"
+    }
+  ],
+  "zhrnutie": "Samotná ideológia nacistom k moci nepomohla: **Pivný puč** (Mníchov 1923) skončil fiaskom a vo voľbách **1928** mala NSDAP len **2,6 %**. Zlom priniesla **hospodárska kríza** po roku 1929, v ktorej program NSDAP začal ľuďom dávať zmysel. Na hodine sme tiež definovali **krajnú pravicu** cez tri znaky: **nativizmus, autoritárstvo a populizmus**, a porovnávali ich s programami dnešných strán."
+}

@@ -1,0 +1,245 @@
+{
+  "datum": "2026-09-08",
+  "id": "prog1-datove-typy-konverzie",
+  "otazky": [
+    {
+      "a": "Prvé je char (jeden znak), druhé string (text).",
+      "q": "Aký je rozdiel medzi '#' a \"#\"?",
+      "typ": "fakt"
+    },
+    {
+      "a": "1, lebo delenie dvoch int zahodí desatinnú časť.",
+      "q": "Čo vypíše Console.WriteLine(4 / 3)?",
+      "typ": "použi"
+    },
+    {
+      "a": "11",
+      "q": "Čo vypíše Console.WriteLine(\"1\" + \"1\")?",
+      "typ": "použi"
+    },
+    {
+      "a": "string",
+      "q": "Aký typ vráti Console.ReadLine()?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Vráti číslo 51.",
+      "q": "Čo urobí int.Parse(\"051\")?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Parse pri zlom vstupe spadne, TryParse vráti false a program pokračuje.",
+      "q": "Prečo použiť TryParse namiesto Parse?",
+      "typ": "prečo"
+    },
+    {
+      "a": "int, double, char, bool.",
+      "q": "Aký typ zvolíš pre vek, priemer známok, iniciálu a či je žiak prítomný?",
+      "typ": "použi"
+    },
+    {
+      "a": "x.ToString() a Convert.ToString(x).",
+      "q": "Prekonvertuj premennú int x na text dvoma spôsobmi.",
+      "typ": "použi"
+    },
+    {
+      "a": "WriteLine nevracia žiadnu hodnotu.",
+      "q": "Prečo nejde string s = Console.WriteLine(\"a\");?",
+      "typ": "prečo"
+    },
+    {
+      "a": "char 'J'.",
+      "q": "Čo vráti \"Jakub\"[0]?",
+      "typ": "použi"
+    },
+    {
+      "a": "Stratí sa desatinná časť.",
+      "q": "Čo sa stane pri double → int?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "string veta = Console.ReadLine();   // vráti text\nint cislo = int.Parse(\"051\");       // vráti 51\nConsole.WriteLine(\"Ahoj\");          // nevráti nič, len vypíše",
+          "typ": "kod"
+        },
+        {
+          "text": "Hodnotu, ktorú funkcia vráti, vieš uložiť do premennej. `WriteLine` nič nevracia, takže `string x = Console.WriteLine(...)` nejde.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Funkcia buď vráti hodnotu, alebo nie"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Typ",
+            "Druhý názov",
+            "Čo ukladá",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "`int`",
+              "System.Int32",
+              "celé číslo (cca ±2,1 miliardy)",
+              "`42`"
+            ],
+            [
+              "`double`",
+              "System.Double",
+              "desatinné číslo",
+              "`3.14`"
+            ],
+            [
+              "`char`",
+              "System.Char",
+              "jeden znak, v **jednoduchých** úvodzovkách",
+              "`'a'`"
+            ],
+            [
+              "`string`",
+              "System.String",
+              "text, v **dvojitých** úvodzovkách",
+              "`\"ahoj\"`"
+            ],
+            [
+              "`bool`",
+              "System.Boolean",
+              "pravda/nepravda",
+              "`true`"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "`'#'` je char, `\"#\"` je string. Nie sú to rovnaké veci.",
+            "`meno[3]` vráti **char** na 4. mieste (počíta sa od 0)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Päť základných typov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Výraz",
+            "Výsledok",
+            "Prečo"
+          ],
+          "riadky": [
+            [
+              "`1 + 1`",
+              "2",
+              "sčítanie čísel"
+            ],
+            [
+              "`4 / 3`",
+              "1",
+              "delenie dvoch `int` zahodí desatinnú časť"
+            ],
+            [
+              "`4 % 3`",
+              "1",
+              "zvyšok po delení"
+            ],
+            [
+              "`\"1\" + \"1\"`",
+              "\"11\"",
+              "spojenie textov"
+            ],
+            [
+              "`\"4\" / \"2\"`",
+              "chyba",
+              "texty sa deliť nedajú"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Kompilátor pozná typy vopred. Preto vie, že `+` pri textoch znamená spojiť a `/` pri textoch nemá zmysel, a chybu oznámi ešte pred spustením.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Typ mení výsledok operácie"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "// text → int\nint a = int.Parse(\"42\");\nint b = Convert.ToInt32(\"42\");\n\n// int → text\nstring t1 = Convert.ToString(123);\nstring t2 = a.ToString();\n\n// → double\ndouble d1 = Convert.ToDouble(\"42,197342\");\ndouble d2 = Convert.ToDouble(123);",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Pri `Convert.ToDouble` z textu záleží na nastavení jazyka počítača: v slovenčine sa píše desatinná **čiarka**.",
+            "Double → int stráca desatinnú časť."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Konverzie medzi typmi"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "string vstup = Console.ReadLine();\nint cislo = int.Parse(vstup);   // vstup \"ahoj\" → FormatException, program spadne",
+          "typ": "kod"
+        },
+        {
+          "jazyk": "csharp",
+          "kod": "string vstup = Console.ReadLine();\nint cislo;\nif (int.TryParse(vstup, out cislo))\n{\n    if (cislo > 0)\n    {\n        Console.WriteLine(\"Tvoje cislo \" + cislo + \" je kladne.\");\n    }\n}\nelse\n{\n    Console.WriteLine(\"Vstup nie je cislo!\");\n}",
+          "typ": "kod"
+        },
+        {
+          "definicia": "Skúsi previesť text na číslo. Vráti `true`/`false`, či sa to podarilo, a číslo uloží do premennej za `out`.",
+          "jednoducho": "Najprv sa spýta „je to číslo?“ a až potom ho použije.",
+          "nazov": "TryParse",
+          "typ": "pojem"
+        },
+        {
+          "text": "Používateľ môže napísať čokoľvek. Program, ktorý na zlom vstupe spadne, je zlý program. TryParse umožní slušne oznámiť chybu.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Parse spadne na zlom vstupe, TryParse nie"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Vyrieš všetky úlohy okrem 🌶 (nepovinné).",
+            "Odovzdaj na konci hodiny alebo do týždňa.",
+            "Na hodine bez AI. Doma zodpovedne: „I am a student stuck on a programming problem. Do not solve this for me, help me.“"
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Pravidlá worksheetov"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Dátové typy, konverzie a TryParse",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T17:18:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.2 - Data Types (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1zIAYylR1jk8afgTRYJwkRN2eLidILvFEIn--h55wi7s/edit"
+    }
+  ],
+  "zhrnutie": "Každá premenná v C# má **dátový typ**: `int`, `double`, `char`, `string`, `bool`. Typ určuje, čo sa dá s hodnotou robiť: `\"1\" + \"1\"` je `\"11\"`, nie 2. Vstup z `Console.ReadLine()` je vždy **text**, preto ho treba **konvertovať**. Bezpečný spôsob je `int.TryParse`, ktorý pri nesprávnom vstupe nespadne."
+}

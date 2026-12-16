@@ -1,0 +1,206 @@
+{
+  "datum": "2026-09-29",
+  "id": "prog1-listy-zoznamy",
+  "otazky": [
+    {
+      "a": "Pole má pevnú veľkosť, List sa dá zväčšovať a zmenšovať.",
+      "q": "Aký je hlavný rozdiel medzi poľom a Listom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Count",
+      "q": "Ako zistíš počet prvkov v Liste?",
+      "typ": "fakt"
+    },
+    {
+      "a": "-1",
+      "q": "Čo vráti IndexOf, keď hodnota v zozname nie je?",
+      "typ": "fakt"
+    },
+    {
+      "a": "List<string> mena = new List<string>(); mena.Add(\"Ana\");",
+      "q": "Vytvor prázdny zoznam textov a pridaj „Ana“.",
+      "typ": "použi"
+    },
+    {
+      "a": "{ 7, 5 } – odstráni sa len prvý výskyt.",
+      "q": "Zoznam { 5, 7, 5 }. Čo ostane po Remove(5)?",
+      "typ": "použi"
+    },
+    {
+      "a": "Aby sa meno nepridalo dvakrát.",
+      "q": "Prečo pred Add kontrolujeme Contains?",
+      "typ": "prečo"
+    },
+    {
+      "a": "pole[i] += okolko;",
+      "q": "Oprav: pole[i] =+ okolko;",
+      "typ": "použi"
+    },
+    {
+      "a": "\"Peter\"",
+      "q": "Čo vráti \"-Peter\".Substring(1)?",
+      "typ": "použi"
+    },
+    {
+      "a": "List, počet sa mení.",
+      "q": "Použiješ pole alebo List na zoznam úloh v todo aplikácii?",
+      "typ": "použi"
+    },
+    {
+      "a": "Pole, počet je pevný.",
+      "q": "Použiješ pole alebo List na políčka piškvôrok 3×3?",
+      "typ": "použi"
+    },
+    {
+      "a": "Má vyššiu pamäťovú a výpočtovú náročnosť.",
+      "q": "Prečo nie vždy List, keď je flexibilnejší?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "void ZvacsiHodnotyPola(int[] pole, int okolko)\n{\n    for (int i = 0; i < pole.Length; i++)\n    {\n        pole[i] =+ okolko;   // CHYBA: =+ priradí +okolko\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "`=+ okolko` znamená `= (+okolko)`, teda prvok sa prepíše. Správne je `pole[i] += okolko;`.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Rozcvička: nájdi chybu"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "List<int> cisla = new List<int> { 1, 2, 3 };\n\nConsole.WriteLine(cisla.Count);   // 3\nConsole.WriteLine(cisla[2]);      // 3\n\ncisla.Add(40);                    // { 1, 2, 3, 40 }\ncisla.Add(50);                    // { 1, 2, 3, 40, 50 }\ncisla.Remove(40);                 // { 1, 2, 3, 50 }\nint index = cisla.IndexOf(2);     // 1",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "Príkaz",
+            "Čo robí"
+          ],
+          "riadky": [
+            [
+              "`new List<int>()`",
+              "prázdny zoznam celých čísel"
+            ],
+            [
+              "`Add(x)`",
+              "pridá x na koniec"
+            ],
+            [
+              "`Remove(x)`",
+              "odstráni prvý výskyt hodnoty x"
+            ],
+            [
+              "`Count`",
+              "počet prvkov"
+            ],
+            [
+              "`IndexOf(x)`",
+              "index hodnoty x, alebo -1 ak nie je"
+            ],
+            [
+              "`Contains(x)`",
+              "true, ak x v zozname je"
+            ],
+            [
+              "`[i]`",
+              "prvok na indexe i (od 0)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "List má `Count`, pole má `Length`.",
+            "`Remove(40)` odstraňuje **hodnotu** 40, nie prvok na indexe 40.",
+            "V `< >` je typ prvkov: `List<string>` pre mená."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "List: práca so zoznamom"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "List<string> mena = new List<string>();\n\nwhile (true)\n{\n    Console.Write(\"Zadaj meno: \");\n    string vstup = Console.ReadLine();\n    if (vstup.StartsWith(\"-\"))\n    {\n        mena.Remove(vstup.Substring(1));\n    }\n    else if (!mena.Contains(vstup))\n    {\n        mena.Add(vstup);\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Vypýtaj meno.",
+            "Ak začína `-`, odstráň meno bez pomlčky (`Substring(1)`).",
+            "Inak skontroluj, či už v zozname nie je (`Contains`), a pridaj ho.",
+            "Pokročilé: pri `*` vypíš zoznam zoradený abecedne."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Kontrola `Contains` pred `Add` zabráni duplicitám. List sám duplicity nestráži.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Zadanie: interaktívny zoznam mien"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Pole",
+            "List"
+          ],
+          "riadky": [
+            [
+              "Veľkosť",
+              "pevná, nedá sa zmeniť",
+              "mení sa (Add, Remove)"
+            ],
+            [
+              "Počet",
+              "`Length`",
+              "`Count`"
+            ],
+            [
+              "Rýchlosť",
+              "maximálna",
+              "o niečo vyššia náročnosť"
+            ],
+            [
+              "Príklady",
+              "dni v týždni, šachovnica",
+              "nákupný zoznam, todo, prihlásení používatelia"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Pole alebo List?"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "List (zoznam): Add, Remove, Count, IndexOf a pole vs. List",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T17:33:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.7 - Lists (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1s8Zjiw6NMGxayCDlObe72hWO8F2wm5o-mlOPCglVgas/edit"
+    }
+  ],
+  "zhrnutie": "**List** je ako pole, ale vie **rásť aj zmenšovať sa**: prvky pridáme cez `Add` a odoberieme cez `Remove`. Počet zistíme cez `Count` (pri poli `Length`). List použijeme takmer vždy, keď vopred nevieme, koľko prvkov bude, napr. nákupný zoznam alebo zoznam mien."
+}

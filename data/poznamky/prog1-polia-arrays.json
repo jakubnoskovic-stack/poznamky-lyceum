@@ -1,0 +1,217 @@
+{
+  "datum": "2026-09-24",
+  "id": "prog1-polia-arrays",
+  "otazky": [
+    {
+      "a": "0",
+      "q": "Aký index má prvý prvok poľa?",
+      "typ": "fakt"
+    },
+    {
+      "a": "70",
+      "q": "Čo vypíše cisla[2] pre { 10, 2, 70, 9 }?",
+      "typ": "použi"
+    },
+    {
+      "a": "pole[pole.Length - 1]",
+      "q": "Ako získaš posledný prvok poľa?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Pri záporných číslach by 0 dala zlý výsledok.",
+      "q": "Prečo max začíname prvým prvkom, nie 0?",
+      "typ": "prečo"
+    },
+    {
+      "a": "x = x * 3",
+      "q": "Čo je x *= 3?",
+      "typ": "fakt"
+    },
+    {
+      "a": "for (int i = 0; i < pole.Length; i++) { Console.WriteLine(pole[i]); }",
+      "q": "Napíš cyklus, ktorý vypíše všetky prvky poľa.",
+      "typ": "použi"
+    },
+    {
+      "a": "int VypocitajSucet(int[] pole)",
+      "q": "Napíš hlavičku funkcie, ktorá vráti súčet poľa.",
+      "typ": "použi"
+    },
+    {
+      "a": "Pole, keď je počet pevný; keď sa mení, List.",
+      "q": "Kedy pole a kedy nie?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Program spadne (index mimo rozsahu).",
+      "q": "Čo sa stane pri cisla[4] v poli so 4 prvkami?",
+      "typ": "fakt"
+    },
+    {
+      "a": "'m'",
+      "q": "Text = \"Ahoj mama\". Čo je text[5]?",
+      "typ": "použi"
+    },
+    {
+      "a": "-2 (rovnaký postup ako max, s <).",
+      "q": "Nájdi minimum poľa { 4, -2, 8 }.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Dlhý zápis",
+            "Krátky zápis"
+          ],
+          "riadky": [
+            [
+              "`x = x + y`",
+              "`x += y`"
+            ],
+            [
+              "`x = x - y`",
+              "`x -= y`"
+            ],
+            [
+              "`x = x * y`",
+              "`x *= y`"
+            ],
+            [
+              "`x = x / y`",
+              "`x /= y`"
+            ],
+            [
+              "`x = x + 1`",
+              "`x++`"
+            ],
+            [
+              "`x = x - 1`",
+              "`x--`"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Skrátené operácie"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "int[] cisla = { 10, 2, 70, 9 };\n\nConsole.WriteLine(cisla.Length);   // 4\nConsole.WriteLine(cisla[2]);       // 70\n\nint nove = cisla[1] + cisla[3];    // 2 + 9\nConsole.WriteLine(nove);           // 11",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "index",
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "riadky": [
+            [
+              "hodnota",
+              "10",
+              "2",
+              "70",
+              "9"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Index začína od **0**. Posledný prvok je `cisla[cisla.Length - 1]`.",
+            "`cisla[4]` v poli so 4 prvkami spadne (IndexOutOfRangeException).",
+            "Rovnako text: posledný znak je `text[text.Length - 1]`."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Pole: viac hodnôt pod jedným menom"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "int[] cisla = { 10, 2, 70, 9 };\n\nint sucet = 0;\nint max = cisla[0];\nfor (int i = 0; i < cisla.Length; i++)\n{\n    sucet += cisla[i];\n    if (cisla[i] > max)\n    {\n        max = cisla[i];\n    }\n}\nConsole.WriteLine(sucet);   // 91\nConsole.WriteLine(max);     // 70",
+          "typ": "kod"
+        },
+        {
+          "text": "Maximum začíname prvým prvkom, nie nulou. Keby boli v poli len záporné čísla, `max = 0` by dalo nesprávny výsledok 0.",
+          "typ": "preco"
+        },
+        {
+          "text": "Pokročilé: rovnaký kód zabal do funkcií `int VypocitajSucet(int[] pole)` a `int NajdiMaximum(int[] pole)`, ktoré vrátia výsledok cez `return`.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Súčet a maximum cyklom"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Funkcia",
+            "Čo robí"
+          ],
+          "riadky": [
+            [
+              "`Array.Reverse(pole);`",
+              "obráti poradie prvkov"
+            ],
+            [
+              "`Array.Sort(pole);`",
+              "zoradí od najmenšieho"
+            ],
+            [
+              "`string.Join(\", \", pole);`",
+              "spojí prvky do jedného textu"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Užitočné funkcie (zatiaľ ich nepoužívame)"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Vieš presne, koľko prvkov bude, a počet sa nemení.",
+            "Treba veľmi rýchly prístup k prvkom.",
+            "Príklady: dni v týždni, mesiace, šachovnica 8×8, piškvorky 3×3."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Prvok do poľa „nepripridáš“, veľkosť je pevná. Na meniaci sa počet je List (1.7)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Kedy pole"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Polia (arrays), skrátené operácie, SUM a MAX",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T17:30:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.6 - Array (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1q9X2cI2DzCf0AhgVuub4uArEQ7BbUCEus4-tMWp5k_E/edit"
+    }
+  ],
+  "zhrnutie": "**Pole** uchováva viac hodnôt rovnakého typu pod jedným menom, napr. `int[] cisla = { 10, 2, 70, 9 };`. Prvky čítame cez **index** od 0 a počet zistíme cez `Length`. Veľkosť poľa sa po vytvorení **nedá zmeniť**. Typické úlohy sú súčet a maximum, ktoré riešime cyklom."
+}

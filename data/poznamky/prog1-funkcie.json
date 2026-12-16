@@ -1,0 +1,180 @@
+{
+  "datum": "2026-09-22",
+  "id": "prog1-funkcie",
+  "otazky": [
+    {
+      "a": "Funkcia má za menom zátvorky ().",
+      "q": "Ako spoznáš funkciu od premennej?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Funkcia nevracia žiadnu hodnotu.",
+      "q": "Čo znamená typ void?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Prvá výsledok vypíše, druhá ho vráti cez return.",
+      "q": "Aký je rozdiel medzi PrintTriple(2) a GetTriple(2)?",
+      "typ": "fakt"
+    },
+    {
+      "a": "GetText nemá parameter a vracia string, nie int.",
+      "q": "Prečo nejde int text = GetText(2);?",
+      "typ": "prečo"
+    },
+    {
+      "a": "int Stvorec(int n) { return n * n; }",
+      "q": "Napíš funkciu, ktorá vráti druhú mocninu čísla.",
+      "typ": "použi"
+    },
+    {
+      "a": "void Pozdrav(string meno) { Console.WriteLine(\"Ahoj \" + meno); }",
+      "q": "Napíš void funkciu, ktorá vypíše pozdrav s menom.",
+      "typ": "použi"
+    },
+    {
+      "a": "Kód napíšeme raz, voláme viackrát a opravujeme na jednom mieste.",
+      "q": "Prečo používame funkcie?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Okamžite ukončí cyklus.",
+      "q": "Čo urobí break?",
+      "typ": "fakt"
+    },
+    {
+      "a": "< namiesto <= a chýba i++.",
+      "q": "Nájdi 2 chyby: for (int i = 0; i <= text.Length; i)",
+      "typ": "použi"
+    },
+    {
+      "a": "Stratí sa.",
+      "q": "Kam sa podeje výsledok GetTriple(2); bez priradenia?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Keď je podmienka skončenia v strede tela cyklu.",
+      "q": "Kedy použiješ while (true) s break?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "string pozdravText = \"Ahoj\";   // premenná: uchováva hodnotu\n\nvoid Pozdrav()                  // definícia funkcie\n{\n    Console.Write(\"Ahoj ty!\");\n}\n\nPozdrav();                      // volanie funkcie",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Funkcia má za menom zátvorky `()`.",
+            "Funkcia môže mať typ `void` (nič nevracia).",
+            "Funkcia sa musí **zavolať**, inak sa jej kód nevykoná."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Rovnaký kód napíšeš raz a voláš ho na viacerých miestach. Keď nájdeš chybu, opravíš ju na jednom mieste.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Premenná vs. funkcia"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "void PrintTriple(int n)\n{\n    Console.Write(n * 3);\n}\n\nint GetTriple(int n)\n{\n    return n * 3;\n}\n\nstring GetText()\n{\n    return \"Hey mama!\";\n}",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "Volanie",
+            "Čo sa stane"
+          ],
+          "riadky": [
+            [
+              "`PrintTriple(2);`",
+              "vypíše 6, nič nevráti"
+            ],
+            [
+              "`GetTriple(2);`",
+              "vráti 6, ale hodnota sa stratí"
+            ],
+            [
+              "`int triple = GetTriple(2);`",
+              "6 sa uloží do premennej"
+            ],
+            [
+              "`int text = GetText(2);`",
+              "2 chyby: GetText nemá parameter a vracia string, nie int"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Typ premennej musí sedieť s typom, ktorý funkcia vracia.",
+            "Počet a typ parametrov pri volaní musia sedieť s definíciou.",
+            "Hodnotu z `return` musíš uložiť alebo použiť, inak sa stratí."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "void vypisuje, return vracia"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Premenná v zátvorkách definície, do ktorej sa pri volaní dosadí hodnota.",
+          "jednoducho": "V `GetTriple(int n)` je `n` parameter, pri `GetTriple(2)` je n = 2.",
+          "nazov": "Parameter",
+          "typ": "pojem"
+        },
+        {
+          "text": "`int Sucet(int a, int b) { return a + b; }` → `int x = Sucet(3, 4);` → x = 7.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Parameter = vstup funkcie"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "string veta = Console.ReadLine();\nint i = 0;\nwhile (true)\n{\n    if (veta[i] == '!')\n    {\n        break;\n    }\n    Console.WriteLine(veta[i]);\n    i += 1;\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "Robí to isté ako `while (veta[i] != '!')`: vypisuje znaky, kým nepríde výkričník. `while (true)` s `break` sa hodí, keď je podmienka na skončenie v strede tela cyklu.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Ak veta nemá `!`, index pretečie mimo textu a program spadne.",
+            "V `for (int i = 0; i <= text.Length; i)` sú 2 chyby: `<=` má byť `<` a chýba krok `i++`."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "break ukončí cyklus hneď"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Funkcie: void, return, parametre a break v cykle",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T17:27:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.5 - Functions (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1pbc-qxB2xC7ZJRQ00-7HDlbSA90NVJyDWANNc14FqZA/edit"
+    }
+  ],
+  "zhrnutie": "**Funkcia** je pomenovaný kus kódu, ktorý raz **definuješ** a potom ho **voláš** koľkokrát chceš. Funkcia typu **void** nič nevracia (napr. len vypíše), funkcia s typom (`int`, `string`) vracia hodnotu cez **return**. Vstupy dostáva cez **parametre** v zátvorkách. Na úvod hodiny aj `break`, ktorý okamžite ukončí cyklus."
+}

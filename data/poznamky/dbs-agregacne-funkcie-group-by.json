@@ -1,0 +1,319 @@
+{
+  "datum": "2026-10-05",
+  "id": "dbs-agregacne-funkcie-group-by",
+  "otazky": [
+    {
+      "a": "COUNT(*) počíta všetky riadky, COUNT(suma) len známe hodnoty.",
+      "q": "Aký je rozdiel medzi COUNT(*) a COUNT(suma)?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nie, len zo známych hodnôt.",
+      "q": "Vypočíta AVG priemer aj z NULL?",
+      "typ": "fakt"
+    },
+    {
+      "a": "4 a 3.",
+      "q": "Koľko je COUNT(*) a COUNT(suma) pre kategóriu Doprava?",
+      "typ": "použi"
+    },
+    {
+      "a": "0 je známa platná suma.",
+      "q": "Prečo je MIN v celej tabuľke 0?",
+      "typ": "prečo"
+    },
+    {
+      "a": "SELECT kategoria, ROUND(AVG(suma), 2) AS priemer FROM naklady GROUP BY kategoria;",
+      "q": "Napíš dotaz: priemer podľa kategórie zaokrúhlený na 2 miesta.",
+      "typ": "použi"
+    },
+    {
+      "a": "WHERE na riadky pred zoskupením, HAVING na skupiny po ňom.",
+      "q": "Kedy použiješ WHERE a kedy HAVING?",
+      "typ": "fakt"
+    },
+    {
+      "a": "WHERE sa vyhodnocuje pred GROUP BY, počet skupiny ešte neexistuje.",
+      "q": "Prečo nejde napísať WHERE COUNT(*) > 2?",
+      "typ": "prečo"
+    },
+    {
+      "a": "datum >= '2026-09-01' AND datum < '2026-10-01'",
+      "q": "Ako zapíšeš celý september 2026 vo WHERE?",
+      "typ": "použi"
+    },
+    {
+      "a": "Oba NULL, lebo nemá žiadnu známu sumu.",
+      "q": "Aký je súčet a priemer kategórie Rezerva?",
+      "typ": "použi"
+    },
+    {
+      "a": "Skupina má viac dátumov; stĺpec musí byť v GROUP BY alebo v agregačnej funkcii.",
+      "q": "Prečo nemôžeš dať do SELECTu stĺpec datum, keď zoskupuješ podľa kategoria?",
+      "typ": "prečo"
+    },
+    {
+      "a": "ORDER BY pocet DESC, kategoria ASC",
+      "q": "Zoraď kategórie podľa počtu zostupne, pri zhode podľa názvu.",
+      "typ": "použi"
+    },
+    {
+      "a": "Nie, len zaokrúhľuje číslo.",
+      "q": "Je ROUND agregačná funkcia?",
+      "typ": "fakt"
+    },
+    {
+      "a": "FROM, WHERE, GROUP BY, HAVING, SELECT, ORDER BY, LIMIT.",
+      "q": "V akom poradí databáza vyhodnocuje časti dotazu?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "dbs",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "kategoria",
+            "sumy"
+          ],
+          "riadky": [
+            [
+              "Doprava",
+              "12, 18, NULL, 0"
+            ],
+            [
+              "Material",
+              "45, 31, NULL, 60"
+            ],
+            [
+              "Sluzby",
+              "120, 80, 100"
+            ],
+            [
+              "Rezerva",
+              "NULL"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Spolu 12 riadkov, z toho 9 známych súm. `NULL` = neznáma suma, `0` = známa nulová suma.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Ukážkové dáta: tabuľka naklady"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Funkcia",
+            "Čo vráti",
+            "Výsledok na dátach"
+          ],
+          "riadky": [
+            [
+              "`COUNT(*)`",
+              "počet **všetkých** riadkov",
+              "12"
+            ],
+            [
+              "`COUNT(suma)`",
+              "počet **známych** hodnôt (bez NULL)",
+              "9"
+            ],
+            [
+              "`SUM(suma)`",
+              "súčet",
+              "466"
+            ],
+            [
+              "`AVG(suma)`",
+              "priemer známych hodnôt",
+              "51.78 (po ROUND)"
+            ],
+            [
+              "`MIN(suma)` / `MAX(suma)`",
+              "najmenšia / najväčšia",
+              "0 / 120"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "SELECT COUNT(*) AS pocet,\n       COUNT(suma) AS pocet_sum,\n       ROUND(AVG(suma), 2) AS priemer\nFROM naklady;",
+          "typ": "kod"
+        },
+        {
+          "text": "AVG delí súčet počtom **známych** hodnôt: 466 / 9, nie 466 / 12. Keby NULL počítal ako 0, priemer by bol skreslený.",
+          "typ": "preco"
+        },
+        {
+          "body": [
+            "`ROUND` len zaokrúhľuje, nie je agregačná funkcia.",
+            "0 je platná suma, preto MIN je 0, nie 12."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Päť agregačných funkcií"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kategoria,\n       COUNT(*) AS pocet,\n       COUNT(suma) AS pocet_sum,\n       SUM(suma) AS spolu\nFROM naklady\nGROUP BY kategoria\nORDER BY kategoria;",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "kategoria",
+            "pocet",
+            "pocet_sum",
+            "spolu"
+          ],
+          "riadky": [
+            [
+              "Doprava",
+              "4",
+              "3",
+              "30"
+            ],
+            [
+              "Material",
+              "4",
+              "3",
+              "136"
+            ],
+            [
+              "Rezerva",
+              "1",
+              "0",
+              "NULL"
+            ],
+            [
+              "Sluzby",
+              "3",
+              "3",
+              "300"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Každý stĺpec v SELECTe musí byť buď v GROUP BY, alebo v agregačnej funkcii.",
+            "Rezerva má len NULL: SUM a AVG sú NULL, COUNT(suma) je 0."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "GROUP BY: jeden riadok za každú skupinu"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kategoria, SUM(suma) AS spolu\nFROM naklady\nWHERE datum >= '2026-10-01' AND datum < '2026-11-01'\nGROUP BY kategoria;",
+          "typ": "kod"
+        },
+        {
+          "text": "Interval „od 1. 10. vrátane do 1. 11. bez tohto dňa“ zapíšeš cez `>=` a `<`. Tak zachytíš celý október.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "WHERE filtruje riadky pred zoskupením"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kategoria, COUNT(*) AS pocet\nFROM naklady\nGROUP BY kategoria\nHAVING COUNT(*) >= 4;",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "",
+            "WHERE",
+            "HAVING"
+          ],
+          "riadky": [
+            [
+              "Kedy",
+              "pred GROUP BY",
+              "po GROUP BY"
+            ],
+            [
+              "Čo filtruje",
+              "jednotlivé riadky",
+              "celé skupiny"
+            ],
+            [
+              "Agregačné funkcie",
+              "nie",
+              "áno (`COUNT(*) >= 4`)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "FROM",
+            "WHERE",
+            "GROUP BY",
+            "HAVING",
+            "SELECT",
+            "ORDER BY",
+            "LIMIT"
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Toto je poradie, v akom databáza dotaz vyhodnocuje. Preto WHERE ešte nevie, koľko má skupina riadkov, a HAVING už áno.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "HAVING filtruje hotové skupiny"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kategoria, SUM(suma) AS spolu\nFROM naklady\nWHERE kategoria LIKE 'S%'\nGROUP BY kategoria\nHAVING SUM(suma) > 100;",
+          "typ": "kod"
+        },
+        {
+          "text": "`%` = ľubovoľný počet znakov, `_` = jeden znak. LIKE patrí do WHERE, lebo filtruje riadky podľa textu.",
+          "typ": "text",
+          "zWebu": true
+        }
+      ],
+      "nadpis": "LIKE v kombinácii so skupinami"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Agregačné funkcie, GROUP BY, HAVING a LIKE",
+  "tyzden": "Week 5",
+  "tyzdenNum": 5,
+  "vytvorene": "2026-12-13T17:07:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Cvičenie S01-W05-L01-L02 Agregácie (repozitár predmetu)",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Week%205%20-%20Agrega%C4%8Dn%C3%A9%20funkcie/02%20Exercises/S01-W05-L01-L02-agregacie.md"
+    },
+    {
+      "nazov": "Prezentácia S01-W05-L03 HAVING a LIKE",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Presentations/S01-W05-L03-having-a-like.pdf"
+    },
+    {
+      "nazov": "PostgreSQL dokumentácia: Aggregate Functions",
+      "url": "https://www.postgresql.org/docs/current/tutorial-agg.html"
+    }
+  ],
+  "zhrnutie": "**Agregačné funkcie** (`COUNT`, `SUM`, `AVG`, `MIN`, `MAX`) zhrnú veľa riadkov do jedného čísla. **GROUP BY** rozdelí riadky do skupín a funkcia sa počíta pre každú skupinu zvlášť. **WHERE** filtruje riadky **pred** zoskupením, **HAVING** filtruje skupiny **po** zoskupení. NULL sa do súčtov ani priemerov nezapočítava."
+}

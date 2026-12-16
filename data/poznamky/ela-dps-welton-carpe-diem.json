@@ -1,0 +1,253 @@
+{
+  "datum": "2026-09-21",
+  "id": "ela-dps-welton-carpe-diem",
+  "otazky": [
+    {
+      "a": "Tradition, Honour, Discipline, Excellence.",
+      "q": "What are Welton's four pillars?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Travesty, Horror, Decadence, Excrement.",
+      "q": "What are the boys' parody pillars?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Parody.",
+      "q": "Which stylistic device are the boys' pillars?",
+      "typ": "fakt"
+    },
+    {
+      "a": "He wants Neil to focus only on studies and become a doctor.",
+      "q": "Why does Mr. Perry want Neil to drop the school annual?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Horace, Odes 1.11; seize the day.",
+      "q": "Where does carpe diem come from and what does it mean?",
+      "typ": "fakt"
+    },
+    {
+      "a": "To show life is short; they were once young too.",
+      "q": "Why does Keating whisper carpe diem next to photos of dead students?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Perfection × importance = area on a graph.",
+      "q": "How does Pritchard measure greatness?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Art and feelings cannot be measured mechanically.",
+      "q": "Why does Keating reject the Pritchard scale?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Simile (uses like).",
+      "q": "Is “poetry drips from our tongues like honey” a metaphor or simile?",
+      "typ": "použi"
+    },
+    {
+      "a": "The boys were inspired by Mr. Keating.",
+      "q": "Passive: Mr. Keating inspired the boys.",
+      "typ": "použi"
+    },
+    {
+      "a": "Charlie Dalton might be expelled.",
+      "q": "Passive: The school might expel Charlie Dalton.",
+      "typ": "použi"
+    },
+    {
+      "a": "Freedom and a space away from Welton's rules.",
+      "q": "What does the cave symbolise?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "ela",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Character",
+            "Description"
+          ],
+          "riadky": [
+            [
+              "Mr. John Keating",
+              "new English teacher, unconventional, inspiring, a former Welton student"
+            ],
+            [
+              "Neil Perry",
+              "popular, gifted, under intense pressure from his father"
+            ],
+            [
+              "Todd Anderson",
+              "shy, insecure new student who struggles to find his voice"
+            ],
+            [
+              "Knox Overstreet",
+              "romantic, falls in love at first sight with Chris"
+            ],
+            [
+              "Charlie Dalton",
+              "rebellious class clown who challenges authority"
+            ],
+            [
+              "Richard Cameron",
+              "conservative, rule-following, values order"
+            ],
+            [
+              "Dr. Nolan",
+              "strict headmaster, guardian of tradition"
+            ],
+            [
+              "Mr. Perry",
+              "controlling father with rigid expectations"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Postavy"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Welton (official)",
+            "The boys (parody)"
+          ],
+          "riadky": [
+            [
+              "Tradition",
+              "Travesty"
+            ],
+            [
+              "Honour",
+              "Horror"
+            ],
+            [
+              "Discipline",
+              "Decadence"
+            ],
+            [
+              "Excellence",
+              "Excrement"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Chlapci zachovávajú rovnaké začiatočné písmená, ale význam obrátia: je to **paródia**. Ukazuje rozdiel medzi ideálmi školy a tým, ako ju naozaj prežívajú. Oficiálne piliere sú abstraktné podstatné mená: znejú veľkolepo, ale nehovoria nič o tom, čo chce žiak.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Oficiálne vs. „tajné“ piliere"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Mr. Perry prikáže Neilovi nechať školskú ročenku (school annual), lebo chce, aby sa sústredil len na štúdium a stal sa lekárom. Pred spolužiakmi je Neil sebavedomý, ale pred otcom mlčí a poslúchne. Ukážka konfliktu **family expectations vs. personal path**.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Neil a jeho otec"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "„Seize the day“ – využi deň. Z básne rímskeho básnika Horatia (Ódy 1.11, okolo 23 pred n. l.).",
+          "jednoducho": "Ži naplno teraz, nespoliehaj sa na zajtra.",
+          "nazov": "Carpe diem",
+          "typ": "pojem"
+        },
+        {
+          "text": "Keating to šepí pri fotkách dávno mŕtvych absolventov: aj oni boli kedysi mladí a plní nádejí. Život je krátky, preto ho treba urobiť výnimočným už teraz.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Carpe diem"
+    },
+    {
+      "bloky": [
+        {
+          "text": "GREATNESS = perfection (horizontálna os) × importance (vertikálna os) = plocha obdĺžnika",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Keating metódu nazve „excrement“ a nechá úvod vytrhnúť. Chlapci najprv váhajú, lebo na Weltone sa knihy netrhajú a pravidlá sa nepočúrujú.",
+          "typ": "text"
+        },
+        {
+          "text": "Poézia sa nedá zmerať ako fyzika, pocit nemá číslo. Keating chce, aby chlapci rozmýšľali sami, nie podľa vzorca. Gesto je ale aj nejednoznačné: odmietnuť myšlienku je niečo iné než ničiť text.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Pritchardova stupnica a trhanie strán"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Neil nájde v starej ročenke zmienku o spolku a chlapci ho obnovia. Stretávajú sa tajne v noci v **jaskyni** mimo školy. Každé stretnutie otvárajú citátom Henryho Davida Thoreaua („I went to the woods because I wished to live deliberately…“).",
+          "typ": "text"
+        },
+        {
+          "hlavicka": [
+            "Device",
+            "Meaning",
+            "Example"
+          ],
+          "riadky": [
+            [
+              "Metaphor",
+              "one thing IS another",
+              "Time is a thief."
+            ],
+            [
+              "Simile",
+              "comparison with like / as",
+              "poetry drips from our tongues like honey"
+            ],
+            [
+              "Personification",
+              "human qualities to things",
+              "The wind whispered."
+            ],
+            [
+              "Imagery",
+              "language appealing to the senses",
+              "honey dripping"
+            ],
+            [
+              "Symbolism",
+              "a thing represents a bigger idea",
+              "the cave = freedom"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Dead Poets Society v jaskyni"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Dead Poets Society 1: Welton, postavy, carpe diem a Pritchardova stupnica",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T19:03:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "DPS_Worksheet_1_Welton_Orientation.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/1U3tWZHrUzv27uOd_OdhLuRPKAY2vZmJU/view"
+    },
+    {
+      "nazov": "DPS_Worksheet_2_Carpe_Diem.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/1qLtJPNsTs4G5mfGCpf7hwxzKI1WoBJIz/view"
+    }
+  ],
+  "zhrnutie": "Prvá polovica filmu **Dead Poets Society** (1989): prísna Welton Academy stavia na **štyroch pilieroch** (Tradition, Honour, Discipline, Excellence), chlapci si z nich robia paródiu. Nový učiteľ **John Keating** učí „**carpe diem**“, odmietne mechanickú **Pritchardovu stupnicu** hodnotenia básní a nechá vytrhnúť úvod z učebnice. Chlapci obnovia tajný **Dead Poets Society** v jaskyni. Neil už na začiatku naráža na **prísneho otca**."
+}

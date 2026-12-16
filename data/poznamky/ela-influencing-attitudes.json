@@ -1,0 +1,223 @@
+{
+  "datum": "2026-09-14",
+  "id": "ela-influencing-attitudes",
+  "otazky": [
+    {
+      "a": "inspire, encourage, persuade, pressure, manipulate, control",
+      "q": "Zoraď: control, inspire, persuade, manipulate, encourage, pressure.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Persuade uses honest arguments; manipulate influences secretly or dishonestly for one's own benefit.",
+      "q": "What is the difference between persuade and manipulate?",
+      "typ": "fakt"
+    },
+    {
+      "a": "pressure",
+      "q": "Which word: a friend keeps acting hurt until you give in?",
+      "typ": "použi"
+    },
+    {
+      "a": "Behaving like most people in a group, often to fit in.",
+      "q": "Define conformity.",
+      "typ": "fakt"
+    },
+    {
+      "a": "seize the moment",
+      "q": "Complete: My grandmother always told us to ___ – don't wait for the right moment.",
+      "typ": "použi"
+    },
+    {
+      "a": "It depends on the perspective and whether the person feels free to choose.",
+      "q": "Why can the same action be called encouragement or pressure?",
+      "typ": "prečo"
+    },
+    {
+      "a": "A person whose behaviour others try to copy.",
+      "q": "What is a role model?",
+      "typ": "fakt"
+    },
+    {
+      "a": "An unconventional English teacher at Welton Academy, 1959.",
+      "q": "Who is John Keating and where does the film take place?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Seize the day.",
+      "q": "What does carpe diem mean?",
+      "typ": "fakt"
+    },
+    {
+      "a": "E.g. He decided to challenge the rule because it seemed unfair.",
+      "q": "Write one sentence using “challenge” as a verb.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "ela",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Word",
+            "Meaning",
+            "Example"
+          ],
+          "riadky": [
+            [
+              "inspire",
+              "make someone want to do something by your own example",
+              "a teacher shares his passion for poetry → students start writing"
+            ],
+            [
+              "encourage",
+              "give someone confidence",
+              "a coach says she can break the record → she trains harder"
+            ],
+            [
+              "persuade",
+              "convince with arguments and data",
+              "a salesperson uses real data to make a customer switch"
+            ],
+            [
+              "pressure",
+              "push someone emotionally until they give in",
+              "a friend acts hurt until the other gives in"
+            ],
+            [
+              "manipulate",
+              "influence secretly or dishonestly for your own benefit",
+              "cutting someone off from friends “for their own good”"
+            ],
+            [
+              "control",
+              "force someone with threats or power",
+              "a sibling threatens to reveal a secret"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Škála nie je len o činoch, ale aj o **slobode toho druhého**. Pri inspire a encourage sa rozhoduješ sám, pri control nemáš na výber. Ten istý čin (napr. tlak priateľov na hanblivca) môže jeden nazvať encouragement a druhý pressure.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "The Influence Continuum"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Word",
+            "Definition"
+          ],
+          "riadky": [
+            [
+              "influence",
+              "the power to affect how someone thinks or behaves, without forcing them"
+            ],
+            [
+              "authority",
+              "the accepted right to give orders and expect obedience"
+            ],
+            [
+              "conformity",
+              "behaving like most people in a group, often to fit in"
+            ],
+            [
+              "individuality",
+              "the qualities that make one person different from everyone else"
+            ],
+            [
+              "peer pressure",
+              "influence people your own age put on you"
+            ],
+            [
+              "role model",
+              "a person whose behaviour others try to copy"
+            ],
+            [
+              "rebel",
+              "someone who refuses to accept rules; to actively resist"
+            ],
+            [
+              "obey",
+              "do what a person, rule or law tells you"
+            ],
+            [
+              "challenge",
+              "question openly whether an idea or rule is true or fair"
+            ],
+            [
+              "expectations",
+              "strong beliefs about how someone should behave or what they should achieve"
+            ],
+            [
+              "encourage / discourage",
+              "give confidence / make less willing"
+            ],
+            [
+              "seize the moment",
+              "act immediately on a good opportunity (carpe diem)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "My parents never force me to study medicine, but their **expectations** are so high that I feel I have no choice. / The **peer pressure** from his brother's friends was impossible to resist.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Vocabulary"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Obedience vs. individuality**: adapt to the group or stay true to yourself?",
+            "**Respecting vs. questioning authority**: when is a rule worth breaking?",
+            "**Family expectations vs. personal path**: whose decision is your future?",
+            "**Encouragement vs. pressure**: where is the line between helping and pushing?",
+            "**Mentor vs. manipulator**: can a teacher teach independent thinking but expect you to agree?"
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Pri dilémách nie je jedna správna odpoveď. Cieľom (B2) je vidieť obe strany a obhájiť vlastný názor."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Five dilemmas"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Welton Academy, prísna tradičná internátna škola, 1959. Nový učiteľ **John Keating** nekonvenčnými metódami spochybňuje pravidlá, ambície a predstavy o tom, čo znamená byť sám sebou. Motto: **„Carpe diem. Seize the day, boys.“**",
+          "typ": "text"
+        },
+        {
+          "text": "Otázka na celý film: kde na škále vplyvu stojí Keating? Inspiruje, alebo nevedomky tlačí študentov do riskantných rozhodnutí?",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Dead Poets Society: o čom bude film"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Influencing Attitudes: škála vplyvu a slovníčka (pred Dead Poets Society)",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T18:55:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Influencing_Attitudes_Worksheet.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/1w2Oj74U8oS9NqzjheslVdCsIP6GY39ko/view"
+    }
+  ],
+  "zhrnutie": "Unit 1 skúma, **kto a ako formuje naše postoje**. Vplyv má škálu od pozitívneho po negatívny: **inspire → encourage → persuade → pressure → manipulate → control**. To isté konanie môže mať iné meno podľa toho, kto príbeh rozpráva. K téme patrí slovníčka (conformity, individuality, peer pressure, role model…) a príprava na film **Dead Poets Society** (1989)."
+}

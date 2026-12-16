@@ -1,0 +1,226 @@
+{
+  "datum": "2026-10-01",
+  "id": "beng-job-shadowing-priprava",
+  "otazky": [
+    {
+      "a": "Who published it, is it current, is it about the company, fact or opinion, can it be confirmed elsewhere.",
+      "q": "What are the five source-check questions?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Other businesses.",
+      "q": "What does B2B mean as a target customer?",
+      "typ": "fakt"
+    },
+    {
+      "a": "3 jobs and at least 5 departments.",
+      "q": "How many jobs and departments do you investigate?",
+      "typ": "fakt"
+    },
+    {
+      "a": "About 7:50, to be on time even with delays.",
+      "q": "You start at 8:00. When do you arrive and why?",
+      "typ": "použi"
+    },
+    {
+      "a": "Do not read, photograph or share it.",
+      "q": "What do you do when you see confidential information?",
+      "typ": "použi"
+    },
+    {
+      "a": "Sorry, could you explain that again, please?",
+      "q": "Ask politely for clarification of an instruction.",
+      "typ": "použi"
+    },
+    {
+      "a": "You can ask informed questions and connect the experience to your career interests.",
+      "q": "Why research the company before job shadowing?",
+      "typ": "prečo"
+    },
+    {
+      "a": "E.g. sales promises a delivery date that production cannot meet.",
+      "q": "Give one problem caused by poor communication between departments.",
+      "typ": "použi"
+    },
+    {
+      "a": "Communication, problem-solving, division of responsibilities, supervisor–employee interaction.",
+      "q": "Name 4 things you can observe about people at work.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Wearing protective equipment and following safety procedures.",
+      "q": "What might “safety” look like in everyday behaviour?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "beng",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Official name, website, location, year established, size.",
+            "**Business sector** (IT, manufacturing, finance, retail, logistics…) and what it does.",
+            "**Main activities** in your own words.",
+            "**Products and services** (at least 3).",
+            "**Target customers**: individual consumers, other businesses (B2B), schools, government…",
+            "**Company summary**: 150–200 words."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "hlavicka": [
+            "Source check question",
+            "Why"
+          ],
+          "riadky": [
+            [
+              "Who published it?",
+              "official site vs. random blog"
+            ],
+            [
+              "Is it current?",
+              "old info can be wrong"
+            ],
+            [
+              "Is it directly about the company?",
+              "not about a similar firm"
+            ],
+            [
+              "Is it fact or opinion?",
+              "reviews are opinions"
+            ],
+            [
+              "Can it be confirmed elsewhere?",
+              "two sources agree = more reliable"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Part 1: Understanding the company"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Identify at least **5 departments** and what they do (e.g. HR, Finance, IT, Marketing, Sales).",
+            "Investigate **3 jobs**: title, department, at least 4 responsibilities, skills, qualifications.",
+            "Compare skills: communication, teamwork, problem-solving, organisation, digital skills, creativity, maths, customer service, leadership, attention to detail, technical skills, time management.",
+            "Career connection: which job interests you most, what would be hard, which skill you need to develop."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Keď vieš vopred, aké pozície vo firme sú, vieš sa pýtať na konkrétne veci a stáž je pre teba užitočnejšia než len „sedieť a pozerať“.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Part 2: Exploring roles"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Scenario",
+            "Professional response"
+          ],
+          "riadky": [
+            [
+              "You must be there at 8:00.",
+              "Plan to arrive ~10 minutes early (7:50) in case of delays."
+            ],
+            [
+              "An employee explains an unfamiliar process.",
+              "Listen carefully, take notes, ask questions at the right moment."
+            ],
+            [
+              "You don't understand an instruction.",
+              "Politely ask for clarification: Could you explain that again, please?"
+            ],
+            [
+              "You see confidential info on a screen.",
+              "Don't read, photograph or share it; look away."
+            ],
+            [
+              "Your phone buzzes while someone talks to you.",
+              "Ignore it; keep the phone silent and away."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Checklist: arrive on time, dress appropriately, listen, follow safety rules, ask appropriate questions, respect confidentiality, be polite, avoid phone use, show interest, thank employees, follow instructions, respect everyone."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Company values (teamwork, innovation, quality, safety, honesty…): pri každej hodnote si napíš, ako vyzerá v bežnom správaní, napr. safety = nosiť ochranné pomôcky.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Part 3: Workplace culture"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "People",
+            "Workplace"
+          ],
+          "riadky": [
+            [
+              "how employees communicate",
+              "working hours"
+            ],
+            [
+              "how they solve problems",
+              "dress expectations"
+            ],
+            [
+              "how responsibilities are divided",
+              "organisation of the workplace"
+            ],
+            [
+              "how supervisors interact with staff",
+              "technology used"
+            ],
+            [
+              "how they treat customers",
+              "safety procedures, meetings, conditions"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Nezapisuj si dôverné ani osobné informácie.",
+            "Vyber si 3 veci, ktoré chceš sledovať obzvlášť."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Part 4: Observation plan"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Job shadowing: výskum firmy, pracovné pozície, firemná kultúra a plán pozorovania",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T19:16:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Job Shadowing Preparation Part 1.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1aqD14KGFY0l9elsJi8wPjITP4KhLjLWs/view"
+    },
+    {
+      "nazov": "Job Shadowing Preparation part 2.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1lHtQy4j8eDytIryWIfC8w2lqy5j7RMgv/view"
+    }
+  ],
+  "zhrnutie": "Pred stážou (job shadowing) si pripravíš **výskum firmy**: sektor, činnosti, produkty, zákazníkov a aspoň 3 spoľahlivé zdroje. Potom preskúmaš **oddelenia a tri pracovné pozície** (zodpovednosti, skills, vzdelanie), **firemné hodnoty a profesionálne správanie**. Nakoniec si napíšeš **plán pozorovania**, čo budeš na stáži sledovať."
+}

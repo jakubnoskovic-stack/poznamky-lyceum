@@ -1,0 +1,231 @@
+{
+  "datum": "2026-10-06",
+  "id": "prog1-git-commit-push-spolupraca",
+  "otazky": [
+    {
+      "a": "Uložený stav projektu so správou o zmene.",
+      "q": "Čo je commit?",
+      "typ": "fakt"
+    },
+    {
+      "a": "V priečinku .git.",
+      "q": "Kde je uložená história commitov u teba?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Povie Gitu, ktoré súbory nesleduje a necommituje.",
+      "q": "Na čo je .gitignore?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Commit uloží lokálne, push pošle commity na server.",
+      "q": "Aký je rozdiel medzi commit a push?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Fetch len zistí, či sú nové commity; pull ich stiahne.",
+      "q": "Aký je rozdiel medzi fetch a pull?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Fix bug in NajdiMaximum function",
+      "q": "Napíš dobrú commit správu pre opravu chyby vo funkcii NajdiMaximum.",
+      "typ": "použi"
+    },
+    {
+      "a": "Máš bod návratu, ak niečo pokazíš.",
+      "q": "Prečo commitovať pred riskantnou zmenou?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Update Project / Pull.",
+      "q": "Spolužiak pushol zmeny. Čo spravíš, aby si ich mal?",
+      "typ": "použi"
+    },
+    {
+      "a": "Projekt musí byť prázdny, aby sa doň dali pushnúť commity z Rideru bez konfliktu.",
+      "q": "Prečo pri vytváraní GitLab projektu nedávame README?",
+      "typ": "prečo"
+    },
+    {
+      "a": "read_user a api.",
+      "q": "Aké scopes musí mať access token?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Chýba push.",
+      "q": "Commitol si, ale na GitLabe zmenu nevidíš. Prečo?",
+      "typ": "použi"
+    },
+    {
+      "a": "Pridané, odstránené a nahradené riadky medzi verziami.",
+      "q": "Čo ukazuje diff?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "text": "Projekt sa vyvíja po fázach. Bez Gitu by si mal kopie typu `projekt_final_final2`. Git si pamätá všetky verzie, vie ukázať rozdiely a vrátiť sa k staršej.",
+          "typ": "text"
+        },
+        {
+          "hlavicka": [
+            "Pojem",
+            "Čo to je"
+          ],
+          "riadky": [
+            [
+              "**Working copy**",
+              "súbory, v ktorých práve píšeš"
+            ],
+            [
+              "**.git**",
+              "skrytý priečinok s históriou (lokálna „databáza“)"
+            ],
+            [
+              "**Commit**",
+              "uložený stav projektu + správa"
+            ],
+            [
+              "**Diff**",
+              "porovnanie verzií: pridané, odstránené a nahradené riadky"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Prečo Git: verzie projektu"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "bash",
+          "kod": "git commit -m \"Fix bug in user authentication\"",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Dobré správy: `Add data sorting functionality`, `Fix bug in FindMin function`, `Refactor user input capturing`.",
+            "Správa odpovedá: Čo pribudlo? Čo sa zmenilo? Čo sa opravilo?"
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "V Rideri zapni Git pre projekt (VCS → Create Git Repository → Select Folder).",
+            "Vytvor súbor `.gitignore` (presne tento názov) a pridaj ho do Gitu.",
+            "Commit okno: vyber súbory, pozri diff.",
+            "Napíš správu a daj Commit. Pri prvom commite nastav meno a e-mail."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "definicia": "Súbor so zoznamom súborov a priečinkov, ktoré má Git ignorovať.",
+          "jednoducho": "Do Gitu nejdú vygenerované veci (napr. `bin/`, `obj/`, nastavenia IDE), len tvoj kód.",
+          "nazov": ".gitignore",
+          "typ": "pojem"
+        }
+      ],
+      "nadpis": "Commit: čo sa zmenilo a prečo"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "hneď po vytvorení repozitára (prvý commit),",
+            "po dokončení každej fázy zadania (povinne),",
+            "po väčšom logickom kuse práce,",
+            "po oprave chyby,",
+            "pred zmenou, z ktorej máš strach, že niečo pokazí."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Commit je bod návratu. V histórii vidíš všetky verzie a vieš vrátiť súbor alebo jeho časť do posledného commitnutého stavu.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Kedy commitovať"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Zaregistruj sa na gitlab.com cez lyceum Google účet.",
+            "Projects → New project → Create blank project: názov, tvoj username, **Public**, **bez README**.",
+            "Skopíruj URL projektu a v Rideri ho zadaj do Define Remote.",
+            "Vytvor Access Token (scopes `read_user` a `api`, platnosť do konca roka) a vlož ho do Rideru (Add GitLab Account).",
+            "Push: cez Push dialog alebo rovno **Commit and Push**.",
+            "Na GitLabe skontroluj kód a históriu commitov."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "Commit ukladá len u teba. Na GitLabe ho nikto neuvidí, kým nespravíš Push.",
+            "Access token je ako heslo, nikomu ho neposielaj."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Push na GitLab"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Akcia",
+            "Čo robí"
+          ],
+          "riadky": [
+            [
+              "**Fetch**",
+              "len skontroluje, či na serveri pribudli commity"
+            ],
+            [
+              "**Update Project / Pull**",
+              "stiahne commity od spoluhráčov k tebe"
+            ],
+            [
+              "**Push**",
+              "pošle tvoje commity na server"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Spoluhráč 1 vytvorí GitLab projekt a pridá spoluhráča 2.",
+            "Spoluhráč 2 vytvorí solution v Rideri, commitne a pushne do toho projektu.",
+            "Spoluhráč 1 si projekt naklonuje cez Rider (Get from VCS).",
+            "Každý pracuje na svojej funkcii, commit → push, predtým update."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Spolupráca vo dvojici"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Git: commit, .gitignore, push na GitLab a spolupráca",
+  "tyzden": "Week 5",
+  "tyzdenNum": 5,
+  "vytvorene": "2026-12-13T17:36:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.9 - Git (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1fjb08cLwmtBC52OZlMhAyCYITJT3vMrnbBMIs2g6wlM/edit"
+    },
+    {
+      "nazov": "M1.09 - Git (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/15QXVzhFv3korX3hi8zmslARmg-QO1Lz6BYKvR9SsVLw/edit"
+    }
+  ],
+  "zhrnutie": "**Git** je ako databáza verzií projektu: každý **commit** uloží stav kódu so správou, čo sa zmenilo, do lokálneho priečinka `.git`. Súbor **.gitignore** povie, ktoré súbory necommitovať. **Push** pošle commity na server (GitLab), **pull/update** stiahne commity od spolužiakov a **fetch** len skontroluje, či niečo nové pribudlo."
+}

@@ -1,0 +1,210 @@
+{
+  "datum": "2026-09-14",
+  "id": "kuj-tajovsky-statky-zmatky",
+  "otazky": [
+    {
+      "a": "Jozef Gregor Tajovský, slovenský realizmus.",
+      "q": "Kto napísal Statky-zmätky a do akého smeru patria?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Posadnutosť majetkom ničí medziľudské vzťahy, sobáše bez lásky.",
+      "q": "Aká je hlavná téma hry?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Honba za statkami (majetkom) vytvára zmätky v životoch ľudí.",
+      "q": "Prečo sa hra volá Statky-zmätky?",
+      "typ": "prečo"
+    },
+    {
+      "a": "So Zuzkou, lebo mu Palčíkovci sľúbili majetok.",
+      "q": "Za koho sa ožení Ďurko a prečo?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Mišo Kaňúrik.",
+      "q": "Kto je Evin muž?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Prakticky: nevesta má mať majetok, láska je vedľajšia.",
+      "q": "Ako sa Žofa pozerá na synovu ženbu?",
+      "typ": "použi"
+    },
+    {
+      "a": "Komické scény majú vážnú tému a smutný dopad na postavy.",
+      "q": "Prečo je hra tragikomédia?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Dejstvo je veľká časť hry, výstup menšia časť, ktorú ohraničuje zmena osôb na javisku.",
+      "q": "Aký je rozdiel medzi dejstvom a výstupom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "V zátvorkách, opisujú správanie a pohyb postáv.",
+      "q": "Kde nájdeš scénické poznámky a na čo sú?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Bežní dedinskí ľudia, realistický jazyk, sociálny problém (majetok, chudoba).",
+      "q": "Uveď znak realizmu, ktorý vidíš v ukážke.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "kuj",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Jozef Gregor Tajovský (1874–1940), predstaviteľ slovenského realizmu, poviedky (Maco Mlieč, Mamka Pôstková) aj drámy.",
+            "Realizmus: pravdivý obraz života, bežní ľudia, sociálne problémy, kritika spoločnosti.",
+            "Tajovský píše jazykom dediny: nárečové slová, porekadlá, živý dialóg."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Autor a smer",
+      "zWebu": true
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Postava",
+            "Kto je"
+          ],
+          "riadky": [
+            [
+              "Tomáš Kamenský",
+              "kresár (roľník), otec"
+            ],
+            [
+              "Kata",
+              "jeho žena"
+            ],
+            [
+              "Eva, Zuzka, Ondriš",
+              "ich deti"
+            ],
+            [
+              "Mišo Kaňúrik",
+              "Evin muž"
+            ],
+            [
+              "Ondrej Palčík, Mara",
+              "gazdík a jeho žena (rodina Katina)"
+            ],
+            [
+              "Jano Ľavko, Žofa",
+              "vozkár a jeho žena (rodina Marina)"
+            ],
+            [
+              "Ďurko",
+              "syn Ľavkovcov, „driečny ľahtikár“"
+            ],
+            [
+              "Beta",
+              "suseda"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Dej sa odohráva na dedine: 1. a 2. dejstvo na Vianoce, 3. v júli, 4. po roku na Štefana.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Postavy a prostredie"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Už v 1. dejstve Ľavkovci radia synovi Ďurkovi, aby si nebral Evu, ale **bohaté dievča** (Judka Bielych), lebo pri ženbe sa treba radiť aj s rozumom. Bezdetní Palčíkovci nakoniec presvedčia chudobných Ľavkovcov, aby im dali Ďurka za vlastného a oženili ho so **Zuzkou**, s príslubom, že po smrti im prepíšu majetok. Eva je vydatá za Miša Kaňúrika.",
+          "typ": "text"
+        },
+        {
+          "text": "Manželstvá „z rozumu“ bez lásky prinášajú hádky, žiarlivosť a nešťastie všetkým. Názov to vystihuje: kde sa ide po **statkoch**, vznikajú **zmätky**.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "O čom hra je"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Postava",
+            "Ako ju autor opisuje",
+            "Čo z toho vyplýva"
+          ],
+          "riadky": [
+            [
+              "Žofa",
+              "živá, jazyčná žena; stále opakuje „meno moje“",
+              "rozhoduje o synovej ženbe, majetok je pre ňu dôležitejší ako láska"
+            ],
+            [
+              "Ľavko",
+              "starý furták (chvástavec)",
+              "chváli sa synom aj sebou, ale k Žofe býval hrubý"
+            ],
+            [
+              "Ďurko",
+              "driečny ľahtikár",
+              "páči sa dievčatám, rodičov poslúchne"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Tragikomédia: scény sú vtipné (hádky, chvástanie), ale téma je vážná."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Charakteristika postáv v ukážke"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Dráma = literatúra určená na javisko, písaná v **dialógu**.",
+            "Členenie: **dejstvo** → **výstup** (zmena osôb na javisku).",
+            "**Scénické poznámky** v zátvorkách: (živá, jazyčná žena), (Odchádza.)",
+            "Zoznam osôb na začiatku."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Znaky drámy",
+      "zWebu": true
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "J. G. Tajovský: Statky-zmätky (slovenský realizmus, dráma)",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T19:25:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Statky-zmätky_ukážka.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1GQHX-x5YNmyavlgBOKIF0xe6k8YtmWJW/view"
+    },
+    {
+      "nazov": "Statky-zmätky_ukážka_osoby.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1ky6CqggCd45sOl75S7mWMJgdY7uSm86v/view"
+    },
+    {
+      "nazov": "Goodreads: Statky-zmätky (anotácia vydania)",
+      "url": "https://www.goodreads.com/book/show/27201792"
+    }
+  ],
+  "zhrnutie": "**Statky-zmätky** je divadelná hra **Jozefa Gregora Tajovského** (1874–1940) zo slovenského **realizmu**. Odohráva sa na dedine a ukazuje, ako **posadnutosť majetkom** (statkami) ničí medziľudské vzťahy: rodičia dohádajú „výhodné“ sobáše bez ohľadu na lásku. Je to **tragikomédia**: sméch sa mieša s vážnou témou a nešťastnými ľuďmi."
+}

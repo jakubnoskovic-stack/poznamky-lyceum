@@ -1,0 +1,214 @@
+{
+  "datum": "2026-10-01",
+  "id": "glost-versailles-weimar-nsdap",
+  "otazky": [
+    {
+      "a": "11. 11. 1918 (prímerie).",
+      "q": "Kedy skončila 1. svetová vojna?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Wilson zmierlivý, Clemenceau najtvrdší, Lloyd George stredná cesta.",
+      "q": "Aký postoj k Nemecku mali Wilson, Clemenceau a Lloyd George?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Utrpelo najväčšie straty a front bol na jeho území.",
+      "q": "Prečo chcelo Francúzsko najtvrdší mier?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Vina za vojnu, reparácie, obmedzená armáda, strata území a kolónií (a zákaz členstva v SN).",
+      "q": "Vymenuj 4 podmienky Versaillskej zmluvy.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Poníženie, hnev, túžbu po pomste.",
+      "q": "Aké emócie si Nemci z Versailles odniesli?",
+      "typ": "prečo"
+    },
+    {
+      "a": "1918 – 1933.",
+      "q": "Aké roky trvala Weimarská republika?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Extrémny rast cien; chlieb z 200 mariek na 200 miliárd.",
+      "q": "Čo je hyperinflácia? Uveď príklad z 1923.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Bez tradície, puče zľava aj sprava, nestabilné vlády, hospodárska kríza.",
+      "q": "Prečo bola Weimarská demokracia slabá?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Nacizmus pridáva rasizmus a nárok podmaniť si iné národy.",
+      "q": "Aký je rozdiel medzi fašizmom a nacizmom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Poriadok, prácu, stabilné peniaze, obnovu hrdosti, potrestanie „vinníkov“.",
+      "q": "Si nemecký veterán v roku 1923. Čo by ti musela sľúbiť strana, aby si jej uveril?",
+      "typ": "použi"
+    },
+    {
+      "a": "Poníženie a kríza vytvorili hnev, ktorý NSDAP využila.",
+      "q": "Ako súvisí Versailles so vzostupom nacizmu?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Krajina",
+            "Vodca",
+            "Postoj k Nemecku"
+          ],
+          "riadky": [
+            [
+              "USA",
+              "Woodrow Wilson",
+              "netrestať; 14 bodov, Spoločnosť národov, riešiť príčiny vojny"
+            ],
+            [
+              "Francúzsko",
+              "Georges Clemenceau",
+              "najtvrdejší: najväčšie straty, front na jeho území → oslabiť Nemecko navždy"
+            ],
+            [
+              "Británia",
+              "David Lloyd George",
+              "stredná cesta: spravodlivosť a kompenzácia, ale nezničiť Nemecko, aby netúžilo po pomste"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Mierové rokovania: kto chcel aký mier"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Plná vina** za začiatok vojny.",
+            "Vysoké **reparácie** (vojnové náhrady).",
+            "Obmedzená armáda, zrušená branná povinnosť, žiadne letectvo ani ponorky.",
+            "Strata všetkých kolónií a časti územia.",
+            "Nesmie byť členom Spoločnosti národov."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Nemci si odnášali **poníženie a hnev**. Zmluvu nevyjednali, ale dostali ju diktovanú. Lloyd George mal pravdu: príliš tvrdý mier vyvolal túžbu po pomste.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Versaillská zmluva (1919)"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Nemeckí vojáci počuli len správy o víťazstvách a porážka bola šok. Mnohí uverili, že armáda neprehrala na fronte, ale že ju „zradili doma“ politici, socialisti a Židia. Tento mýtus neskôr využila nacistická propaganda.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Mýtus o „diere do chrbta“",
+      "zWebu": true
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nová republika **bez demokratickej skúsenosti a tradície**, v ťažkých časoch.",
+            "Pokusy zvrhnúť republiku **zľava** (komunisti) aj **sprava** (bývalí vojáci).",
+            "Nestabilné koalície a časté striedanie premérov."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "definicia": "Extrémne rýchly rast cien, peniaze takmer úplne stratia hodnotu.",
+          "jednoducho": "Chlieb v januári 200 mariek, v novembri 200 miliárd. Výplata 2× denne, úspory boli len papier na kúrenie.",
+          "nazov": "Hyperinflácia (1923)",
+          "typ": "pojem"
+        },
+        {
+          "text": "Keď ľudia stratia úspory a demokracia vyzerá ako chaos, hľadajú niekoho, kto sľubuje poriadok, prácu a obnovu hrdosti, aj za cenu slobody.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Weimarská republika 1918–1933: demokracia v kríze"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Fašizmus",
+            "Nacizmus"
+          ],
+          "riadky": [
+            [
+              "Problém",
+              "úpadok a poníženie národa, národ v role obete",
+              "to isté"
+            ],
+            [
+              "Riešenie",
+              "masé hnutie, ktoré obnoví čistotu a jednotu národa",
+              "to isté"
+            ],
+            [
+              "Ako",
+              "obetovať demokraciu, použiť „nutné“ násilie",
+              "to isté"
+            ],
+            [
+              "Navyše",
+              "–",
+              "**rasizmus** (nadradenosť Nemcov) + právo podmaniť si iné národy"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Historik Jakub Drábik opisuje fašizmus ako niečo, čo „vypľul nacionalizmus“: je to jeho najnebezpečnejšia, extrémna podoba.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Nacizmus = fašizmus + rasizmus. Každý nacizmus je fašizmus, nie každý fašizmus je nacizmus (napr. Mussoliniho Taliansko)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Fašizmus a nacizmus"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Versaillská zmluva, povojnová kríza Weimarskej republiky a odpoveď NSDAP",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T18:35:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "2.1 Dôsledky vojny a Versailles (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/12Oozy9YM0gMDUQUF1zHgjtqrdV7KRZkEMrGcJevYbg8/edit"
+    },
+    {
+      "nazov": "2.2 Povojnová kríza a odpoveď NSDAP (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1-foEe9lNsZ-77CxFunjbwJgOBCrSZAT3zFrnFKZ1q2g/edit"
+    },
+    {
+      "nazov": "USHMM: Stab-in-the-back myth",
+      "url": "https://encyclopedia.ushmm.org/content/en/article/the-stab-in-the-back-myth"
+    }
+  ],
+  "zhrnutie": "Po prímerí 11. 11. 1918 diktovali víťazi Nemecku **Versaillskú zmluvu**: plná vina za vojnu, vysoké reparácie, obmedzená armáda, strata území a kolónií. Nemci ju vnímali ako **poníženie**. Nová **Weimarská republika** (1918–1933) nemala demokratickú tradíciu a čelila pučom, **hyperinflácii** a nestabilným vládam. Na strach a hnev odpovedala **NSDAP**: fašizmus plus rasizmus = **nacizmus**."
+}

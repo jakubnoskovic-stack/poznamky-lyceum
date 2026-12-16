@@ -1,0 +1,240 @@
+{
+  "datum": "2026-09-02",
+  "id": "prog1-csharp-ide-rider",
+  "otazky": [
+    {
+      "a": "Kompilovaný sa najprv preloží na spustiteľný súbor, interpretovaný sa vykonáva priamo interpreterom.",
+      "q": "Aký je rozdiel medzi kompilovaným a interpretovaným jazykom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Kompilovaný.",
+      "q": "Je C# kompilovaný alebo interpretovaný?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Interpretované: Python, JavaScript; kompilované: Rust, Java.",
+      "q": "Zaraď Python, Rust, Java, JavaScript.",
+      "typ": "použi"
+    },
+    {
+      "a": "Kompilátor C#, .NET runtime a štandardné knižnice.",
+      "q": "Čo obsahuje .NET SDK?",
+      "typ": "fakt"
+    },
+    {
+      "a": "dotnet new console -o MyApp",
+      "q": "Ktorý príkaz vytvorí nový konzolový projekt?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Prostredie, ktoré spája editor, kompiláciu, spustenie a hľadanie chýb.",
+      "q": "Čo je IDE a prečo ho používame?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Je kompromis medzi jednoduchosťou a kontrolou/výkonom.",
+      "q": "Prečo je C# „v strede ladovca“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Načítaj číslo → ak je väčšie ako 0, vypíš „kladné“ → inak vypíš „nie je kladné“.",
+      "q": "Napíš pseudokód: zisti, či je číslo kladné.",
+      "typ": "použi"
+    },
+    {
+      "a": "0 %.",
+      "q": "Koľko % získaš za zadanie odovzdané po náhradnom deadline?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Robí presne to, čo mu povieš; chýbajúci krok sa nedoplní sám.",
+      "q": "Prečo robot z cvičenia nemusí uvariť praženicu?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Časť",
+            "Váha"
+          ],
+          "riadky": [
+            [
+              "zadania na hodinách",
+              "10 %"
+            ],
+            [
+              "testy na hodinách",
+              "30 %"
+            ],
+            [
+              "skupinový projekt (3. šprint)",
+              "30 %"
+            ],
+            [
+              "domáce zadania a individuálne projekty",
+              "30 %"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Do deadlinu: bez penalizácie.",
+            "Po deadline, pred náhradným deadlinom: −20 %.",
+            "Po náhradnom deadline: 0 %."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Ako funguje predmet"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Robot varenie praženice: každý povie jednu inštrukciu. Keď zabudneš „rozbi vajíčko“, robot hodí na panvicu celé vajce. Počítač tiež robí presne to, čo mu povieš, nie to, čo si myslel.",
+          "typ": "priklad"
+        },
+        {
+          "definicia": "Riešenie úlohy zapísané jednoduchými krokmi v bežnom jazyku, nie v programovacom.",
+          "jednoducho": "Plán programu po slovensky.",
+          "nazov": "Pseudokód",
+          "typ": "pojem"
+        },
+        {
+          "text": "Požiadaj používateľa o číslo → ak je párne, vypíš „Párne“ → inak vypíš „Nepárne“.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Program je presný postup krok za krokom"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Úroveň",
+            "Jazyky"
+          ],
+          "riadky": [
+            [
+              "najjednoduchšie",
+              "Python, JavaScript, PHP"
+            ],
+            [
+              "stred",
+              "C#, Java"
+            ],
+            [
+              "viac kontroly a rýchlosti",
+              "C, C++, Rust"
+            ],
+            [
+              "najnižšie",
+              "Assembler, strojový kód"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Čím nižšie, tým viac kontroluješ pamäť a rýchlosť, ale tým ťažšie sa píše. C# je kompromis: dosť jednoduchý na učenie, dosť výkonný na hry (Unity) aj aplikácie.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Jazyky: jednoduchosť vs. kontrola"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Interpretovaný",
+            "Kompilovaný"
+          ],
+          "riadky": [
+            [
+              "Príklady",
+              "Python, JavaScript, Ruby, PHP",
+              "C, C++, Java, C#, Rust"
+            ],
+            [
+              "Postup",
+              "zdrojový kód (.py) → interpreter ho rovno vykonáva",
+              "zdrojový kód (.cs) → kompilátor → spustiteľný súbor (.exe/.app) → beží"
+            ],
+            [
+              "Chyby",
+              "často až počas behu",
+              "veľa chýb nájde už kompilátor"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Kompilátor skontroluje celý kód (napr. typy) ešte pred spustením. Preto C# zahlási chybu, keď dáš text do premennej typu `int`.",
+          "typ": "preco",
+          "zWebu": true
+        }
+      ],
+      "nadpis": "Kompilovaný vs. interpretovaný jazyk"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nainštaluj **.NET SDK** (kompilátor, runtime a knižnice).",
+            "Vytvor projekt: `dotnet new console -o MyApp`.",
+            "Napíš kód do súboru `.cs`.",
+            "Skompiluj: `dotnet build`.",
+            "Spusti: `dotnet run`."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "definicia": "Program, ktorý spája editor kódu, kompiláciu, spustenie a hľadanie chýb na jednom mieste.",
+          "jednoducho": "Rider urobí build a run za teba jedným tlačidlom a podčiarkne chyby.",
+          "nazov": "IDE (Integrated Development Environment)",
+          "typ": "pojem"
+        },
+        {
+          "body": [
+            "Stiahni Rider z webu JetBrains.",
+            "Nainštaluj a spusti.",
+            "Aktivuj študentskú licenciu.",
+            "New Solution → Console Application."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "Na hodine máš v Rideri vypnuté AI dopĺňanie kódu."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "C# bez IDE: .NET SDK a dotnet"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "C#, kompilované vs. interpretované jazyky, IDE a Rider",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T17:15:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.1 Intro (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1ZHrrNKB2t-gDt4iPAKrpf-Xaac5ncSyNcvq5Vkz5dfU/edit"
+    },
+    {
+      "nazov": "Microsoft Learn: What is C#",
+      "url": "https://learn.microsoft.com/en-us/dotnet/csharp/tour-of-csharp/"
+    }
+  ],
+  "zhrnutie": "Tento rok programujeme v **C#**: šprint 1 C# a Git, šprint 2 OOP, potom GameDev, JavaScript a Docker. C# je **kompilovaný** jazyk: kód sa najprv preloží na spustiteľný program, až potom beží. Píšeme ho v **IDE Rider**, ktoré spája editor, kompilátor a hľadanie chýb. Pred kódom si úlohu rozplánujeme v **pseudokóde**."
+}

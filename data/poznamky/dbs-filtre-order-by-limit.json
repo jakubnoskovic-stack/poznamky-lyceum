@@ -1,0 +1,258 @@
+{
+  "datum": "2026-09-21",
+  "id": "dbs-filtre-order-by-limit",
+  "otazky": [
+    {
+      "a": "SELECT, FROM, WHERE, ORDER BY, LIMIT.",
+      "q": "V akom poradí píšeš časti dotazu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Áno, obe hranice.",
+      "q": "Zahrnie BETWEEN 15 AND 30 aj cenu 30?",
+      "typ": "fakt"
+    },
+    {
+      "a": "_ jeden znak, % ľubovoľný počet znakov.",
+      "q": "Čo znamená `_` a `%` v LIKE?",
+      "typ": "fakt"
+    },
+    {
+      "a": "WHERE nazov LIKE '%tech%'",
+      "q": "Nájdi klientov, ktorých názov obsahuje 'tech'.",
+      "typ": "použi"
+    },
+    {
+      "a": "AND má prednosť, bez zátvoriek sa podmienka vyhodnotí inak.",
+      "q": "Prečo treba zátvorky pri kombinácii AND a OR?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Porovnanie s NULL nie je pravda.",
+      "q": "Prečo NOT IN nevráti riadky so stavom NULL?",
+      "typ": "prečo"
+    },
+    {
+      "a": "ORDER BY cena_eur DESC, id ASC LIMIT 5",
+      "q": "Vypíš 5 najdrahších hier, pri zhode podľa id.",
+      "typ": "použi"
+    },
+    {
+      "a": "Bez ORDER BY nie je poradie zaručené, LIMIT len oreže počet.",
+      "q": "Prečo nestačí na „3 najlacnejšie“ len LIMIT 3?",
+      "typ": "prečo"
+    },
+    {
+      "a": "krajina IN ('SK', 'CZ', 'PL')",
+      "q": "Prepíš krajina = 'SK' OR krajina = 'CZ' OR krajina = 'PL'.",
+      "typ": "použi"
+    },
+    {
+      "a": "ORDER BY datum DESC",
+      "q": "Ako zoradíš objednávky od najnovšej?",
+      "typ": "použi"
+    },
+    {
+      "a": "2.",
+      "q": "Filter nájde 2 riadky, dotaz má LIMIT 5. Koľko riadkov uvidíš?",
+      "typ": "použi"
+    },
+    {
+      "a": "Nie, každý stĺpec má vlastný smer (predvolene ASC).",
+      "q": "Platí DESC pri prvom stĺpci aj pre druhý?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "dbs",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT id, nazov, cena_eur\nFROM hry\nWHERE dostupna = true\nORDER BY cena_eur ASC, id ASC\nLIMIT 3;",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "FROM: z ktorej tabuľky.",
+            "WHERE: ktoré riadky ostanú.",
+            "ORDER BY: v akom poradí.",
+            "LIMIT: koľko najviac riadkov z toho zoradenia.",
+            "SELECT: ktoré stĺpce sa vypíšu."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Poradie častí dotazu je pevné"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT id, nazov\nFROM hry\nWHERE dostupna = true\n  AND (zaner = 'horor' OR zaner = 'strategia');",
+          "typ": "kod"
+        },
+        {
+          "text": "Bez zátvoriek by sa to čítalo ako `(dostupna AND horor) OR strategia`, takže by prešli aj nedostupné stratégie.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "AND má prednosť pred OR, preto zátvorky"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "WHERE cena_eur BETWEEN 15 AND 30\n-- to isté ako: cena_eur >= 15 AND cena_eur <= 30\n\nWHERE krajina IN ('SK', 'CZ')\n-- to isté ako: krajina = 'SK' OR krajina = 'CZ'\n\nWHERE stav NOT IN ('zrusena', 'vratena')",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "BETWEEN **zahŕňa obe hranice**. Najprv dolná, potom horná.",
+            "NOT IN neprepustí riadky s NULL. Ak ich chceš, pridaj `OR stav IS NULL`.",
+            "Do zoznamu NOT IN nikdy nevkladaj NULL."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "BETWEEN a IN skracujú podmienky"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Vzor",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "`'S%'`",
+              "začína na S"
+            ],
+            [
+              "`'%a'`",
+              "končí na a"
+            ],
+            [
+              "`'%ar%'`",
+              "obsahuje ar"
+            ],
+            [
+              "`'_i%'`",
+              "na druhom mieste je i"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "`%` = ľubovoľný počet znakov (aj 0).",
+            "`_` = presne jeden znak."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "SELECT id, nazov\nFROM klienti\nWHERE nazov LIKE 'Studio%';",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "`LIKE 'Studio'` bez `%` neznamená „začína na“, ale presne „Studio“.",
+            "PostgreSQL rozlišuje veľké a malé písmená, Mímir (SQLite) sa môže správať inak."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "LIKE hľadá text podľa vzoru"
+    },
+    {
+      "bloky": [
+        {
+          "text": "`zlava_percent = 0` → zľavu poznáme a je nulová. `zlava_percent IS NULL` → zľavu nepoznáme. Sú to dve rôzne situácie.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "NULL vs. 0"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "ORDER BY cena_eur ASC   -- od najlacnejšej (ASC je predvolené)\nORDER BY cena_eur DESC  -- od najdrahšej\nORDER BY cena_eur DESC, id ASC",
+          "typ": "kod"
+        },
+        {
+          "text": "Pri viacerých stĺpcoch rozhoduje najprv prvý. Druhý sa použije, len keď je zhoda. Dátumy: ASC od starších, DESC od novších.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Každý stĺpec má vlastný smer. `DESC` pri cene neplatí automaticky aj pre id.",
+            "Bez ORDER BY nie je poradie zaručené, aj keď raz vyšlo pekne podľa id."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "ORDER BY: ASC vzostupne, DESC zostupne"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "id",
+            "nazov",
+            "cena_eur"
+          ],
+          "riadky": [
+            [
+              "6",
+              "Island Builder",
+              "0"
+            ],
+            [
+              "16",
+              "Ocean Rescue",
+              "0"
+            ],
+            [
+              "10",
+              "River Quest",
+              "10"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Výsledok dotazu vyššie: dostupné hry, zoradené podľa ceny a pri zhode podľa id, prvé tri. Ak filter nájde len 2 riadky, LIMIT 3 ich nedoplní.",
+          "typ": "text"
+        },
+        {
+          "text": "Samotné LIMIT 3 znamená len „najviac tri“. Význam „tri najlacnejšie“ vznikne až spolu so správnym ORDER BY.",
+          "typ": "preco"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "SELECT id, nazov, hodnotenie\nFROM hry\nWHERE hodnotenie IS NOT NULL\nORDER BY hodnotenie DESC, id ASC\nLIMIT 2;",
+          "typ": "kod"
+        }
+      ],
+      "nadpis": "LIMIT = najviac N riadkov"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Filtre (BETWEEN, IN, LIKE, NULL), ORDER BY a LIMIT",
+  "tyzden": "Week 3",
+  "tyzdenNum": 3,
+  "vytvorene": "2026-12-13T17:01:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Poznámky Week 3 – ORDER BY LIMIT (repozitár predmetu)",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Week%203%20-%20ORDER%20BY%20LIMIT/Pozn%C3%A1mky%20Week%20-%203.md"
+    }
+  ],
+  "zhrnutie": "Celý čítací dotaz má poradie **SELECT → FROM → WHERE → ORDER BY → LIMIT**. WHERE vie okrem porovnaní aj **BETWEEN** (rozsah vrátane hraníc), **IN** (zoznam), **LIKE** (vzor textu) a **IS NULL**. **ORDER BY** zoradí výsledok, **LIMIT** obmedzí počet riadkov. Bez ORDER BY poradie nie je zaručené."
+}

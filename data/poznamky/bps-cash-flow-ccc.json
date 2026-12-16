@@ -1,0 +1,296 @@
+{
+  "datum": "2026-10-13",
+  "id": "bps-cash-flow-ccc",
+  "otazky": [
+    {
+      "a": "Pohyb peňazí do a z firmy za obdobie (príjmy − výdavky).",
+      "q": "Čo je cash flow?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Prevádzkový, investičný, finančný.",
+      "q": "Aké 3 druhy cash flow poznáme?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Finančný tok.",
+      "q": "Kam patrí výplata dividend?",
+      "typ": "použi"
+    },
+    {
+      "a": "Investičný tok.",
+      "q": "Kam patrí nákup nového stroja?",
+      "typ": "použi"
+    },
+    {
+      "a": "Znížili zisk, ale neodišli pri nich peniaze.",
+      "q": "Prečo sa odpisy pripočítavajú k zisku?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Predaj na faktúru dá zisk hneď, ale peniaze prídu až neskoršie.",
+      "q": "Prečo zisk ≠ peniaze?",
+      "typ": "prečo"
+    },
+    {
+      "a": "CCC = DIO + DSO − DPO.",
+      "q": "Napíš vzorec CCC.",
+      "typ": "fakt"
+    },
+    {
+      "a": "35 dní.",
+      "q": "DIO 30, DSO 20, DPO 15. Aký je CCC?",
+      "typ": "použi"
+    },
+    {
+      "a": "Platby kartou/online, zálohy namiesto dobierky.",
+      "q": "Ako znížiš DSO?",
+      "typ": "použi"
+    },
+    {
+      "a": "Hotovosť ostane dlhšie vo firme.",
+      "q": "Prečo je dlhšie DPO pre firmu výhodné?",
+      "typ": "prečo"
+    },
+    {
+      "a": "2 500 €.",
+      "q": "Počiatočný stav 2 000 €, CF prev. +1 000, inv. −3 000, fin. +2 500. Konečný stav?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "bps",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Výkaz",
+            "Otázka"
+          ],
+          "riadky": [
+            [
+              "Výkaz ziskov a strát",
+              "Zarobili sme za obdobie?"
+            ],
+            [
+              "Súvaha",
+              "Čo máme a odkiaľ to je (k dňu)?"
+            ],
+            [
+              "Cash flow",
+              "Koľko peňazí naozaj prišlo a odišlo?"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Zisk nie je to isté ako peniaze. Predáš na faktúru so splatnosťou 30 dní: zisk máš hneď, ale peniaze až o mesiac. Preto firma môže byť zisková a nemať na výplaty.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Tri výkazy, tri otázky"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Druh",
+            "Čo zahŕňa",
+            "Príklady"
+          ],
+          "riadky": [
+            [
+              "Prevádzkový",
+              "bežná obchodná činnosť",
+              "tržby, mzdy, nákup zásob, čistý zisk, odpisy, úprava pohľadávok"
+            ],
+            [
+              "Investičný",
+              "dlhodobý majetok",
+              "nákup/predaj stroja, nehnuteľnosti, cenných papierov"
+            ],
+            [
+              "Finančný",
+              "financovanie firmy",
+              "prijatý úver, splátky, dividendy, spätný nákup akcií"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Odpisy sa v cash flow **pripočítavajú** k zisku: znížili zisk, ale žiadne peniaze neodišli.",
+            "Nákup akcií iných firiem je investičný tok, ale spätný nákup vlastných akcií je finančný."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Tri druhy peňažných tokov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Položka",
+            "€"
+          ],
+          "riadky": [
+            [
+              "Čistý zisk",
+              "50 000"
+            ],
+            [
+              "+ Odpisy a amortizácia",
+              "10 000"
+            ],
+            [
+              "Zmeny v pracovnom kapitáli",
+              "−5 000"
+            ],
+            [
+              "**CF prevádzkový**",
+              "**55 000**"
+            ],
+            [
+              "Nákup dlhodobého majetku",
+              "−20 000"
+            ],
+            [
+              "Predaj dlhodobého majetku",
+              "5 000"
+            ],
+            [
+              "**CF investičný**",
+              "**−15 000**"
+            ],
+            [
+              "Prijaté úvery",
+              "30 000"
+            ],
+            [
+              "Splácanie úverov",
+              "−10 000"
+            ],
+            [
+              "Vyplatené dividendy",
+              "−5 000"
+            ],
+            [
+              "**CF finančný**",
+              "**15 000**"
+            ],
+            [
+              "**CF za obdobie**",
+              "**55 000**"
+            ],
+            [
+              "Začiatočný stav hotovosti",
+              "10 000"
+            ],
+            [
+              "**Konečný stav hotovosti**",
+              "**65 000**"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Šablóna cash flow"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Druh",
+            "Pohyby",
+            "CF"
+          ],
+          "riadky": [
+            [
+              "Prevádzkový",
+              "predaj +8 000, materiál −4 000, výplaty −2 000",
+              "+2 000"
+            ],
+            [
+              "Investičný",
+              "stroj −3 000, predaj PC +500",
+              "−2 500"
+            ],
+            [
+              "Finančný",
+              "úver +4 000, splátka −1 000",
+              "+3 000"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "CF spolu +2 500 €. Konečný stav = počiatočný 5 000 + 2 500 = **7 500 €**.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Príklad: malá firma za mesiac"
+    },
+    {
+      "bloky": [
+        {
+          "text": "CCC = DIO + DSO − DPO",
+          "typ": "vzorec"
+        },
+        {
+          "hlavicka": [
+            "Skratka",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "DIO",
+              "koľko dní leží tovar na sklade"
+            ],
+            [
+              "DSO",
+              "za koľko dní nám zaplatia zákazníci"
+            ],
+            [
+              "DPO",
+              "za koľko dní platíme dodávateľom"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "E-shop s elektronikou: DIO 40, DSO 14 (dobierka), DPO 7 → CCC = 40 + 14 − 7 = **47 dní**. Firma platí dodávateľovi skôr, než dostane peniaze, a hotovosť je skoro 1,5 mesiaca zmrazená.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "Znížiť DSO: platby kartou online, QR kódy, zálohy namiesto dobierky.",
+            "Predĺžiť DPO: vyjednať dlhšiu splatnosť faktúr (14–21 dní).",
+            "Znížiť DIO: menšie a častejšie objednávky, predobjednávky, konsignačný sklad."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Práve to bol problém Dedoles: peniaze viazli v zásobách (vysoké DIO) a firma nemala na krátkodobé záväzky.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "CCC: koľko dní sú peniaze zviazané"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Cash flow (peňažný tok) a cyklus konverzie hotovosti (CCC)",
+  "tyzden": "Week 6",
+  "tyzdenNum": 6,
+  "vytvorene": "2026-12-13T18:15:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "04_Cashflow_MS (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1B-53peyxWfrN7oBjBZaSogmS3u8FqHbahyr-scslz-4/edit"
+    }
+  ],
+  "zhrnutie": "**Cash flow** je pohyb peňazí do firmy a z firmy za obdobie, teda rozdiel medzi peňažnými príjmami a výdavkami. Delí sa na **prevádzkový, investičný a finančný**. **CCC** (cyklus konverzie hotovosti) hovorí, koľko dní sú peniaze zviazané v zásobách a pohľadávkach: CCC = DIO + DSO − DPO. Čím kratší, tým lepšie pre hotovosť."
+}

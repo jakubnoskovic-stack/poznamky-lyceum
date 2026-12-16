@@ -1,0 +1,290 @@
+{
+  "datum": "2026-09-28",
+  "id": "dbs-datove-typy-a-constraints",
+  "otazky": [
+    {
+      "a": "Stĺpec nesmie byť prázdny (NULL).",
+      "q": "Čo robí NOT NULL?",
+      "typ": "fakt"
+    },
+    {
+      "a": "VARCHAR najviac 3 znaky, CHAR presne 3.",
+      "q": "Aký je rozdiel medzi VARCHAR(3) a CHAR(3)?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Keď stĺpec v INSERTe vynecháš.",
+      "q": "Kedy sa použije DEFAULT?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nie, zapíše sa NULL (a pri NOT NULL to bude chyba).",
+      "q": "Použije sa DEFAULT, keď zadáš NULL?",
+      "typ": "prečo"
+    },
+    {
+      "a": "CHECK (cena > 0)",
+      "q": "Napíš pravidlo, aby cena bola kladná.",
+      "typ": "použi"
+    },
+    {
+      "a": "CHECK (datum_do >= datum_od)",
+      "q": "Napíš pravidlo, že koniec rezervácie nesmie byť pred začiatkom.",
+      "typ": "použi"
+    },
+    {
+      "a": "UNIQUE.",
+      "q": "Ktoré pravidlo zabráni dvom rovnakým e-mailom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "TIME a TIMESTAMP.",
+      "q": "Aký typ zvolíš pre čas začiatku lekcie a aký pre čas vytvorenia rezervácie?",
+      "typ": "použi"
+    },
+    {
+      "a": "Taký dátum neexistuje, typ DATE ho nepovolí.",
+      "q": "Prečo PostgreSQL odmietne '2026-02-30'?",
+      "typ": "prečo"
+    },
+    {
+      "a": "5 nie, 6 áno.",
+      "q": "CHECK (kapacita > 5). Prejde 5? Prejde 6?",
+      "typ": "použi"
+    },
+    {
+      "a": "Platia pre každého, kto dáta vkladá; chybný riadok sa nedostane dnu.",
+      "q": "Prečo sú pravidlá lepšie v databáze než len v aplikácii?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Číslo sa pri pokuse miné, aj keď riadok neprejde. Nie je to chyba.",
+      "q": "Prečo sú po chybných INSERToch medzery v id?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "dbs",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Typ",
+            "Čo ukladá",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "`VARCHAR(40)`",
+              "text najviac 40 znakov",
+              "'Ada'"
+            ],
+            [
+              "`CHAR(3)`",
+              "text presne 3 znaky",
+              "'JOG'"
+            ],
+            [
+              "`SMALLINT`",
+              "malé celé číslo (do 32 767)",
+              "12"
+            ],
+            [
+              "`NUMERIC(8,2)`",
+              "presné desatinné číslo",
+              "7.90"
+            ],
+            [
+              "`DATE`",
+              "dátum RRRR-MM-DD",
+              "'2008-05-12'"
+            ],
+            [
+              "`TIME`",
+              "čas HH:MM:SS",
+              "'08:30:00'"
+            ],
+            [
+              "`TIMESTAMP`",
+              "dátum aj čas",
+              "CURRENT_TIMESTAMP"
+            ],
+            [
+              "`BOOLEAN`",
+              "pravda/nepravda",
+              "TRUE"
+            ],
+            [
+              "`TEXT`",
+              "text bez limitu",
+              "'Nova'"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Typ je prvá kontrola: PostgreSQL odmietne dátum '2026-02-30' (neexistuje) aj meno s 41 znakmi vo `VARCHAR(40)`.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Nové dátové typy"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Stĺpec musí mať hodnotu.",
+          "jednoducho": "Prázdne (NULL) neprejde.",
+          "nazov": "NOT NULL",
+          "typ": "pojem"
+        },
+        {
+          "definicia": "Hodnota sa v stĺpci nesmie opakovať.",
+          "jednoducho": "Dvaja členovia nemôžu mať rovnaký e-mail.",
+          "nazov": "UNIQUE",
+          "typ": "pojem"
+        },
+        {
+          "definicia": "Podmienka, ktorá musí platiť pre každý riadok.",
+          "jednoducho": "Napr. cena musí byť väčšia ako 0.",
+          "nazov": "CHECK",
+          "typ": "pojem"
+        },
+        {
+          "definicia": "Hodnota, ktorú databáza doplní, keď stĺpec v INSERTe vynecháš.",
+          "jednoducho": "Nezadáš `aktivny` → bude TRUE.",
+          "nazov": "DEFAULT",
+          "typ": "pojem"
+        },
+        {
+          "definicia": "Stĺpec, ktorý jednoznačne určí riadok (NOT NULL + UNIQUE).",
+          "jednoducho": "Každý riadok má svoje id.",
+          "nazov": "PRIMARY KEY",
+          "typ": "pojem",
+          "zWebu": true
+        }
+      ],
+      "nadpis": "Constraints = pravidlá, ktoré stráži databáza"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "CREATE TABLE clenovia (\n    id INTEGER PRIMARY KEY,\n    meno VARCHAR(40) NOT NULL\n        CHECK (length(meno) BETWEEN 1 AND 40),\n    email VARCHAR(80) NOT NULL UNIQUE,\n    narodenie DATE NOT NULL,\n    aktivny BOOLEAN NOT NULL DEFAULT TRUE\n);",
+          "typ": "kod"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "CREATE TABLE rezervacie (\n    id INTEGER PRIMARY KEY,\n    kontakt VARCHAR(80) NOT NULL,\n    vytvorene TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP,\n    datum_od DATE NOT NULL,\n    datum_do DATE NOT NULL,\n    CHECK (datum_do >= datum_od)\n);",
+          "typ": "kod"
+        },
+        {
+          "text": "Posledný CHECK je **tabuľkové pravidlo**: porovnáva dva stĺpce, preto je napísané samostatne na konci.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Príklad: tabuľka členov športového klubu"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "-- aktivny vynechaný → DEFAULT TRUE\nINSERT INTO clenovia (meno, email, narodenie)\nVALUES ('Ada', 'ada@example.test', '2008-05-12');\n\n-- aktivny zadaný\nINSERT INTO clenovia (meno, email, narodenie, aktivny)\nVALUES ('Boris', 'boris@example.test', '2007-11-03', FALSE);",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Keď napíšeš `aktivny = NULL` explicitne, DEFAULT sa **nepoužije** a NOT NULL hodí chybu.",
+            "Ak majú riadky iné vynechané stĺpce, použi dva samostatné INSERTy.",
+            "Po neúspešných pokusoch môžu byť v id medzery. Nie je to chyba."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "„Vynechať“ nie je to isté ako NULL"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pokus",
+            "Výsledok"
+          ],
+          "riadky": [
+            [
+              "meno NULL",
+              "chyba NOT NULL"
+            ],
+            [
+              "meno prázdny text ''",
+              "chyba CHECK (dĺžka 1–40)"
+            ],
+            [
+              "druhý rovnaký e-mail",
+              "chyba UNIQUE"
+            ],
+            [
+              "cena_den 0 alebo -1",
+              "chyba CHECK (cena_den > 0)"
+            ],
+            [
+              "kusov -1",
+              "chyba CHECK (kusov >= 0)"
+            ],
+            [
+              "kapacita 5 pri CHECK (kapacita > 5)",
+              "chyba CHECK, 6 prejde"
+            ],
+            [
+              "datum_do pred datum_od",
+              "chyba CHECK, rovnaký dátum prejde"
+            ],
+            [
+              "narodenie '2026-02-30'",
+              "chyba typu DATE"
+            ],
+            [
+              "meno so 41 znakmi",
+              "chyba limitu VARCHAR(40)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Pravidlá v databáze chránia dáta bez ohľadu na to, kto alebo aká aplikácia ich vkladá. Chybný riadok sa tam vôbec nedostane.",
+          "typ": "preco"
+        },
+        {
+          "body": [
+            "SQLite (Mímir) typy DATE, NUMERIC(8,2) ani SMALLINT nekontroluje tak prísne ako PostgreSQL. Preto v cvičeniach dopĺňame CHECKy na dĺžku.",
+            "V Mímire píš typy presne podľa zadania (`INTEGER`, nie `INT`)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Ktoré pravidlo odmietne akú hodnotu"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Dátové typy a constraints (NOT NULL, UNIQUE, CHECK, DEFAULT)",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T17:04:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "Cvičenie S01-W04-L03 Dátové typy a constraints (repozitár predmetu)",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Week%204%20-%20Constraints%2C%20data%20types/02%20Exercises/S01-W04-L03-datatypes-a-constraints.md"
+    },
+    {
+      "nazov": "Prezentácia S01-W04-L02 Datatypes a constraints",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Presentations/S01-W04-L02-datatypes-a-constraints.pdf"
+    },
+    {
+      "nazov": "PostgreSQL dokumentácia: Constraints",
+      "url": "https://www.postgresql.org/docs/current/ddl-constraints.html"
+    }
+  ],
+  "zhrnutie": "Dátový typ určí, **aký druh hodnoty** sa do stĺpca zmestí (dátum, čas, text, číslo). **Constraints** sú pravidlá, ktoré databáza stráži pri každom INSERTe: `NOT NULL`, `UNIQUE`, `CHECK` a predvolená hodnota `DEFAULT`. Keď hodnota pravidlo poruší, databáza riadok **odmietne** a tabuľka sa nezmení."
+}

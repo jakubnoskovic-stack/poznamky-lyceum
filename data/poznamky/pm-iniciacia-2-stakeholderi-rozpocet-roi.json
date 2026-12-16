@@ -1,0 +1,237 @@
+{
+  "datum": "2026-09-29",
+  "id": "pm-iniciacia-2-stakeholderi-rozpocet-roi",
+  "otazky": [
+    {
+      "a": "Riaď zblízka, udrž spokojných, informuj, sleduj.",
+      "q": "Aké sú 4 stratégie v mriežke vplyv × záujem?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Udrž spokojných.",
+      "q": "Riaditeľ má vysoký vplyv, ale nízky záujem. Stratégia?",
+      "typ": "použi"
+    },
+    {
+      "a": "Môžu projekt blokovať alebo mu odporovať.",
+      "q": "Prečo sú nepodchytení stakeholderi riziko č. 1?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Chrániš sa (napr. pevný harmonogram a rezerva).",
+      "q": "Čo spravíš pri kombinácii slabá stránka + hrozba?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Približne 10 %.",
+      "q": "Akú rezervu pridávame do rozpočtu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "25 %.",
+      "q": "Projekt stojí 4 000 €, prinesie 5 000 €. Aké je ROI?",
+      "typ": "použi"
+    },
+    {
+      "a": "12 mesiacov.",
+      "q": "Investícia 1 200 €, zisk 100 € mesačne. Aký je payback?",
+      "typ": "použi"
+    },
+    {
+      "a": "OPEX.",
+      "q": "Je mesačné predplatné softvéru CAPEX alebo OPEX?",
+      "typ": "použi"
+    },
+    {
+      "a": "Spoločenská hodnota: zážitok, komunita, skúsenosť, reputácia.",
+      "q": "Ako hodnotíme projekt, ktorý nie je o zisku?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Jednostranový zámer, ktorý zhrnie iniciáciu a je mandátom pre PM.",
+      "q": "Čo je charta projektu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Určuje, o čom PM rozhoduje sám a čo eskaluje sponzorovi.",
+      "q": "Prečo je v charte dôležitý riadok o právomociach PM?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Prečo, aký prínos, čo ak to neurobíme, aké riziká.",
+      "q": "Na aké 4 otázky odpovedá business case?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "pm",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Interní** (tím, vedenie) vs. **externí** (dodávatelia, rodičia, verejnosť).",
+            "Podporovatelia, neutrálni, kritici: s každým komunikuj inak.",
+            "Nepodchytení stakeholderi sú **riziko č. 1** (odpor, blokovanie)."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Nízky záujem",
+            "Vysoký záujem"
+          ],
+          "riadky": [
+            [
+              "Vysoký vplyv",
+              "**UDRŽ SPOKOJNÝCH** – informuj, neotravuj detailmi",
+              "**RIAĎ ZBLÍZKA** – zapájaj, pravidelne komunikuj"
+            ],
+            [
+              "Nízky vplyv",
+              "**SLEDUJ** – minimum úsilia",
+              "**INFORMUJ** – drž v obraze, využi ako podporu"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Mesto stavia skatepark: mestské zastupiteľstvo (vysoký vplyv aj záujem → riadiť zblízka), skateri (nízky vplyv, vysoký záujem → informovať, využiť ako podporu), susedia zo sídliska (často kritici → vysvetliť, ako vyriešime hluk).",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Stakeholderi do hĺbky"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Kombinácia",
+            "Akcia",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "Silná stránka + príležitosť",
+              "VYUŽI ju",
+              "šikovný tím + ponúka sa sponzor → oslovíme ho"
+            ],
+            [
+              "Slabá stránka + hrozba",
+              "CHRÁŇ sa",
+              "málo času + skúškové → pevný harmonogram a rezerva"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Z každého okna vytiahni aspoň 1 akciu. Každá akcia = **kto** ju spraví a **dokedy**.",
+          "typ": "text"
+        },
+        {
+          "text": "SWOT, ktorý len visi na stene, nič nezmení. Hodnotu má až vtedy, keď z neho vzniknú konkrétne kroky.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Zo SWOT do akcií"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Rozpočet = zoznam všetkých nákladov + rezerva (~10 %).",
+            "Skupiny: materiál, ľudia/služby, propagácia, ostatné.",
+            "Festival: ozvučenie, výzdoba, ceny, tlač plagátov, občerstvenie."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Lepšie mierne nadhodnotiť, než minúť viac, než máme."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Rozpočet: všetky náklady + rezerva"
+    },
+    {
+      "bloky": [
+        {
+          "text": "ROI = (výnosy − náklady) ÷ náklady × 100 %",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Kampaň za 2 000 € prinesie 3 000 € → zisk 1 000 € → ROI = 1 000 / 2 000 × 100 = **50 %**. Stroj za 100 000 € so ziskom 50 000 € ročne → ROI 50 % za rok.",
+          "typ": "priklad"
+        },
+        {
+          "text": "Čím vyššie ROI, tým rýchlejšie sa projekt zaplatí. Keď projekt nie je o zisku (ples), počítame **spoločenskú hodnotu**: zážitok, komunita, skúsenosť, reputácia.",
+          "typ": "text"
+        },
+        {
+          "definicia": "Za ako dlho sa investícia vráti.",
+          "jednoducho": "Kávovar 2 000 €, zisk 250 €/mesiac → 2 000 / 250 = 8 mesiacov.",
+          "nazov": "Payback",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "",
+            "CAPEX",
+            "OPEX"
+          ],
+          "riadky": [
+            [
+              "Čo",
+              "investícia, jednorazová kúpa",
+              "prevádzka, pravidelné náklady"
+            ],
+            [
+              "Príklad",
+              "notebook, 3D tlačiareň, kávovar",
+              "cloud server mesačne, nájom, energie, mzdy"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "ROI: opláca sa to?"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Business case odpovedá na 4 otázky: **prečo** to robíme, aký **prínos**, čo sa stane, ak to **neurobíme**, aké **riziká** hrozia."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "definicia": "Jednostranový „rodný list“ projektu, ktorý zhrnie celú iniciáciu.",
+          "jednoducho": "Názov, prečo, SMART cieľ, rozsah (čo áno/nie), stakeholderi, rozpočet, riziká, míľniky, PM a jeho právomoci, GO/NO-GO.",
+          "nazov": "Projektový zámer (charta)",
+          "typ": "pojem"
+        },
+        {
+          "text": "Charta je **mandát**: sponzor (napr. riaditeľ) ňou projekt zakladá a dáva PM právo konať. Najcennejší riadok sú právomoci PM: o čom rozhoduje sám a čo eskaluje. Podpisom sa z nápadu stáva záväzok.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Business case a projektový zámer (charta)"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Iniciácia 2: stratégie pre stakeholderov, SWOT do akcií, rozpočet a ROI",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T17:54:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "S1W4_iniciacia2 (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/14DPtRp4DGeWpYersmkizUARkP7GVkVsOSd83ES3IHys/edit"
+    }
+  ],
+  "zhrnutie": "Druhá časť iniciácie ide od analýzy k rozhodnutiu. Stakeholderov rozdelíme do mriežky **vplyv × záujem** a ku každému rohu priradíme stratégiu. Zo **SWOT** spravíme konkrétne akcie. Spočítame **rozpočet** (s rezervou ~10 %) a **ROI**, teda či sa projekt opláca. Všetko zhrnieme do **projektového zámeru (charty)** a rozhodneme GO / NO-GO."
+}

@@ -1,0 +1,212 @@
+{
+  "datum": "2026-10-22",
+  "id": "glost-appeasement-izolacionizmus",
+  "otazky": [
+    {
+      "a": "1920, Woodrow Wilson.",
+      "q": "Kedy vznikla Spoločnosť národov a kto ju navrhol?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Chýbali USA, odišli Nemecko, Japonsko, Taliansko a nemala silu agresora zastaviť.",
+      "q": "Prečo Spoločnosť národov zlyhala?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Porýnie 1936, Anschluss 3/1938, Mníchov 9/1938, pakt 8/1939.",
+      "q": "Zoraď: Anschluss, Porýnie, Mníchov, pakt Molotov–Ribbentrop.",
+      "typ": "použi"
+    },
+    {
+      "a": "Politika ústupkov diktatúrom v snahe zachrániť mier.",
+      "q": "Čo je appeasement?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nemecko, Taliansko, Británia, Francúzsko; chýbalo Československo.",
+      "q": "Kto rozhodol o Mníchovskej dohode a kto chýbal?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Za: strach z opakovania WW1. Proti: ústupky posilnili Hitlera.",
+      "q": "Uveď argument za appeasement a proti nemu.",
+      "typ": "prečo"
+    },
+    {
+      "a": "Politika USA vyhýbať sa zahraničným záväzkom a konfliktom.",
+      "q": "Čo je izolacionizmus?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Cash and carry: platí sa hotovosťou. Lend-lease: zbrane sa požičiavajú a prenajímajú.",
+      "q": "Aký je rozdiel medzi cash and carry a lend-lease?",
+      "typ": "fakt"
+    },
+    {
+      "a": "1. 9. 1939 útokom Nemecka na Poľsko.",
+      "q": "Kedy začala 2. svetová vojna?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nemecko sa nemuselo báť vojny so ZSSR a rozdelili si Poľsko.",
+      "q": "Prečo pakt Molotov–Ribbentrop umožnil vojnu?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nápad Woodrowa Wilsona (január 1918), vznik **1920**.",
+            "Cieľ: spolupráca, mierové riešenie konfliktov, zabrániť ďalšej svetovej vojne.",
+            "USA do nej nevstúpili. Odchod: 1933 Nemecko a Japonsko, 1937 Taliansko."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Bez armády a bez najsilnejších štátov nemala ako agresora zastaviť. Historik A. J. P. Taylor písal, že v roku 1935 sa z mocného orgánu stala zbytočnosť a Hitler sa prizeral.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Spoločnosť národov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Rok",
+            "Udalosť",
+            "Hitlerov argument"
+          ],
+          "riadky": [
+            [
+              "1933–1935",
+              "tajné a potom otvorené zbrojenie, branná povinnosť (zo 100 na 500 tis.), Luftwaffe",
+              "zrušiť Versailles"
+            ],
+            [
+              "1936",
+              "remilitarizácia Porýnia",
+              "zrušiť Versailles"
+            ],
+            [
+              "marec 1938",
+              "Anschluss Rakúska",
+              "zjednotiť všetkých Nemcov"
+            ],
+            [
+              "september 1938",
+              "Mníchovská dohoda: Sudety Nemecku",
+              "zjednotiť všetkých Nemcov"
+            ],
+            [
+              "15. 3. 1939",
+              "Protektorát Čechy a Morava",
+              "–"
+            ],
+            [
+              "august 1939",
+              "pakt Molotov–Ribbentrop",
+              "životný priestor (pôda pre ľud)"
+            ],
+            [
+              "1. 9. 1939",
+              "útok na Poľsko = začiatok 2. svetovej vojny",
+              "–"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Mníchov (29.–30. 9. 1938) rozhodli Nemecko, Taliansko, Británia a Francúzsko **bez Československa**.",
+            "17. 9. 1939 napadol Poľsko aj Sovietsky zväz (podľa paktu)."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Hitlerova zahraničná politika krok za krokom"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Politika ústupkov diktatúrom v snahe zachrániť mier.",
+          "jednoducho": "Dáme mu, čo chce, a dúfame, že mu to bude stačiť. Hlavný predstaviteľ: britský premér Neville Chamberlain.",
+          "nazov": "Appeasement",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Neville Chamberlain",
+            "Winston Churchill"
+          ],
+          "riadky": [
+            [
+              "Postoj",
+              "vyhnúť sa vojne všetkými prostriedkami",
+              "Európa čelí plánu agresie, treba konať, kým je čas"
+            ],
+            [
+              "Po Mníchove",
+              "„priniesol som mier“",
+              "Československo bude pohltené v priebehu mesiacov"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Pre appeasement: spomienka na hrôzy WW1, nepripravená armáda, názor, že Versailles bolo príliš tvrdé. Proti: každý ústupok Hitlera posilnil a presvedčil ho, že Západ nezakročí.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Appeasement: Chamberlain vs. Churchill"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "USA sa sústredili na seba a vyhýbali sa záväzkom.",
+            "Nevstúpili do Spoločnosti národov.",
+            "**Neutrality Acts**: nemiešať sa do európskych konfliktov.",
+            "**Cash and carry**: krajiny vo vojne môžu kupovať len za hotovosť a odvážajú si to samy.",
+            "Neskôr **lend-lease**: požičanie a prenájom zbraní spojencom."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Izolacionizmus USA"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Po útoku na Poľsko „podivná vojna“ (Sitzkrieg): na západe sa takmer nebojuje.",
+            "Sovietsky zväz napadá Fínsko.",
+            "10. 5. 1940 Blitzkrieg na Benelux a Francúzsko; Churchill sa stáva premérom.",
+            "Bitka o Britániu: Británia bojuje asi rok sama."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Prvé roky vojny"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Spoločnosť národov, appeasement, izolacionizmus a začiatok 2. svetovej vojny",
+  "tyzden": "Week 7",
+  "tyzdenNum": 7,
+  "vytvorene": "2026-12-13T18:50:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "2.6 Appeasement a Izolacionizmus (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/19qv0wi6KatP8mXoqtsEvx5A1B11z68-5GqadTRIBdAU/edit"
+    }
+  ],
+  "zhrnutie": "**Spoločnosť národov** (1920) mala brániť vojnám, ale bez USA a po odchode Nemecka, Japonska a Talianska zlyhala. Hitler krok po kroku porušoval Versailles: zbrojenie, Porýnie, Anschluss, Sudety. Británia a Francúzsko odpovedali **appeasementom** (politikou ústupkov), USA **izolacionizmom**. Vrcholom bola **Mníchovská dohoda 1938**, po nej Protektorát, pakt Molotov–Ribbentrop a **1. 9. 1939 útok na Poľsko**."
+}

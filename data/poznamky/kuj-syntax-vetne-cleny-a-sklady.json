@@ -1,0 +1,317 @@
+{
+  "datum": "2026-10-04",
+  "id": "kuj-syntax-vetne-cleny-a-sklady",
+  "otazky": [
+    {
+      "a": "Každé plnovýznamové slovo vo vete (predložka sa počíta so slovom).",
+      "q": "Čo je vetný člen?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Podmet a prísudok.",
+      "q": "Ktoré vetné členy sú hlavné?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nevyjadrený (oni).",
+      "q": "Urči podmet: Čítajú knihy.",
+      "typ": "použi"
+    },
+    {
+      "a": "Slovesno-menný.",
+      "q": "Aký prísudok je vo vete Učiteľ bol spravodlivý?",
+      "typ": "použi"
+    },
+    {
+      "a": "Slovesný (byť = nachádzať sa).",
+      "q": "Aký prísudok je vo vete Mama je doma?",
+      "typ": "použi"
+    },
+    {
+      "a": "Priamy (4. pád bez predložky).",
+      "q": "Je „knihu“ vo vete Čítam knihu priamy alebo nepriamy predmet?",
+      "typ": "použi"
+    },
+    {
+      "a": "Zhodný sa mení s podstatným menom, nezhodný nie.",
+      "q": "Ako rozlíšiš zhodný a nezhodný prívlastok?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Závisí, ku ktorému slovu patrí: k podstatnému menu = prívlastok, k slovesu = PU.",
+      "q": "Prečo je „pri rieke“ raz prívlastok a raz príslovkové určenie?",
+      "typ": "prečo"
+    },
+    {
+      "a": "1 prisudzovací (chlapec číta) a 2 určovacie (malý chlapec, číta knihu).",
+      "q": "Koľko a akých skladov má veta Malý chlapec číta knihu?",
+      "typ": "použi"
+    },
+    {
+      "a": "Priraďovací.",
+      "q": "Aký sklad je mama a otec?",
+      "typ": "fakt"
+    },
+    {
+      "a": "brat",
+      "q": "Urči podmet: Knihu mi požičal brat.",
+      "typ": "použi"
+    },
+    {
+      "a": "Príslovkové určenie príčiny.",
+      "q": "Urči druh PU: Neprišiel pre chorobu.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "kuj",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Vetný člen",
+            "Pýtam sa",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "Podmet (hlavný)",
+              "kto? čo?",
+              "**Mama** varí obed."
+            ],
+            [
+              "Prísudok (hlavný)",
+              "čo robí? čo sa s ním deje? aký je?",
+              "Mama **varí** obed."
+            ],
+            [
+              "Predmet (rozvíjací)",
+              "koho? čo? komu? o kom? s kým?",
+              "Mama varí **obed**."
+            ],
+            [
+              "Prívlastok (rozvíjací)",
+              "aký? ktorý? čí?",
+              "Mama varí **nedeľný** obed."
+            ],
+            [
+              "Príslovkové určenie (rozvíjací)",
+              "kde? kedy? ako? prečo?",
+              "Mama **dnes** varí obed **doma**."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Predložky a spojky nie sú vetné členy. **do triedy** = jeden vetný člen."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Prehľad vetných členov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Podmet",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "vyjadrený",
+              "Peter číta. / Ja čítam."
+            ],
+            [
+              "nevyjadrený (poznáme z tvaru slovesa)",
+              "Čítam. (ja) / Čítajú. (oni)"
+            ],
+            [
+              "viacnásobný",
+              "Mama a otec varia."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "hlavicka": [
+            "Prísudok",
+            "Z čoho sa skladá",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "slovesný",
+              "plnovýznamové sloveso",
+              "Žiak píše úlohu."
+            ],
+            [
+              "slovesný",
+              "neplnovýznamové sloveso + neurčitok",
+              "Musím napísať úlohu."
+            ],
+            [
+              "slovesný",
+              "neplnovýznamové sloveso + tvar odvodený od slovesa",
+              "Dieťa bolo vyľakané."
+            ],
+            [
+              "slovesno-menný",
+              "byť, stať sa, ostať + podstatné meno, prídavné meno, zámeno, číslovka",
+              "Stal som sa víťazom. / Učiteľ bol spravodlivý."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Nájdi sloveso.",
+            "Stačí samo? → slovesný prísudok.",
+            "Nestačí? Doplnené neurčitkom alebo tvarom zo slovesa → slovesný; menom → slovesno-menný."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "**byť** vo význame „nachádzať sa“ stačí samo: Mama je doma. → slovesný.",
+            "Prísudok je vždy **jeden** vetný člen, podčiarkni všetky jeho časti spolu.",
+            "Neplnovýznamové slovesá: byť, mať, ísť, môcť, chcieť, smieť, musieť, ostať, začať, končiť, prestať, stať sa."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Podmet a prísudok"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Druh",
+            "Ako ho spoznám",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "predmet priamy",
+              "4. pád bez predložky",
+              "Čítam knihu."
+            ],
+            [
+              "predmet nepriamy",
+              "ostatné pády a 4. pád s predložkou",
+              "Pomáham mame. / Myslím na teba."
+            ],
+            [
+              "prívlastok zhodný",
+              "mení sa spolu s podstatným menom",
+              "príjemný chlad → s príjemným chladom"
+            ],
+            [
+              "prívlastok nezhodný",
+              "nemení sa",
+              "kniha brata → s knihou brata"
+            ],
+            [
+              "PU miesta",
+              "kde? kam? odkiaľ?",
+              "Bývam v meste."
+            ],
+            [
+              "PU času",
+              "kedy? odkedy? dokedy?",
+              "Prídem zajtra."
+            ],
+            [
+              "PU spôsobu",
+              "ako?",
+              "Hovoril potichu."
+            ],
+            [
+              "PU príčiny",
+              "prečo?",
+              "Neprišiel pre chorobu."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Prívlastok patrí k **podstatnému menu**, príslovkové určenie k **slovesu**. dom pri rieke → aký dom? → prívlastok. Bývam pri rieke. → kde bývam? → PU miesta. Rovnaké slová, iná funkcia.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Predmet, prívlastok, príslovkové určenie"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Sklad",
+            "Čo spája",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "prisudzovací",
+              "podmet + prísudok",
+              "Pes spí."
+            ],
+            [
+              "určovací",
+              "nadradený + podradený člen",
+              "starý pes / spí pri peci / číta knihu"
+            ],
+            [
+              "priraďovací",
+              "rovnocenné členy (a, alebo, čiarka)",
+              "mama a otec / čítal a písal"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Starý pes spí pri peci. → pes spí (prisudzovací) + starý pes (určovací) + spí pri peci (určovací) = **1 prisudzovací a 2 určovacie** sklady.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Vetné sklady"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Nájdi prísudok.",
+            "Nájdi podmet: kto? čo? + prísudok. Ak chýba, je nevyjadrený.",
+            "Ostatné slová priraď podľa toho, ku ktorému slovu patria: od slovesa → predmet, PU; od podstatného mena → prívlastok.",
+            "Pýtaj sa, nehádaj podľa poradia: Knihu mi požičal brat. → kto požičal? → brat = podmet."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Teší sa na koncert (teší sa na čo?) → nepriamy predmet. Lístky na koncert (aké lístky?) → nezhodný prívlastok.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Postup pri rozbore vety"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Syntax: vetné členy a vetné sklady",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T19:20:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Syntax_manuál_vetné členy a sklady.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/156pCbaUK4LX9Rw-X6exaPO-TS_-VVSr7/view"
+    },
+    {
+      "nazov": "Syntax_vetné_členy_a_sklady.pptx (Classroom)",
+      "url": "https://drive.google.com/file/d/1yS3OauzHx6UhzQ1bOO2oWUj3XW0OXCVT/view"
+    }
+  ],
+  "zhrnutie": "**Syntax (skladba)** skúma, ako sa slová spájajú do viet. **Vetný člen** je každé plnovýznamové slovo; predložka sa počíta so slovom. Hlavné členy sú **podmet a prísudok**, rozvíjacie **predmet, prívlastok a príslovkové určenie**. Dvojica členov, ktoré k sebe patria, je **sklad**: prisudzovací, určovací alebo priraďovací. Pri rozbore sa vždy **pýtaj**, nehádaj podľa poradia slov."
+}

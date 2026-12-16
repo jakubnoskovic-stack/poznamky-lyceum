@@ -1,0 +1,181 @@
+{
+  "datum": "2026-10-14",
+  "id": "prog1-parametre-funkcii",
+  "otazky": [
+    {
+      "a": "Bez parametrov s návratovou hodnotou, void s parametrom, viac parametrov s návratovou hodnotou.",
+      "q": "Aké tri typy funkcií sme preberali?",
+      "typ": "fakt"
+    },
+    {
+      "a": "1 až 6.",
+      "q": "Aké čísla dáva nahoda.Next(1, 7)?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Je void, len vykoná akciu.",
+      "q": "Prečo VypisChybu nemá return?",
+      "typ": "prečo"
+    },
+    {
+      "a": "24",
+      "q": "Koľko vráti VypocitajCenuSDph(2, 10, 20)?",
+      "typ": "použi"
+    },
+    {
+      "a": "Dosadzujú sa podľa poradia, nie mena.",
+      "q": "Prečo záleží na poradí argumentov?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Parameter je v definícii, argument je hodnota pri volaní.",
+      "q": "Aký je rozdiel medzi parametrom a argumentom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "double Priemer(double a, double b) { return (a + b) / 2; }",
+      "q": "Napíš funkciu, ktorá vráti priemer dvoch čísel.",
+      "typ": "použi"
+    },
+    {
+      "a": "void Opakuj(string text, int n) { for (int i = 0; i < n; i++) { Console.WriteLine(text); } }",
+      "q": "Napíš void funkciu, ktorá vypíše text n-krát.",
+      "typ": "použi"
+    },
+    {
+      "a": "x = 6",
+      "q": "Čo vypíše Console.WriteLine($\"x = {5 + 1}\")?",
+      "typ": "použi"
+    },
+    {
+      "a": "Bez parametrov s návratovou hodnotou (generátor).",
+      "q": "Do ktorého typu funkcie patrí HodKockou?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Typ",
+            "Vstup",
+            "Výstup",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "generátor",
+              "žiadny",
+              "return hodnota",
+              "`int HodKockou()`"
+            ],
+            [
+              "akcia",
+              "parameter",
+              "nič (`void`)",
+              "`void VypisChybu(string sprava)`"
+            ],
+            [
+              "výpočet",
+              "viac parametrov",
+              "return hodnota",
+              "`double VypocitajCenuSDph(...)`"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Tri typy funkcií"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "int HodKockou()\n{\n    Random nahoda = new Random();\n    int cislo = nahoda.Next(1, 7);   // 1 až 6\n    return cislo;\n}\n\nint mojeCislo = HodKockou();\nConsole.WriteLine($\"Padlo číslo: {mojeCislo}\");",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "🆕 `nahoda.Next(1, 7)` dáva čísla 1 až 6, horná hranica sa nezapočíta.",
+            "🆕 `$\"... {premenna}\"` vloží hodnotu premennej priamo do textu."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "1. Bez parametrov, s návratovou hodnotou"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "void VypisChybu(string sprava)\n{\n    Console.ForegroundColor = ConsoleColor.Red;\n    Console.WriteLine(\"CHYBA: \" + sprava);\n    Console.ResetColor();\n}\n\nVypisChybu(\"Súbor sa nenašiel\");\nVypisChybu(\"Zadali ste zlé heslo\");",
+          "typ": "kod"
+        },
+        {
+          "text": "Funkcia niečo urobí (zmení farbu, vypíše), ale nič nevráti. Preto nemá `return` a výsledok nikam neukladáme.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "2. S parametrom, bez návratovej hodnoty (void)"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "double VypocitajCenuSDph(double cenaZaKus, int pocetKusov, double dphPercento)\n{\n    double cenaBezDph = cenaZaKus * pocetKusov;\n    double vyslednaCena = cenaBezDph * (1 + dphPercento / 100);\n    return vyslednaCena;\n}\n\ndouble kUhrade = VypocitajCenuSDph(10.0, 5, 20);   // 60",
+          "typ": "kod"
+        },
+        {
+          "text": "10 € × 5 ks = 50 € bez DPH. 50 × 1,2 = **60 €** s DPH.",
+          "typ": "priklad"
+        },
+        {
+          "text": "Hodnoty sa do parametrov dosadzujú podľa **poradia**, nie podľa mena. Keď vymeníš cenu a kusy rovnakého typu, kompilátor nič nepovie, ale výsledok bude zlý.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "3. Viac parametrov, s návratovou hodnotou"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Premenná v definícii funkcie (`double cenaZaKus`).",
+          "jednoducho": "Prázdna škatuľka s menom.",
+          "nazov": "Parameter",
+          "typ": "pojem"
+        },
+        {
+          "definicia": "Konkrétna hodnota pri volaní (`10.0`).",
+          "jednoducho": "To, čo do škatuľky vložíš.",
+          "nazov": "Argument",
+          "typ": "pojem"
+        },
+        {
+          "body": [
+            "Počet, poradie a typy argumentov musia sedieť s parametrami.",
+            "Výsledok z `return` treba uložiť do premennej, inak sa stratí."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Parameter vs. argument"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Parametre a návratové hodnoty funkcií (3 typy funkcií)",
+  "tyzden": "Week 6",
+  "tyzdenNum": 6,
+  "vytvorene": "2026-12-13T17:39:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 2.1 - Function Parameters (Google Docs)",
+      "url": "https://docs.google.com/document/d/1W3S5ifSMoqURYycnTbCMe3vi13CI1rHPv8h_oN4CPS4/edit"
+    }
+  ],
+  "zhrnutie": "Funkcie rozlišujeme podľa toho, či **dostávajú vstup** (parametre) a či **vracajú výsledok** (`return`). Funkcia bez parametrov s návratovou hodnotou je „generátor“, funkcia `void` s parametrom „vykoná akciu“ a funkcia s viacerými parametrami a návratovou hodnotou „počíta“. Pri viacerých parametroch **záleží na poradí**."
+}

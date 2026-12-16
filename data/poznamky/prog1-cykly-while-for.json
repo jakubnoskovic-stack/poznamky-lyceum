@@ -1,0 +1,215 @@
+{
+  "datum": "2026-09-17",
+  "id": "prog1-cykly-while-for",
+  "otazky": [
+    {
+      "a": "Keď je podmienka hneď na začiatku false.",
+      "q": "Kedy sa telo while vôbec nevykoná?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Štart, podmienka, krok.",
+      "q": "Aké 3 časti má hlavička for?",
+      "typ": "fakt"
+    },
+    {
+      "a": "5-krát (0 až 4).",
+      "q": "Koľkokrát prebehne for (int i = 0; i < 5; i++)?",
+      "typ": "použi"
+    },
+    {
+      "a": "Keď sa premenná v podmienke nemení, podmienka stále platí.",
+      "q": "Prečo môže while bežať donekonečna?",
+      "typ": "prečo"
+    },
+    {
+      "a": "for (int i = 1; i <= 10; i++) { Console.WriteLine(i); }",
+      "q": "Napíš for, ktorý vypíše čísla 1 až 10.",
+      "typ": "použi"
+    },
+    {
+      "a": "Posledný index je Length - 1.",
+      "q": "Prečo pri prechode textom píšeme i < text.Length a nie <=?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Delenie (zvyšok) nulou by spôsobilo chybu.",
+      "q": "Prečo pri deliteľoch začíname od 1, nie od 0?",
+      "typ": "prečo"
+    },
+    {
+      "a": "int i = 0; while (i < 3) { ...; i++; }",
+      "q": "Prepíš for (int i = 0; i < 3; i++) na while.",
+      "typ": "použi"
+    },
+    {
+      "a": "while, lebo nevieme, koľkokrát.",
+      "q": "Ktorý cyklus použiješ na opakované pýtanie hesla?",
+      "typ": "použi"
+    },
+    {
+      "a": "Zvýš i o 1.",
+      "q": "Čo znamená i++?",
+      "typ": "fakt"
+    },
+    {
+      "a": "int sucet = 0; for (int i = 1; i <= 100; i++) { sucet += i; }",
+      "q": "Napíš cyklus, ktorý sčíta čísla 1 až 100.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "prog1",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "// bez cyklu: nekonečne veľa if-ov\nif (num % 2 == 0) Console.WriteLine(2);\nif (num % 3 == 0) Console.WriteLine(3);\nif (num % 4 == 0) Console.WriteLine(4);\n// ...",
+          "typ": "kod"
+        },
+        {
+          "text": "Keď sa rovnaký kód opakuje a mení sa len číslo, je to signál pre cyklus. Kód napíšeš raz a meniace sa číslo dáš do premennej.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Prečo cyklus: úloha „všetky delitele“"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "while (false) { Console.WriteLine(\"nikdy\"); }\nwhile (true)  { Console.WriteLine(\"donekonečna\"); }\n\nint i = 0;\nwhile (i < 100)\n{\n    Console.WriteLine(\"sto krat #\" + i);\n    i += 1;\n}",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Skontroluje podmienku.",
+            "Ak je `true`, vykoná telo cyklu.",
+            "Vráti sa na krok 1.",
+            "Ak je `false`, pokračuje za cyklom."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "Keď zabudneš `i += 1`, podmienka platí stále a cyklus je **nekonečný**."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "while: opakuj, kým platí podmienka"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "for (int i = 0; i < 100; i++)\n{\n    Console.WriteLine(\"sto krat #\" + i);\n}",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "Časť",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "`int i = 0`",
+              "štart: vytvor počítadlo"
+            ],
+            [
+              "`i < 100`",
+              "podmienka: kým platí, opakuj"
+            ],
+            [
+              "`i++`",
+              "krok po každom kole (`i++` = `i += 1`)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Tento for robí presne to isté ako while vyššie. Vypíše 0 až 99, teda 100-krát.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "for: všetko o počítadle v jednom riadku"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "int num = Convert.ToInt32(Console.ReadLine());\n\nfor (int i = 1; i <= num; i += 1)\n{\n    if (num % i == 0)\n    {\n        Console.WriteLine(i);\n    }\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "Pre `num = 4` skúsi i = 1, 2, 3, 4. Delitele sú 1, 2 a 4, lebo zvyšok po delení je 0.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "Tu začíname od 1 (delenie nulou by spadlo) a ideme po `<= num`, aby sa vypísalo aj samotné číslo."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Delitele čísla cyklom"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "csharp",
+          "kod": "string text = \"ahoj\";\nfor (int i = 0; i < text.Length; i++)\n{\n    Console.WriteLine(text[i]);\n}",
+          "typ": "kod"
+        },
+        {
+          "text": "`text.Length` je 4, indexy sú 0, 1, 2, 3. Preto podmienka `i < text.Length`, nie `<=`.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "`i <= text.Length` skúsi index 4, ktorý neexistuje → IndexOutOfRangeException."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Prechod textom znak po znaku"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Situácia",
+            "Cyklus"
+          ],
+          "riadky": [
+            [
+              "viem, koľkokrát (od 1 do N, každý znak)",
+              "for"
+            ],
+            [
+              "neviem vopred (kým používateľ nezadá správne heslo)",
+              "while"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "while alebo for?"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Cykly: while a for",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T17:24:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Prog1 prez 1.4 - Cycles (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1B-RV0CS9lYGsqZQPCKfYRD68pNN2h0lInaA0APMr-xE/edit"
+    }
+  ],
+  "zhrnutie": "**Cyklus** opakuje kód, kým platí podmienka. **while** sa hodí, keď nevieme vopred, koľkokrát, **for**, keď počítame od-do. Namiesto desiatok `if`ov tak vieš napr. vypísať všetky delitele čísla alebo prejsť text znak po znaku."
+}

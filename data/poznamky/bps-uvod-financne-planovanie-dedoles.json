@@ -1,0 +1,266 @@
+{
+  "datum": "2026-09-10",
+  "id": "bps-uvod-financne-planovanie-dedoles",
+  "otazky": [
+    {
+      "a": "Stanovenie finančných cieľov a správa zdrojov, aby firma zostala zisková.",
+      "q": "Čo je finančné plánovanie?",
+      "typ": "fakt"
+    },
+    {
+      "a": "P&L: príjem, výdavky, zisk. Súvaha: aktíva, záväzky, vlastný kapitál.",
+      "q": "Ktoré 3 pojmy patria do P&L a ktoré 3 do súvahy?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Záväzok.",
+      "q": "Je úuver v banke aktívum alebo záväzok?",
+      "typ": "použi"
+    },
+    {
+      "a": "600 porcií.",
+      "q": "Náklady 5 400 €, cena 9 €. Aký je bod zvratu?",
+      "typ": "použi"
+    },
+    {
+      "a": "25 %.",
+      "q": "Výnos 8 000 €, náklady 6 000 €. Aká je marža?",
+      "typ": "použi"
+    },
+    {
+      "a": "Náklady (marketing, mzdy) rástli rýchlejšie ako tržby.",
+      "q": "Prečo bola Dedoles stratová napriek rastu tržieb?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Firma nemá dosť peňazí/zásob na krátkodobé záväzky.",
+      "q": "Čo znamená záporný pracovný kapitál?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Peniaze potom chýbajú na bežné platby a hrozí problém s likviditou.",
+      "q": "Prečo sa dlhodobé investície nemajú platiť z krátkodobých zdrojov?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Koľko € pridanej hodnoty firma zarobí na 1 € mzdy.",
+      "q": "Čo je finančná produktivita práce?",
+      "typ": "fakt"
+    },
+    {
+      "a": "P&L je za obdobie, súvaha k jednému dňu.",
+      "q": "Aký je rozdiel medzi P&L a súvahou z hľadiska času?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Strata 3 900 €.",
+      "q": "Pri cene 3 € a 500 porciách: aký je výsledok stánku?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "bps",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "definicia": "Pomáha firmám stanoviť finančné ciele, spravovať svoje zdroje a zabezpečiť, aby firma zostala zisková.",
+          "jednoducho": "Plán pre finančné zdravie podniku.",
+          "nazov": "Finančné plánovanie",
+          "typ": "pojem"
+        },
+        {
+          "body": [
+            "spravuje peňažný tok (cash flow),",
+            "zabezpečí dosť peňazí na fungovanie,",
+            "pomáha plánovať rast a rozširovanie,",
+            "ukáže ziskovosť a pomáha lepšie rozhodovať."
+          ],
+          "typ": "zoznam"
+        }
+      ],
+      "nadpis": "Prečo finančné plánovanie"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pojem",
+            "Význam",
+            "Výkaz"
+          ],
+          "riadky": [
+            [
+              "Príjem (Revenue)",
+              "peniaze z predaja",
+              "Výkaz ziskov a strát (P&L)"
+            ],
+            [
+              "Výdavky (Expenses)",
+              "peniaze, ktoré firma minie (nájom, platy, energie)",
+              "P&L"
+            ],
+            [
+              "Zisk (Profit)",
+              "čo zostane po odpočítaní výdavkov od príjmov",
+              "P&L"
+            ],
+            [
+              "Aktíva (Assets)",
+              "čo firma vlastní (hotovosť, vybavenie, inventár)",
+              "Súvaha (Balance sheet)"
+            ],
+            [
+              "Záväzky (Liabilities)",
+              "čo firma dlhuje (pôžičky, dlhy)",
+              "Súvaha"
+            ],
+            [
+              "Vlastný kapitál (Equity)",
+              "hodnota pre majiteľov po zaplatení záväzkov",
+              "Súvaha"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "P&L ukazuje, ako firma hospodárila **za obdobie** (zarobila/stratila). Súvaha ukazuje, čo firma má a komu to patrí **k jednému dňu**.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "6 slov a kam patria"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Náklad",
+            "Suma"
+          ],
+          "riadky": [
+            [
+              "prenájom stánku",
+              "2 100 €"
+            ],
+            [
+              "suroviny (500 porcií)",
+              "1 000 €"
+            ],
+            [
+              "brigádnici (3 dni × 8 h × 5 € × 10 ľudí)",
+              "1 200 €"
+            ],
+            [
+              "doprava",
+              "200 €"
+            ],
+            [
+              "vybavenie kuchyne (3 × 250 €)",
+              "750 €"
+            ],
+            [
+              "energie (3 × 50 €)",
+              "150 €"
+            ],
+            [
+              "**spolu**",
+              "**5 400 €**"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Marža (%) = zisk ÷ výnos × 100\nBod zvratu = náklady ÷ cena porcie",
+          "typ": "vzorec"
+        },
+        {
+          "text": "Cena 3 €: výnos 500 × 3 = 1 500 €, výsledok 1 500 − 5 400 = **−3 900 €** (strata). Cena 12 €: výnos 6 000 €, zisk 600 €, marža 10 %. Bod zvratu pri 12 € = 5 400 / 12 = **450 porcií**.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "Bod zvratu = počet porcií, pri ktorom výnos presne pokryje náklady (zisk 0).",
+            "Cena musí dávať zmysel aj pre zákazníka, nielen pre tabuľku."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Príklad: stánok s hot dogmi na Pohode"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Náklady rástli rýchlejšie ako tržby**: marketing a reklama až 55 % tržieb, osobné náklady z ~7 % na ~12,5 % tržieb, zamestnancov takmer 3× viac.",
+            "**Likvidita**: peniaze viazli v skladoch, pracovný kapitál klesol na −3,6 mil. €. Firma nemala na krátkodobé záväzky.",
+            "**Investícia bez financovania**: 6,2 mil. € do dlhodobého majetku z krátkodobých zdrojov.",
+            "**Produktivita**: pridaná hodnota na 1 € mzdy klesla z 2,63 € (2020) na 1,13 € (2021).",
+            "**Zadlženosť** ~92 %, vlastné imanie kleslo."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Dlhodobé investície majú byť financované vlastným imaním alebo dlhodobými úvermi. Keď ich platíš krátkodobými peniazmi, chýbajú ti na bežné platby.",
+          "typ": "preco"
+        },
+        {
+          "text": "Dedoles bola prvá firma na Slovensku, ktorá využila **preventívnu reštrukturalizáciu** (možná od mája 2022), nový spôsob ozdravenia firmy pri hroziacom úpadku.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Prípad Dedoles: brutálny rast a problémy"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Pojem",
+            "Jednoducho"
+          ],
+          "riadky": [
+            [
+              "Marža",
+              "koľko % z tržby zostane ako zisk"
+            ],
+            [
+              "Vlastné imanie",
+              "čo firme skutočne patrí"
+            ],
+            [
+              "Finančná produktivita práce",
+              "koľko € pridanej hodnoty firma zarobí na 1 € mzdy"
+            ],
+            [
+              "Likvidita",
+              "či vie firma rýchlo zaplatiť krátkodobé záväzky"
+            ],
+            [
+              "Osobné náklady",
+              "mzdy a náklady na ľudí"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Nové pojmy z prípadu"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Úvod do BPS: finančné plánovanie, 6 základných pojmov a prípad Dedoles",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T18:03:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "01_Uvod do Business Planning Strategy (prezentácia)",
+      "url": "https://drive.google.com/file/d/1jJmOeXMy78uBuXuoJai5BSyUQokS37is/view"
+    },
+    {
+      "nazov": "Valida: Analýza Dedoles (z Classroom)",
+      "url": "https://valida.sk/blog/analyza-dedoles"
+    }
+  ],
+  "zhrnutie": "**Finančné plánovanie** pomáha firme stanoviť finančné ciele, spravovať zdroje a zostať zisková. Základ tvorí 6 pojmov: **príjem, výdavky a zisk** patria do výkazu ziskov a strát, **aktíva, záväzky a vlastný kapitál** do súvahy. Na stánku s hot dogmi počítame maržu a bod zvratu, na prípade **Dedoles** vidíme, čo sa stane, keď náklady rastú rýchlejšie ako tržby."
+}

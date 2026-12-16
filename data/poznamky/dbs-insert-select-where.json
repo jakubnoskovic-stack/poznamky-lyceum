@@ -1,0 +1,254 @@
+{
+  "datum": "2026-09-14",
+  "id": "dbs-insert-select-where",
+  "otazky": [
+    {
+      "a": "Otvoriť súbor, pripojiť k databáze, vykonať SQL, uložiť súbor.",
+      "q": "Aké štyri kroky sú v DataGripe odlišné?",
+      "typ": "fakt"
+    },
+    {
+      "a": "'text', 2.40, true.",
+      "q": "Ako zapíšeš text, číslo a BOOLEAN v INSERTe?",
+      "typ": "fakt"
+    },
+    {
+      "a": "INSERT vždy pridáva nové riadky.",
+      "q": "Prečo sa po dvojitom spustení INSERTu objavia duplicitné riadky?",
+      "typ": "prečo"
+    },
+    {
+      "a": "SELECT vyberá stĺpce, WHERE riadky.",
+      "q": "Čo robí SELECT a čo WHERE?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nie, len vo výsledku.",
+      "q": "Zmení alias názov stĺpca v tabuľke?",
+      "typ": "fakt"
+    },
+    {
+      "a": "SELECT nazov, cena FROM skolske_potreby WHERE cena < 2;",
+      "q": "Vypíš názov a cenu produktov lacnejších ako 2 €.",
+      "typ": "použi"
+    },
+    {
+      "a": "WHERE dostupny = true AND nosnost_kg >= 14000",
+      "q": "Ako vyberieš dostupné kamióny s nosnosťou aspoň 14 000 kg?",
+      "typ": "použi"
+    },
+    {
+      "a": "NULL je neznáma hodnota, porovnanie nie je pravda; treba IS NULL.",
+      "q": "Prečo nefunguje WHERE poznamka = NULL?",
+      "typ": "prečo"
+    },
+    {
+      "a": "WHERE mesto = 'Brno' OR mesto = 'Praha'",
+      "q": "Oprav: WHERE mesto = 'Brno' OR 'Praha'",
+      "typ": "použi"
+    },
+    {
+      "a": "Nie, len ich nezobrazí.",
+      "q": "Zmaže WHERE riadky, ktoré nespĺňajú podmienku?",
+      "typ": "fakt"
+    },
+    {
+      "a": "INSERT INTO t (a, b) VALUES (1, 'x'), (2, 'y');",
+      "q": "Zapíš INSERT dvoch riadkov naraz do tabuľky t(a, b).",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "dbs",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "**Server** → môže mať viac **databáz** → databáza môže mať viac **schém** (napr. `public`) → v schéme sú tabuľky."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "body": [
+            "Database Explorer: vyber PostgreSQL pripojenie, **Test Connection**.",
+            "New → Query Console (alebo File → Open pre existujúci `.sql`).",
+            "Hore vpravo v editore priraď správny **databázový zdroj** a **schému**.",
+            "Označ len príkaz, ktorý chceš spustiť, a spusti ho.",
+            "Ulož súbor (Cmd+S / File → Save All)."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "Uloženie súboru SQL **nevykoná**. Vykonanie zase neuloží odpoveď pre Mímir.",
+            "Stiahni skutočný `.sql` súbor, nie HTML stránku s kódom."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "DataGrip: otvoriť, pripojiť, vykonať, uložiť sú štyri rôzne kroky"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "INSERT INTO skolske_potreby (nazov, cena, kusov, dostupne)\nVALUES ('Zošit', 2.40, 15, true);\n\nINSERT INTO skolske_potreby (nazov, cena, kusov, dostupne)\nVALUES\n    ('Pero', 1.20, 20, true),\n    ('Pravítko', 0.90, 0, false);",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Text v **jednoduchých** úvodzovkách: `'Zošit'`.",
+            "Čísla bez úvodzoviek, s desatinnou **bodkou**: `2.40`.",
+            "`true` / `false` bez úvodzoviek.",
+            "Viac riadkov: každé zátvorky = jeden riadok, oddeľené čiarkou."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "INSERT mení dáta. Keď ho spustíš dvakrát, máš riadky dvakrát. Preto ho po jednom úspešnom spustení už nespúšťaj.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "INSERT: stĺpce a hodnoty v rovnakom poradí"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT * FROM skolske_potreby;\n\nSELECT nazov, mesto\nFROM sklady;",
+          "typ": "kod"
+        },
+        {
+          "text": "`*` = všetky stĺpce. Bez filtra dostaneš všetky riadky. SELECT dáta len číta, nič nemení. Stĺpce sa vypíšu v poradí, ako ich napíšeš.",
+          "typ": "text"
+        },
+        {
+          "definicia": "Názov stĺpca vo výsledku dotazu.",
+          "jednoducho": "Premenuje stĺpec len vo výpise, tabuľka ostane rovnaká.",
+          "nazov": "Alias (AS)",
+          "typ": "pojem"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "SELECT spz AS evidencne_cislo,\n       nosnost_kg AS maximalna_nosnost\nFROM kamiony;",
+          "typ": "kod"
+        }
+      ],
+      "nadpis": "SELECT vyberá stĺpce, FROM tabuľku"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kod, hmotnost_kg\nFROM zasielky\nWHERE hmotnost_kg > 1000;",
+          "typ": "kod"
+        },
+        {
+          "hlavicka": [
+            "Operátor",
+            "Význam",
+            "Príklad"
+          ],
+          "riadky": [
+            [
+              "`=`",
+              "rovná sa",
+              "`cielove_mesto = 'Brno'`"
+            ],
+            [
+              "`<>`",
+              "nerovná sa",
+              "`stav <> 'zrusena'`"
+            ],
+            [
+              "`<` / `>`",
+              "menej / viac",
+              "`hmotnost_kg > 1000`"
+            ],
+            [
+              "`<=` / `>=`",
+              "vrátane hranice",
+              "`kapacita_paliet >= 800`"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Filter nič nemaže, ostatné riadky ostávajú v databáze, len sa nezobrazia. Text porovnávaš s textom v úvodzovkách, BOOLEAN bez nich: `WHERE aktivny = true`.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "WHERE nechá len riadky, ktoré spĺňajú podmienku"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Operátor",
+            "Kedy platí"
+          ],
+          "riadky": [
+            [
+              "`AND`",
+              "musia platiť obe podmienky"
+            ],
+            [
+              "`OR`",
+              "stačí aspoň jedna"
+            ],
+            [
+              "`NOT`",
+              "otočí podmienku"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "jazyk": "sql",
+          "kod": "SELECT spz, nosnost_kg\nFROM kamiony\nWHERE dostupny = true AND nosnost_kg >= 14000;\n\nSELECT kod, cielove_mesto\nFROM zasielky\nWHERE cielove_mesto = 'Brno' OR cielove_mesto = 'Praha';",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "`AND` má prednosť pred `OR`. Pri kombinácii používaj zátvorky.",
+            "`WHERE mesto = 'Brno' OR 'Praha'` je chyba, každá časť OR musí byť celá podmienka."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "AND, OR, NOT a zátvorky"
+    },
+    {
+      "bloky": [
+        {
+          "jazyk": "sql",
+          "kod": "SELECT kod FROM zasielky WHERE poznamka IS NULL;\nSELECT kod FROM zasielky WHERE poznamka IS NOT NULL;",
+          "typ": "kod"
+        },
+        {
+          "body": [
+            "Nikdy `= NULL` ani `<> NULL`, vždy `IS NULL` / `IS NOT NULL`.",
+            "0 je známa hodnota, NULL je neznáma."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "NULL znamená „neviem“, nie nula"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "DataGrip, INSERT, SELECT, aliasy a WHERE",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T16:58:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "Poznámky Week 2 – SELECT, INSERT (repozitár predmetu)",
+      "url": "https://gitlab.com/Hebortinko/databases/-/blob/main/01%20Sprint%201/Week%202%20-%20SELECT%2C%20INSERT/Pozn%C3%A1mky%20Week%20-%202.md"
+    }
+  ],
+  "zhrnutie": "**INSERT** vkladá riadky do tabuľky, **SELECT** ich číta. `SELECT` vyberá **stĺpce**, `FROM` určuje tabuľku a `WHERE` vyberá **riadky** podľa podmienky. Alias `AS` premenuje stĺpec len vo výsledku. V DataGripe treba vždy vedieť, ku ktorej databáze a schéme je SQL pripojené."
+}

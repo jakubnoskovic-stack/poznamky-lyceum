@@ -1,0 +1,223 @@
+{
+  "datum": "2026-09-14",
+  "id": "glost-priciny-ww1-main-nacionalizmus",
+  "otazky": [
+    {
+      "a": "Militarizmus, aliancie, imperializmus, nacionalizmus.",
+      "q": "Čo znamená skratka M.A.I.N.?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Gavrilo Princip, Sarajevo, 28. 6. 1914.",
+      "q": "Kto, kde a kedy spáchal atentát na Františka Ferdinanda?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Dlhodobé príčiny vytvorili napätie, spúšťač (atentát) ho odpálil.",
+      "q": "Aký je rozdiel medzi dlhodobou príčinou a spúšťačom?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Dohoda: FR, Rusko, Británia. Trojspolok: Nemecko, R-U, Taliansko.",
+      "q": "Ktoré krajiny tvorili Dohodu a ktoré Trojspolok?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Obranné zmluvy reťazovo vtiahli ďalšie veľmoci.",
+      "q": "Ako aliancie zmenili lokálny konflikt na svetovú vojnu?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Imperializmus.",
+      "q": "Do ktorej časti M.A.I.N. patrí Agadirská kríza?",
+      "typ": "použi"
+    },
+    {
+      "a": "Aliancie.",
+      "q": "Do ktorej časti M.A.I.N. patrí blanko šek?",
+      "typ": "použi"
+    },
+    {
+      "a": "28. 7. 1914, keď R-U vyhlásilo vojnu Srbsku.",
+      "q": "Kedy oficiálne začala 1. svetová vojna?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nemecko vtrhlo do neutrálneho Belgicka, ktorého neutralitu Británia garantovala.",
+      "q": "Prečo vstupila do vojny Británia?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Občiansky zdieľa štát a zákony (občianstvo), etnicko-kultúrny pôvod, jazyk a kultúru (dedi sa).",
+      "q": "Aký je rozdiel medzi občianskym a etnicko-kultúrnym národom?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Mobilizačné plány nútili k rýchlym rozhodnutiam, rozhodovali generáli.",
+      "q": "Ako militarizmus skrátil priestor na diplomaciu?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Pozitívny: boj malého národa za slobodu. Nebezpečný: nadradenosť a odveta (Francúzsko vs. Nemecko).",
+      "q": "Uveď jeden príklad pozitívneho a jeden nebezpečného nacionalizmu.",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            ""
+          ],
+          "riadky": [
+            [
+              "Obete",
+              "František Ferdinand, následník r.-u. trónu, a manželka Žofia"
+            ],
+            [
+              "Vrah",
+              "Gavrilo Princip, člen srbského hnutia Čierna ruka"
+            ],
+            [
+              "Miesto, dátum",
+              "Sarajevo (Bosna), 28. 6. 1914"
+            ],
+            [
+              "Motivácia",
+              "srbský nacionalizmus: oslobodiť Bosnu od R-U a zjednotiť ju so Srbskom"
+            ],
+            [
+              "Dopad",
+              "spustil Júlovú krízu"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Vražda jedného muža mohla spustiť svetovú vojnu len preto, že Európa už bola nabitá napätím z M.A.I.N. Atentát bol iskra, M.A.I.N. bol pušný prach.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Spúšťač: atentát v Sarajeve"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Príčina",
+            "Čo to bolo",
+            "Ako prispela k vojne"
+          ],
+          "riadky": [
+            [
+              "**M**ilitarizmus",
+              "zbrojenie, povinná vojenská služba, mobilizačné plány",
+              "mobilizačné harmonogramy tlačili na rýchle rozhodnutia, slovo si vzali generáli"
+            ],
+            [
+              "**A**liancie",
+              "Dohoda (FR, Rusko, Británia) vs. Trojspolok (Nemecko, R-U, Taliansko), obranné zmluvy",
+              "lokálna kríza Srbsko – R-U sa reťazovo zmenila na svetovú"
+            ],
+            [
+              "**I**mperializmus",
+              "súťaž o kolónie v Ázii a Afrike, nový hráč Nemecko",
+              "opakované krízy zhoršovali vzťahy"
+            ],
+            [
+              "**N**acionalizmus",
+              "malé národy chcú samostatnosť, veľmoci pocit výnimočnosti",
+              "motivoval atentát, zničil ochotu ku kompromisom"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Príklady na zaradenie: námorné preteky v zbrojení Nemecko vs. Británia (29 vs. 17 dreadnoughtov) → **M**. Blanko šek Nemecka pre R-U → **A**. Agadirská kríza 1911 (Maroko, loď Panther) → **I**. Francúzska trpkosť za Alsasko-Lotrinsko (1870) → **N**. Balkánske vojny 1912–1913: silné Srbsko chcelo zjednotiť Južných Slovanov → **N**.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "M.A.I.N.: štyri dlhodobé príčiny"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**28. 6.** atentát v Sarajeve, R-U obviní Srbsko.",
+            "**5.–6. 7.** Nemecko sľubuje R-U plnú podporu (blanko šek).",
+            "**23. 7.** ultimátum R-U Srbsku (10 požiadaviek). Británia navrhuje rokovania, Nemecko a R-U odmietajú.",
+            "**25. 7.** Srbsko prijme väčšinu, odmietne zásahy do vnútorných vecí a mobilizuje.",
+            "**28. 7.** R-U vyhlási Srbsku vojnu = **oficiálny začiatok vojny**. Rusko čiastočne mobilizuje.",
+            "**1. 8.** Nemecko vyhlási vojnu Rusku, Francúzsko mobilizuje.",
+            "**4. 8.** Nemecko vtrhne do neutrálneho Belgicka (Schlieffenov plán), Británia vstupuje do vojny."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "M.A.I.N. vojnu neurobil automaticky. Politici mali na výber, zvolili riziko a vojnu."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Júlová kríza 1914"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Viera, že národ je to hlavné, podľa čoho by mal byť usporiadaný svet.",
+          "jednoducho": "Ľudstvo je rozdelené na národy a každý má mať právo o sebe rozhodovať, ideálne vo vlastnom štáte.",
+          "nazov": "Nacionalizmus",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Občiansky národ",
+            "Etnicko-kultúrny národ"
+          ],
+          "riadky": [
+            [
+              "Čo zdieľajú",
+              "štát, zákony, politické inštitúcie",
+              "pôvod, jazyk, kultúra, história, tradicie"
+            ],
+            [
+              "Ako sa staneš členom",
+              "občianstvom, pôvod nezáleží",
+              "narodíš sa doň, dedi sa"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Nacionalizmus môže byť pozitívny (spolupatričnosť, boj za slobodu malých národov) aj nebezpečný (nadradenosť, nenávisť k iným). V kríze sa často radikalizuje.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Nacionalizmus a dve podoby národa"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Príčiny 1. svetovej vojny (M.A.I.N.), Júlová kríza a nacionalizmus",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T18:20:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "1.1 Príčiny WW1 (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1GChaQuV3F-SfydBbuCA8jM6Dq9W-PON0NIrsmf9Dl-Y/edit"
+    },
+    {
+      "nazov": "1.2 Nacionalizmus (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1MTb9w-bJHZ52zANiK6GqmdJvPQmQ-LU2He8tS1XUhCM/edit"
+    }
+  ],
+  "zhrnutie": "1. svetová vojna má **dlhodobé príčiny M.A.I.N.** (militarizmus, aliancie, imperializmus, nacionalizmus), ktoré vytvorili v Európe dusno, a **bezprostredný spúšťač**: atentát na Františka Ferdinanda v Sarajeve 28. 6. 1914. Politici aj napriek tlaku mali na výber, ale diplomacia v **Júlovej kríze** zlyhala. **Nacionalizmus** je viera, že svet má byť usporiadaný podľa národov; národ môže byť občiansky alebo etnicko-kultúrny."
+}

@@ -1,0 +1,264 @@
+{
+  "datum": "2026-10-05",
+  "id": "ela-dps-own-walk-captains-legacy",
+  "otazky": [
+    {
+      "a": "To remind himself and the boys to constantly look at things in a different way.",
+      "q": "Why does Keating stand on his desk?",
+      "typ": "prečo"
+    },
+    {
+      "a": "That what is inside him is worthless and embarrassing.",
+      "q": "What is Todd afraid of, according to Keating?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Simile (like).",
+      "q": "Is “Truth is like a blanket…” a metaphor or simile?",
+      "typ": "použi"
+    },
+    {
+      "a": "Neil acts in the play, Knox pursues Chris, Charlie publishes the article as Nuwanda.",
+      "q": "How does each of Neil, Knox and Charlie seize the day?",
+      "typ": "fakt"
+    },
+    {
+      "a": "A person blamed for others' faults; Mr. Keating.",
+      "q": "What is a scapegoat? Who is it in the film?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Cameron betrays the others to save himself; Charlie refuses, hits him and is expelled.",
+      "q": "Compare Cameron's and Charlie's reactions to pressure.",
+      "typ": "prečo"
+    },
+    {
+      "a": "As an elegy after Abraham Lincoln's assassination in 1865.",
+      "q": "Why did Whitman write O Captain! My Captain!?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Directly addressing someone absent or an idea.",
+      "q": "What is an apostrophe in rhetoric?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Every member was forced to sign the statement (by the headmaster).",
+      "q": "Passive: The headmaster forced every member to sign the statement.",
+      "typ": "použi"
+    },
+    {
+      "a": "Mr. Keating is called “Captain”.",
+      "q": "Passive: Todd calls Mr. Keating “Captain”.",
+      "typ": "použi"
+    },
+    {
+      "a": "It hides who is doing the blaming.",
+      "q": "Why might a school use the passive when talking about blame?",
+      "typ": "prečo"
+    },
+    {
+      "a": "His transformation and conquered fear; he found his own voice.",
+      "q": "What does Todd standing first on his desk symbolise?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "ela",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "text": "Keating vylezie na stôl a povie, že tak si pripomína, že sa treba na veci neustále pozerať inak. Potom tam postaví každého chlapca. Učí nie slovami, ale zážitkom.",
+          "typ": "text"
+        },
+        {
+          "body": [
+            "Todd nemá napísanú báseň a nechce hovoriť.",
+            "Keating ho postaví pred triedu a povie, že Todd sa bojí, že to, čo má v sebe, je bezcenné a trapné.",
+            "Prinúti ho zakričať „barbaric yawp“ (výraz z básne Walta Whitmana Song of Myself).",
+            "Todd improvizuje a vytvorí básnický obraz: pravda je ako prikrývka, pri ktorej vždy ostanú studené nohy."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "Prikrývka (simile s *like*) hovorí, že pravda nás nikdy celých neprikryje: keď ju potiahneš na jednu stranu, druhá ostane odkrytá. Pre Todda je to aj obraz jeho života: doma ani v škole nemôže povedať celú pravdu o sebe.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Stáť na stole a Barbaric Yawp"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Postava",
+            "Čo urobí",
+            "Typ"
+          ],
+          "riadky": [
+            [
+              "Neil Perry",
+              "proti vôli otca hrá Pucka v divadelnej hre (Sen noci svätojánskej)",
+              "súkromný sen"
+            ],
+            [
+              "Knox Overstreet",
+              "napriek frajerovi Chetovi bojuje o Chris, recituje jej báseň v triede",
+              "verejná vášeň"
+            ],
+            [
+              "Charlie Dalton",
+              "ako „Nuwanda“ uverejní v školských novinách článok za dievčatá na Weltone a zosmiešni riaditeľa „hovorom od Boha“",
+              "rebelia pre vzrušenie"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Keating Charliemu pripomenie: je čas na odvahu a čas na opatrnosť. Carpe diem neznamená robiť hlúposti bez rozmyslu."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Traja chlapci, tri spôsoby carpe diem"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "A person blamed for the mistakes or faults of others, especially because it is convenient.",
+          "jednoducho": "Obetný baránok. Pôvod: koza, ktorú v hebrejskej tradícii posielali do púšte s hriechmi spoločenstva.",
+          "nazov": "Scapegoat",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "",
+            "Cameron",
+            "Charlie"
+          ],
+          "riadky": [
+            [
+              "Reakcia na tlak",
+              "prezradí všetkých členov spolku, aby sa zachránil",
+              "odmietne a udrie ho"
+            ],
+            [
+              "Výsledok",
+              "zostáva na škole",
+              "je vylúčený"
+            ],
+            [
+              "Záverečná scéna",
+              "ostáva sedieť",
+              "už nie je v triede"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Škola potrebuje vysvetlenie Neilovej smrti, ktoré neohrozí jej povesť ani otca. Oficiálne vyšetruje smrť, v skutočnosti súdi Keatingove metódy. Chlapci musia podpísať vyhlásenie proti nemu.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Vyšetrovanie a scapegoat"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Whitman napísal túto **elegíu** (báseň smútku) v roku 1865 po zavraždení Abrahama Lincolna. Je to **rozšírená metafora**: Lincoln je kapitán lode, ktorý previedol krajinu cez búrku občianskej vojny a zomrel v okamihu víťazstva.",
+          "typ": "text"
+        },
+        {
+          "hlavicka": [
+            "Čo vidíme",
+            "Čo to znamená"
+          ],
+          "riadky": [
+            [
+              "Todd prvý stúpi na lavicu",
+              "transformácia, prekonaný strach"
+            ],
+            [
+              "polovica triedy stojí, polovica sedí",
+              "rozdelená lojalita, cena mlčania"
+            ],
+            [
+              "Cameron sedí, pozerá dole",
+              "vina, sebaochrana"
+            ],
+            [
+              "„Thank you, boys.“",
+              "vďačnosť, rozlúčenie, zadosťučinenie"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "definicia": "Rhetorical device: speaking directly to someone absent or to an idea.",
+          "jednoducho": "„O Captain!“ – Todd oslovuje Keatinga priamo, a tým ukazuje, že našiel vlastný hlas.",
+          "nazov": "Apostrophe",
+          "typ": "pojem"
+        }
+      ],
+      "nadpis": "O Captain! My Captain!"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Form",
+            "Example"
+          ],
+          "riadky": [
+            [
+              "past perfect passive",
+              "Neil's role had already been announced when his father arrived."
+            ],
+            [
+              "modal passive",
+              "Poetry cannot be measured."
+            ],
+            [
+              "passive with adverb",
+              "Todd's confidence was gradually built through Keating's support."
+            ],
+            [
+              "past simple passive",
+              "Mr. Keating was unfairly blamed for Neil's death."
+            ],
+            [
+              "passive with to-infinitive",
+              "Every member was forced to sign the statement."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Pasív vie skryť, kto je zodpovedný. „Keating was blamed“ nehovorí, kto ho obvinil. Presne tak hovorí inštitúcia, ktorá nechce prevziať vinu.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Gramatika: pokročilý pasív a pasív viny"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Dead Poets Society 2: Barbaric Yawp, carpe diem v praxi, scapegoat a O Captain! My Captain!",
+  "tyzden": "Week 4",
+  "tyzdenNum": 4,
+  "vytvorene": "2026-12-13T19:08:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "DPS_Worksheet_3_Finding_Your_Own_Walk.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/14DPmqifqC3n7mF_t72806vvJHzhI_G2G/view"
+    },
+    {
+      "nazov": "DPS_Worksheet_4_Captains_Legacy.docx (Classroom)",
+      "url": "https://drive.google.com/file/d/1EUz8XYEjfsDf6ZT2gSQmEkXD-tpazBQC/view"
+    }
+  ],
+  "zhrnutie": "Druhá polovica filmu: Keating stáva na stôl, aby chlapci videli veci inak, a ostychý **Todd** pri cvičení **Barbaric Yawp** prvýkrát nájde svoj hlas. Neil, Knox a Charlie každý „chytá deň“ inak. Po Neilovej smrti hľadá škola **scapegoat** (obetného baránka) a nájde ho v Keatingovi. Na konci Todd ako prvý vystúpi na lavicu so slovami **„O Captain! My Captain!“** (Walt Whitman)."
+}

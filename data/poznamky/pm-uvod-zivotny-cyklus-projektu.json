@@ -1,0 +1,288 @@
+{
+  "datum": "2026-09-17",
+  "id": "pm-uvod-zivotny-cyklus-projektu",
+  "otazky": [
+    {
+      "a": "Dočasná činnosť so začiatkom a koncom, ktorá vytvorí jedinečný výsledok.",
+      "q": "Čo je projekt?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Cieľ, dočasnosť, jedinečnosť, obmedzenia, tím.",
+      "q": "Vymenuj 5 znakov projektu.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Nie, je to operatíva – nepretržitá rutina.",
+      "q": "Je varenie obedov v jedálni projekt?",
+      "typ": "použi"
+    },
+    {
+      "a": "Áno, má koniec a jedinečný výsledok.",
+      "q": "Je nakrútenie krátkeho filmu projekt?",
+      "typ": "použi"
+    },
+    {
+      "a": "Rozsah, čas, náklady.",
+      "q": "Aké sú 3 vrcholy trojimperatívu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Iniciácia, plánovanie, realizácia, monitoring, uzatvorenie.",
+      "q": "Vymenuj 5 fáz životného cyklu v poradí.",
+      "typ": "fakt"
+    },
+    {
+      "a": "Monitoring a kontrola.",
+      "q": "Ktorá fáza beží súbežne s realizáciou?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Plánovanie.",
+      "q": "Do ktorej fázy patrí Gantt a RACI?",
+      "typ": "použi"
+    },
+    {
+      "a": "Pred ďalším krokom sa kontroluje, či má zmysel pokračovať.",
+      "q": "Prečo sú fázy „brány“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Projekt je jednorazová investícia, operatíva bežný chod.",
+      "q": "Prečo sa projekt financuje z CAPEX a operatíva z OPEX?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Odovzdáme výsledok, vyhodnotíme, zapíšeme poučenia (lessons learned).",
+      "q": "Čo sa robí pri uzatvorení?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Najprv plánoval a postupoval po etapách.",
+      "q": "Prečo bol mladší brat úspešnejší?",
+      "typ": "prečo"
+    }
+  ],
+  "predmet": "pm",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "text": "Starší brat začal stavať hneď bez plánu, nadrel sa a stavba spadla. Mladší najprv premyslel cieľ, materiál, postup a ľudí a dokončil. Rovnako influencerka Ela: nemala viac talentu, len plán po fázach.",
+          "typ": "text"
+        },
+        {
+          "text": "Úspech projektu neurčuje talent ani šťastie, ale to, že ide po fázach a vie, kde práve je.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Príbeh: dvaja bratia a pyramída"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Dočasná činnosť s jasným začiatkom a koncom, ktorá má vytvoriť jedinečný výsledok.",
+          "jednoducho": "Jednorazová cesta k novému výsledku, nie rutina.",
+          "nazov": "Projekt",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "Znak",
+            "Význam"
+          ],
+          "riadky": [
+            [
+              "Cieľ",
+              "konkrétny výsledok"
+            ],
+            [
+              "Dočasnosť",
+              "má začiatok a koniec"
+            ],
+            [
+              "Jedinečnosť",
+              "nie je to rutina"
+            ],
+            [
+              "Obmedzenia",
+              "čas, zdroje, peniaze"
+            ],
+            [
+              "Tím",
+              "spolupráca rôznych rolí"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Ak niektorý znak chýba, väčšinou nejde o projekt."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Projekt a jeho 5 znakov"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Projekt",
+            "Operatíva"
+          ],
+          "riadky": [
+            [
+              "Čas",
+              "jednorazový, má koniec",
+              "nepretržitá činnosť"
+            ],
+            [
+              "Cieľ",
+              "nový výsledok, zmena",
+              "udržať stabilný chod"
+            ],
+            [
+              "Ľudia",
+              "dočasný tím rolí",
+              "stáli zamestnanci"
+            ],
+            [
+              "Peniaze",
+              "dočasné (CAPEX)",
+              "bežný rozpočet (OPEX)"
+            ],
+            [
+              "Riadenie",
+              "plán, riziká, zdroje",
+              "rutinné procesy"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Projekt: príprava školského plesu, spustenie nového webu, nakrútenie filmu. Operatíva: varenie obedov v jedálni, týždenné upratovanie. Kontrolná otázka: má to koniec a jedinečný výsledok?",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Projekt vs. operatíva"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Použitie znalostí, zručností, nástrojov a techník, aby projekt splnil svoj cieľ.",
+          "jednoducho": "Ako dotiahnuť projekt do konca, na čas a za rozumné peniaze.",
+          "nazov": "Projektový manažment",
+          "typ": "pojem"
+        },
+        {
+          "hlavicka": [
+            "Vrchol",
+            "Otázka"
+          ],
+          "riadky": [
+            [
+              "Rozsah",
+              "čo dodáme"
+            ],
+            [
+              "Čas",
+              "dokedy"
+            ],
+            [
+              "Náklady",
+              "za koľko"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Trojimperatív (projektový trojuholník): keď zmeníš jedno, ovplyvníš ostatné. Viac práce za rovnaký čas znamená viac peňazí alebo ľudí.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Projektový manažment a trojimperatív"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Fáza",
+            "Otázka",
+            "Techniky"
+          ],
+          "riadky": [
+            [
+              "1. Iniciácia",
+              "prečo a či vôbec",
+              "business case, SMART, stakeholderi, 5× prečo"
+            ],
+            [
+              "2. Plánovanie",
+              "ako to spravíme",
+              "WBS, Gantt, odhad času, riziková matica, RACI"
+            ],
+            [
+              "3. Realizácia",
+              "robíme prácu",
+              "standupy, Kanban/Scrum, komunikačný plán"
+            ],
+            [
+              "4. Monitoring a kontrola",
+              "sledujeme a korigujeme",
+              "KPI a míľniky, status reporty, kontrolné meetingy"
+            ],
+            [
+              "5. Uzatvorenie",
+              "odovzdáme a poučíme sa",
+              "lessons learned, retrospektíva, záverečná správa, oslava"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "Fázy sú **brány (gates)**: pred ďalším krokom overíme, či má zmysel pokračovať.",
+            "**Monitoring beží súbežne s realizáciou**, nie až po nej."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Ela: iniciácia = cieľ a cieľovka, plánovanie = obsahový kalendár, realizácia = pridáva reels, monitoring = sleduje, čo funguje, uzatvorenie = mesačná retrospektíva.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "5 fáz životného cyklu projektu"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "POČÚVAJ: akú otázku práve vysvetľujeme?",
+            "VYBER: čo je hlavná myšlienka?",
+            "PREPÍŠ: ako to poviem vlastnými slovami?",
+            "PREPOJ: príklad, vzťah alebo otázka."
+          ],
+          "typ": "kroky"
+        }
+      ],
+      "nadpis": "Ako si robiť poznámky (rutina z hodiny)"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Úvod do PM: projekt vs. operatíva a životný cyklus projektu",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T17:46:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "S1W2_uvod do PM a ŽCP.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1Lk0uSZWXcbeRA9tCJZ2DsH9VF9qDLkEa/view"
+    }
+  ],
+  "zhrnutie": "**Projekt** je dočasná činnosť so začiatkom a koncom, ktorá vytvorí jedinečný výsledok. **Operatíva** je naopak nepretržitá rutina. **Projektový manažment** používa znalosti a nástroje, aby projekt splnil cieľ v rámci rozsahu, času a nákladov. Každý projekt prechádza **5 fázami životného cyklu**: iniciácia, plánovanie, realizácia, monitoring, uzatvorenie."
+}

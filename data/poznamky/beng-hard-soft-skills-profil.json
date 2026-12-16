@@ -1,0 +1,208 @@
+{
+  "datum": "2026-09-11",
+  "id": "beng-hard-soft-skills-profil",
+  "otazky": [
+    {
+      "a": "Hard skills are specific, learnable abilities; soft skills are how you work with people and manage tasks.",
+      "q": "What is the difference between hard and soft skills?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Soft skill.",
+      "q": "Is “meeting deadlines” a hard or soft skill?",
+      "typ": "použi"
+    },
+    {
+      "a": "Hard skill.",
+      "q": "Is “using spreadsheet formulas” a hard or soft skill?",
+      "typ": "použi"
+    },
+    {
+      "a": "I can complete a familiar task on my own and check my work.",
+      "q": "What does 3 stars (Independent) mean?",
+      "typ": "fakt"
+    },
+    {
+      "a": "No, school, clubs, sport, volunteering or home count too.",
+      "q": "Do you need company experience for evidence?",
+      "typ": "fakt"
+    },
+    {
+      "a": "The company will expect what you claim; 5 stars is not professional level.",
+      "q": "Why should you rate yourself honestly?",
+      "typ": "prečo"
+    },
+    {
+      "a": "I can [task] using [tool or method], and I [how I work].",
+      "q": "Complete the profile sentence pattern.",
+      "typ": "fakt"
+    },
+    {
+      "a": "E.g. I can write small C# programs using loops and lists, and I check my code with Git commits.",
+      "q": "Write a profile sentence for Programming.",
+      "typ": "použi"
+    },
+    {
+      "a": "“Not yet tried” and discuss it with your teacher.",
+      "q": "What do you write for a skill you have never used?",
+      "typ": "fakt"
+    },
+    {
+      "a": "A skill you want to improve.",
+      "q": "What is an area of growth?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "beng",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Hard skills",
+            "Soft skills"
+          ],
+          "riadky": [
+            [
+              "Definition",
+              "specific abilities you can learn and demonstrate",
+              "how you work with people and manage tasks"
+            ],
+            [
+              "Mathematics",
+              "calculate percentages, read a graph, spreadsheet formulas",
+              "explain reasoning, persist, check work carefully"
+            ],
+            [
+              "English",
+              "write an email, understand instructions, explain a topic",
+              "listen actively, ask for clarification, adapt to the listener"
+            ],
+            [
+              "Business / Management",
+              "prepare a budget, compare prices, project schedule",
+              "share tasks, meet deadlines, take initiative, teamwork"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Firma potrebuje oboje: hard skills ukazujú, čo vieš urobiť, soft skills, či sa s tebou bude dobre spolupracovať. Dôkazy môžeš brať zo školy, krúžkov, športu, dobrovoľníctva, domova aj brigád; firemnú prax mať netreba.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Hard vs. soft skills"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Stars",
+            "Label",
+            "What it looks like"
+          ],
+          "riadky": [
+            [
+              "★",
+              "Awareness",
+              "I understand the skill but need step-by-step help."
+            ],
+            [
+              "★★",
+              "Developing",
+              "I can do parts of a familiar task with prompts or help."
+            ],
+            [
+              "★★★",
+              "Independent",
+              "I can complete a familiar task on my own and check my work."
+            ],
+            [
+              "★★★★",
+              "Advanced",
+              "I can tackle less familiar tasks and explain my choices."
+            ],
+            [
+              "★★★★★",
+              "Proficient",
+              "I can handle varied tasks consistently, adapt and help others."
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "body": [
+            "5 hviezd neznamená profesionálnu úroveň.",
+            "Hodnoť to, čo vieš **teraz**, na konkrétnej úlohe a podľa toho, koľko pomoci potrebuješ.",
+            "Neskúsenú skill označ „not yet tried“, nevymýšľaj."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "5-hviezdičková stupnica"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Vyber jednu hard a jednu soft skill v oblasti.",
+            "Popíš dôkaz: úloha, čo si urobil, výsledok a koľko pomoci si potreboval.",
+            "Vyber úroveň hviezdičiek a zdôvodni ju.",
+            "Napíš jednu vetu: „I can [task] using [tool or method], and I [how I work].“",
+            "Nech to skontroluje spolužiak alebo učiteľ a prepíš do fialových riadkov profilu."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "text": "English: „I wrote a polite email in English to ask about a school visit and used feedback to improve its clarity.“ Potreboval som trochu pomoci → ★★ Developing.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "V profile nemeniť veľkosť písma, farby ani veľké/malé písmená, všetky profily majú rovnaký vzhľad.",
+            "Skill, ktorú chceš zlepšiť, môže byť tvoja „area of growth“."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Ako vyplniť riadok v profile"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Mathematics, Programming / Informatics, Data Analysis, Web Design, General IT Competence",
+            "Marketing, Business / Management, Financial Literacy, Practical Business Experience, Project Planning & Execution",
+            "English Language, Business English, General Academic Knowledge"
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Programming: 2★ = I can write small programs with variables, loops or conditions; 3★ = I can build working programs or simple apps and debug basic errors.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Oblasti hard skills v sebahodnotení Lýcea"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Hard skills vs. soft skills a profil na stáž (5-hviezdičková stupnica)",
+  "tyzden": "Week 1",
+  "tyzdenNum": 1,
+  "vytvorene": "2026-12-13T19:12:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "HARD SKILLS.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1mol_IviIQthavxoHCnULf_3JRDW8bz6q/view"
+    },
+    {
+      "nazov": "Student_skills_exercise_sheet.pdf (Classroom)",
+      "url": "https://drive.google.com/file/d/1vrxghJXVk9BKKgMfjYFevs3FDsvOA_x3/view"
+    }
+  ],
+  "zhrnutie": "**Hard skills** sú konkrétne schopnosti, ktoré sa dá naučiť a ukázať (napr. vzorce v tabuľke, e-mail v angličtine). **Soft skills** opisujú, ako pracuješ s ľuďmi a úlohami (tímová práca, dodržiavanie termínov). Do **profilu na stáž** (job shadowing) zapíšeš ku každej oblasti jednu hard a jednu soft skill, **dôkaz z vlastnej skúsenosti** a férovú úroveň na 5-hviezdičkovej stupnici."
+}

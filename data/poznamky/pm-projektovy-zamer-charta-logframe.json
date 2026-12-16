@@ -1,0 +1,235 @@
+{
+  "datum": "2026-10-06",
+  "id": "pm-projektovy-zamer-charta-logframe",
+  "otazky": [
+    {
+      "a": "Názov, prečo, SMART cieľ, rozsah, stakeholderov, rozpočet, riziká, míľniky, PM a právomoci, GO/NO-GO.",
+      "q": "Čo obsahuje charta projektu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Cieľ, účel, výstupy, aktivity.",
+      "q": "Aké úrovne má logický rámec?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Zdola nahor: aktivity → výstupy → účel → cieľ.",
+      "q": "Ako sa číta logický rámec?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Aby sme domysleli, čo musí platiť, aby projekt vyšiel.",
+      "q": "Prečo má logframe stĺpec „predpoklady“?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Chartu na 1 stranu; logický rámec.",
+      "q": "Akú formu zámeru použiješ pre školskú akciu a akú pre EÚ grant?",
+      "typ": "použi"
+    },
+    {
+      "a": "Prečo, čo, kto, za koľko, kedy.",
+      "q": "Čo majú všetky formy zámeru spoločné?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Správu a vyúčtovanie.",
+      "q": "Čo treba odovzdať po skončení grantového projektu?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Uzatvorenie je fáza projektu; bez nej nedostaneš ďalší grant.",
+      "q": "Prečo je správa súčasťou PM?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Napr. +30 % zapísaných žiakov, overené cez prezenčné listiny.",
+      "q": "Napíš ukázateľ pre účel „zvýšiť účasť na krúžkoch“.",
+      "typ": "použi"
+    },
+    {
+      "a": "Fázy s dátumami, dozorný výbor, komunikačný plán, alokáciu ľudí, školenia.",
+      "q": "Čo majú veľké plány navyše oproti charte?",
+      "typ": "fakt"
+    }
+  ],
+  "predmet": "pm",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "body": [
+            "názov",
+            "prečo (business case)",
+            "SMART cieľ",
+            "rozsah: čo áno / čo nie",
+            "stakeholderi",
+            "rozpočet",
+            "riziká zo SWOT",
+            "míľniky",
+            "meno PM a jeho právomoci",
+            "GO / NO-GO"
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Keď sponzor (riaditeľ) chartu po diskusii podpíše, projekt oficiálne štartuje. Za chartou sú prílohy s detailmi (5× prečo, stakeholderi, rozpočet, ROI, bod zlomu, SWOT).",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Charta: rodný list projektu na 1 stranu"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Úroveň",
+            "Ukázateľ (ako zmeriame)",
+            "Overenie (odkiaľ to vieme)",
+            "Predpoklady / riziká"
+          ],
+          "riadky": [
+            [
+              "CIEĽ – prečo (dopad)",
+              "+20 % spokojnosť žiakov",
+              "školský prieskum",
+              "–"
+            ],
+            [
+              "ÚČEL – aká zmena",
+              "200 účastníkov",
+              "prezenčná listina",
+              "priaznivé počasie, záujem"
+            ],
+            [
+              "VÝSTUPY – čo vznikne",
+              "festival, prop. video",
+              "foto, web, faktúry",
+              "dodávatelia dodajú načas"
+            ],
+            [
+              "AKTIVITY – čo spravíme",
+              "rozpočet € a ľudia",
+              "plán, rozpočet",
+              "tím má čas"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Číta sa **zdola nahor**: aktivity vytvoria výstupy, tie prinesie zmenu (účel), ktorá napĺňa cieľ. Matica núti odpovedať: ako spoznám, že sa cieľ naplnil, a čo musí platiť, aby to vyšlo?",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Logický rámec (logframe): prísna matica"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Forma",
+            "Kedy"
+          ],
+          "riadky": [
+            [
+              "Naša charta (1 strana + prílohy)",
+              "malý školský projekt"
+            ],
+            [
+              "Logický rámec (matica)",
+              "granty, EÚ projekty"
+            ],
+            [
+              "Grantový formulár",
+              "žiadosť o dotáciu (napr. Fond študentov Trnava)"
+            ],
+            [
+              "Detailný zámer (desiatky strán)",
+              "štátne a IT projekty"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Veľké plány majú navyše fázy s dátumami a míľnikmi, dozorný výbor, komunikačný plán so spätnou väzbou, alokáciu ľudí (kto a koľko % času) a plán školenia. Jadro je rovnaké.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Štyri podoby zámeru"
+    },
+    {
+      "bloky": [
+        {
+          "text": "Fond na podporu študentov (Trnavská univerzita): študentské kluby až 1 000 €, skupina aspoň 3 študentov až 350 €.",
+          "typ": "priklad"
+        },
+        {
+          "body": [
+            "Formulár: názov, oblasť, stručný popis (max. 200 znakov), žiadateľ, kontakt.",
+            "Popis, termín a miesto, výstupy, očakávané výsledky, cieľová skupina (počet).",
+            "Požadovaná dotácia a rozpočet po položkách.",
+            "Komisia: schválený / s úpravou / neschválený + odôvodnenie.",
+            "Po akcii **správa**: prínos, propagácia (link, foto, prezenčka), vyúčtovanie."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "Bez správy a vyúčtovania ďalší grant nedostaneš. Uzavretie je súčasť PM."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Grant: formulár a potom správa"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Oblasť",
+            "Obsah"
+          ],
+          "riadky": [
+            [
+              "Projekt vs. operatíva",
+              "5 znakov, životný cyklus"
+            ],
+            [
+              "Iniciácia",
+              "5× prečo, SMART, stakeholderi, SWOT"
+            ],
+            [
+              "Financie",
+              "business case, ROI, bod zlomu"
+            ],
+            [
+              "Role",
+              "OŠR, RACI/DACI, komunikácia"
+            ],
+            [
+              "Zámer",
+              "charta na 1 stranu → GO/NO-GO"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Čo všetko už vieme zo šprintu 1"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Projektový zámer v praxi: charta, logický rámec, grant a správa",
+  "tyzden": "Week 5",
+  "tyzdenNum": 5,
+  "vytvorene": "2026-12-13T17:58:00+01:00",
+  "zdroj": "Classroom",
+  "zdroje": [
+    {
+      "nazov": "S1W5 - projektový zámer new (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1igNAbfzWNyFbnwzRyiL1vDgHlmxES1BWJFOftHQt93A/edit"
+    }
+  ],
+  "zhrnutie": "Projektový zámer môže mať rôzne podoby: školská **charta** na 1 stranu, **logický rámec** (matica pre granty a EÚ), **grantový formulár** alebo detailný zámer na desiatky strán. Forma sa mení, podstata nie: všetky odpovedajú na **prečo, čo, kto, za koľko a kedy**. Projekt nekončí akciou: pri grante treba odovzdať **správu a vyúčtovanie**."
+}

@@ -1,0 +1,255 @@
+{
+  "datum": "2026-09-17",
+  "id": "glost-koniec-ww1-vznik-csr",
+  "otazky": [
+    {
+      "a": "1914–1918.",
+      "q": "Kedy trvala 1. svetová vojna?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Rakúsko-Uhorsko, Osmanská, Ruská a nemecké cisárstvo.",
+      "q": "Ktoré ríše sa po vojne rozpadli?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Masaryk, Beneš, Štefánik.",
+      "q": "Kto boli traja hlavní predstavitelia zahraničného odboja?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Najvyšší orgán zahraničného odboja, Paríž.",
+      "q": "Čo bola ČSNR a kde sídlila?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Dokázali, že Česi a Slováci bojujú za Dohodu, a posilnili rokovaciu pozíciu ČSNR.",
+      "q": "Prečo boli légie kľúčové?",
+      "typ": "prečo"
+    },
+    {
+      "a": "Aby získala podporu USA a prezidenta Wilsona.",
+      "q": "Prečo sa Washingtonská deklarácia podobá americkej Deklarácii nezávislosti?",
+      "typ": "prečo"
+    },
+    {
+      "a": "28. 10. 1918; Martinská deklarácia 30. 10. 1918.",
+      "q": "Kedy vzniklo ČSR a kedy sa k nemu pridali Slováci?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Minister vojny.",
+      "q": "Akú funkciu mal Štefánik v prvej vláde?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Tvrdenie, vysvetlenie, dôkaz.",
+      "q": "Z čoho sa skladá argument?",
+      "typ": "fakt"
+    },
+    {
+      "a": "Je to súčasť vysvetlenia (prepojenie s tvrdením o presíži).",
+      "q": "Zaraď: „Nemecko sa zjednotilo až 1871.“ – tvrdenie, vysvetlenie alebo dôkaz?",
+      "typ": "použi"
+    },
+    {
+      "a": "Je to pozitívna podoba: národy z rozpadnutej ríše získali vlastný štát.",
+      "q": "Ako súvisí vznik ČSR s nacionalizmom?",
+      "typ": "použi"
+    }
+  ],
+  "predmet": "glost",
+  "rozsah": "podrobné",
+  "sekcie": [
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            ""
+          ],
+          "riadky": [
+            [
+              "Trvanie",
+              "28. 7. 1914 – 11. 11. 1918 (prímerie v Compiègne)"
+            ],
+            [
+              "Víťazi",
+              "Dohoda: Francúzsko, Británia, Taliansko, USA (od 1917)"
+            ],
+            [
+              "Porazení",
+              "Nemecko, Rakúsko-Uhorsko, Osmanská ríša, Bulharsko"
+            ],
+            [
+              "Rozpadli sa",
+              "Rakúsko-Uhorsko, Osmanská ríša, Ruské impérium (revolúcia 1917), nemecké cisárstvo"
+            ],
+            [
+              "Nové štáty",
+              "Československo, Poľsko, Kráľovstvo SHS (Juhoslávia), pobaltské štáty, Rakúsko a Maďarsko samostatne"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Rozpad mnohonárodných ríš bol pozitívnou stránkou nacionalizmu: malé národy získali vlastné štáty. Porážka a poníženie Nemecka však zasiali nebezpečný nacionalizmus, ktorý viedol k nacizmu.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Ako dopadla 1. svetová vojna",
+      "zWebu": true
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "",
+            "Domáci odboj",
+            "Zahraničný odboj"
+          ],
+          "riadky": [
+            [
+              "Kto",
+              "českí politici; slovenský skôr pasívny (Šrobár, SNS)",
+              "Masaryk, Beneš, Štefánik"
+            ],
+            [
+              "Ako",
+              "politická príprava doma",
+              "diplomacia (ČSNR) + vojenské akcie (légie)"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "hlavicka": [
+            "Osobnosť",
+            "Úloha"
+          ],
+          "riadky": [
+            [
+              "T. G. Masaryk",
+              "predseda ČSNR, presviedčal USA a prezidenta Wilsona, 1. prezident ČSR"
+            ],
+            [
+              "Edvard Beneš",
+              "diplomat v Paríži, minister zahraničia"
+            ],
+            [
+              "M. R. Štefánik",
+              "Slovák, astronóm a francúzsky generál, kontakty vo FR a Taliansku, organizoval légie, minister vojny"
+            ]
+          ],
+          "typ": "tabulka"
+        }
+      ],
+      "nadpis": "Dva odboje"
+    },
+    {
+      "bloky": [
+        {
+          "definicia": "Najvyšší orgán zahraničného odboja so sídlom v Paríži (1916).",
+          "jednoducho": "Masaryk, Beneš a Štefánik ako „vláda v exile“, ktorá presviedčala Dohodu o samostatnom štáte.",
+          "nazov": "Česko-slovenská národná rada (ČSNR)",
+          "typ": "pojem",
+          "zWebu": true
+        },
+        {
+          "text": "**Washingtonská deklarácia** (október 1918) vyhlásila nezávislosť: žiadny národ nemožno nútiť žiť pod vládou, ktorú neuznáva. Napodobnila americkú Deklaráciu nezávislosti, aby získala podporu USA a Wilsona. Cieľ: uznať ČSNR za zástupcu národa a nárok na vlastný štát.",
+          "typ": "text"
+        }
+      ],
+      "nadpis": "Diplomacia: ČSNR a Washingtonská deklarácia"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "Dobrovoľnícke jednotky na strane Dohody vo Francúzsku, Taliansku a Rusku.",
+            "Bojovali v nich zajatci, dezertéri z r.-u. armády a dobrovoľníci aj z USA (~2 300 vo FR).",
+            "Domov sa niektorí dostali až v roku 1920 (cez Sibír)."
+          ],
+          "typ": "zoznam"
+        },
+        {
+          "text": "Légie boli dôkaz, že Česi a Slováci bojujú za Dohodu. Vlastná armáda robila z ČSNR vážneho partnera pri rokovaniach.",
+          "typ": "preco"
+        }
+      ],
+      "nadpis": "Československé légie"
+    },
+    {
+      "bloky": [
+        {
+          "body": [
+            "**28. 10. 1918** Praha: vyhlásenie Československej republiky.",
+            "**30. 10. 1918** Martin: **Martinská deklarácia**, Slovenská národná rada (SNR) vyhlásila, že Slováci chcú žiť v spoločnom štáte s Čechmi.",
+            "Vláda: Masaryk prezident, Kramář predseda vlády, Beneš minister zahraničia, Štefánik minister vojny."
+          ],
+          "typ": "kroky"
+        },
+        {
+          "body": [
+            "V Prahe bol 28. 10. zo Slovákov prítomný len Vavro Šrobár; preto je dôležitá Martinská deklarácia 30. 10.",
+            "Prímerie (11. 11. 1918) prišlo až po vzniku ČSR."
+          ],
+          "typ": "pozor"
+        }
+      ],
+      "nadpis": "Vznik ČSR"
+    },
+    {
+      "bloky": [
+        {
+          "hlavicka": [
+            "Časť",
+            "Otázka"
+          ],
+          "riadky": [
+            [
+              "Tvrdenie",
+              "Čo tvrdíš (názor, záver)?"
+            ],
+            [
+              "Vysvetlenie",
+              "Prečo to tvrdíš, ako to súvisí s dôkazom?"
+            ],
+            [
+              "Dôkaz",
+              "konkrétny fakt, ktorý tvrdenie podopiera"
+            ]
+          ],
+          "typ": "tabulka"
+        },
+        {
+          "text": "Tvrdenie: Nemecké námorné zbrojenie bolo motivované hlavne prestížou. Dôkaz: 1898 – 1912 Nemecko schvaľovalo zákony o lodiach, ale nemalo plán na inváziu do Británie. Vysvetlenie: Nemecko sa zjednotilo až 1871 a silné loďstvo malo dokázať, že má rovnaké postavenie ako Británia.",
+          "typ": "priklad"
+        }
+      ],
+      "nadpis": "Ako stavať argument"
+    }
+  ],
+  "sprint": "Sprint 1",
+  "sprintNum": 1,
+  "tema": "Koniec 1. svetovej vojny a vznik Československa (odboj, légie, deklarácie)",
+  "tyzden": "Week 2",
+  "tyzdenNum": 2,
+  "vytvorene": "2026-12-13T18:25:00+01:00",
+  "zdroj": "Classroom + web",
+  "zdroje": [
+    {
+      "nazov": "1.3 Nacionalizmus a koniec WW1_GC (Google Slides)",
+      "url": "https://docs.google.com/presentation/d/1YJPA7_qrS-XamdDXgh_zXE-Z-EgftxAGaKwBu77RVzM/edit"
+    },
+    {
+      "nazov": "1.4 Vznik ČSR_argument_GC.pptx",
+      "url": "https://drive.google.com/file/d/1CjGrgjDttQUEb95gr13SPLBzXprMZ4YS/view"
+    },
+    {
+      "nazov": "Encyclopaedia Britannica: Czechoslovakia – History",
+      "url": "https://www.britannica.com/place/Czechoslovakia"
+    }
+  ],
+  "zhrnutie": "1. svetová vojna (1914–1918) skončila porážkou Nemecka a Rakúsko-Uhorska a rozpadom ríš. Česi a Slováci si samostatný štát vybojovali najmä cez **zahraničný odboj**: **Masaryk, Beneš a Štefánik** získali podporu Dohody diplomaciou (ČSNR v Paríži, Washingtonská deklarácia) a vojensky (**Československé légie**). ČSR vznikla **28. 10. 1918** v Prahe, Slováci sa k nej pridali **Martinskou deklaráciou 30. 10. 1918**."
+}
